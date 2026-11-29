@@ -1,6 +1,6 @@
 {
   "lastUpdated": "2026-11-30",
-  "fetchedAt": "2026-11-30 01:58",
+  "fetchedAt": "2026-11-30 02:55",
   "monthLabel": "2026年11月",
   "timeline": [
     {
@@ -10,25 +10,8 @@
       "date": "2026-11-27",
       "summary": "",
       "tier": "dept",
-      "keywords": [
-        {
-          "type": "ding",
-          "text": "加力"
-        },
-        {
-          "type": "ding",
-          "text": "全力"
-        },
-        {
-          "type": "deg",
-          "text": "持续"
-        },
-        {
-          "type": "deg",
-          "text": "进一步"
-        }
-      ],
-      "keySentence": "国常会强调，加力发挥“国家队”稳市作用，进一步优化中央汇金公司的类“平准基金”功能，提供充足流动性保障。"
+      "keywords": [],
+      "keySentence": ""
     },
     {
       "title": "中国证监会严肃查处两起编造传播证券市场误导性信息案件",
@@ -39,15 +22,11 @@
       "tier": "dept",
       "keywords": [
         {
-          "type": "ding",
-          "text": "加强"
-        },
-        {
           "type": "restrict",
           "text": "查处"
         }
       ],
-      "keySentence": "中国证监会对资本市场造谣传谣零容忍，严惩编造、传播、散布虚假、误导性信息的行为，也提醒投资者加强信息辨别，不造谣不传谣不信谣。"
+      "keySentence": ""
     },
     {
       "title": "中国证监会同意瓦楞原纸期货和期权注册",
@@ -57,7 +36,7 @@
       "summary": "",
       "tier": "dept",
       "keywords": [],
-      "keySentence": "近日，中国证监会同意上海期货交易所瓦楞原纸期货和期权注册。"
+      "keySentence": ""
     },
     {
       "title": "国务院常务会议：促进资本市场平稳健康发展",
@@ -68,23 +47,11 @@
       "tier": "dept",
       "keywords": [
         {
-          "type": "ding",
-          "text": "坚决"
-        },
-        {
-          "type": "ding",
-          "text": "加力"
-        },
-        {
-          "type": "deg",
-          "text": "持续"
-        },
-        {
-          "type": "deg",
-          "text": "进一步"
+          "type": "verb",
+          "text": "促进"
         }
       ],
-      "keySentence": "要依法强化资本市场全链条监管，坚决查处财务造假、违规减持等行为，有效保护投资者合法权益。"
+      "keySentence": ""
     },
     {
       "title": "2026年1—10月份全国规模以上工业企业利润增长16.0%",
@@ -188,13 +155,8 @@
       "date": "2026-11-18",
       "summary": "",
       "tier": "dept",
-      "keywords": [
-        {
-          "type": "verb",
-          "text": "监管"
-        }
-      ],
-      "keySentence": "问：近日，发现互联网上传播“监管要求基金公司上报全部产品AI敞口”相关信息，请问这一情况是否属实。"
+      "keywords": [],
+      "keySentence": ""
     },
     {
       "title": "两部门关于印发《以标准提升引领轻工业优化升级实施方案》的通知",
@@ -2947,25 +2909,8 @@
       "date": "",
       "summary": "",
       "tier": "dept",
-      "keywords": [
-        {
-          "type": "ding",
-          "text": "加强"
-        },
-        {
-          "type": "deg",
-          "text": "深入"
-        },
-        {
-          "type": "verb",
-          "text": "推动"
-        },
-        {
-          "type": "verb",
-          "text": "落实"
-        }
-      ],
-      "keySentence": "刚刚下午3点，国务院发布《国务院关于加强监管防范风险推动资本市场高质量发展的若干意见》。"
+      "keywords": [],
+      "keySentence": ""
     }
   ],
   "commentary": [
@@ -8679,25 +8624,8 @@
         "date": "2026-11-27",
         "summary": "",
         "tier": "dept",
-        "keywords": [
-          {
-            "type": "ding",
-            "text": "加力"
-          },
-          {
-            "type": "ding",
-            "text": "全力"
-          },
-          {
-            "type": "deg",
-            "text": "持续"
-          },
-          {
-            "type": "deg",
-            "text": "进一步"
-          }
-        ],
-        "keySentence": "国常会强调，加力发挥“国家队”稳市作用，进一步优化中央汇金公司的类“平准基金”功能，提供充足流动性保障。"
+        "keywords": [],
+        "keySentence": ""
       },
       {
         "title": "中国证监会严肃查处两起编造传播证券市场误导性信息案件",
@@ -8708,15 +8636,11 @@
         "tier": "dept",
         "keywords": [
           {
-            "type": "ding",
-            "text": "加强"
-          },
-          {
             "type": "restrict",
             "text": "查处"
           }
         ],
-        "keySentence": "中国证监会对资本市场造谣传谣零容忍，严惩编造、传播、散布虚假、误导性信息的行为，也提醒投资者加强信息辨别，不造谣不传谣不信谣。"
+        "keySentence": ""
       },
       {
         "title": "中国证监会同意瓦楞原纸期货和期权注册",
@@ -8726,7 +8650,7 @@
         "summary": "",
         "tier": "dept",
         "keywords": [],
-        "keySentence": "近日，中国证监会同意上海期货交易所瓦楞原纸期货和期权注册。"
+        "keySentence": ""
       },
       {
         "title": "国务院常务会议：促进资本市场平稳健康发展",
@@ -8737,23 +8661,11 @@
         "tier": "dept",
         "keywords": [
           {
-            "type": "ding",
-            "text": "坚决"
-          },
-          {
-            "type": "ding",
-            "text": "加力"
-          },
-          {
-            "type": "deg",
-            "text": "持续"
-          },
-          {
-            "type": "deg",
-            "text": "进一步"
+            "type": "verb",
+            "text": "促进"
           }
         ],
-        "keySentence": "要依法强化资本市场全链条监管，坚决查处财务造假、违规减持等行为，有效保护投资者合法权益。"
+        "keySentence": ""
       },
       {
         "title": "吴清主席会见印度驻华大使魏嘉盟",
@@ -8799,13 +8711,8 @@
         "date": "2026-11-18",
         "summary": "",
         "tier": "dept",
-        "keywords": [
-          {
-            "type": "verb",
-            "text": "监管"
-          }
-        ],
-        "keySentence": "问：近日，发现互联网上传播“监管要求基金公司上报全部产品AI敞口”相关信息，请问这一情况是否属实。"
+        "keywords": [],
+        "keySentence": ""
       },
       {
         "title": "2024年4月12日新闻发布会",
@@ -8814,25 +8721,8 @@
         "date": "",
         "summary": "",
         "tier": "dept",
-        "keywords": [
-          {
-            "type": "ding",
-            "text": "加强"
-          },
-          {
-            "type": "deg",
-            "text": "深入"
-          },
-          {
-            "type": "verb",
-            "text": "推动"
-          },
-          {
-            "type": "verb",
-            "text": "落实"
-          }
-        ],
-        "keySentence": "刚刚下午3点，国务院发布《国务院关于加强监管防范风险推动资本市场高质量发展的若干意见》。"
+        "keywords": [],
+        "keySentence": ""
       }
     ],
     "工信部最新政策文件": [

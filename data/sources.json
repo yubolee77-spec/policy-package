@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30 02:04",
+ "generatedAt": "2026-11-30 03:01",
  "cards": [
   {
    "key": "policy",
@@ -16,7 +16,7 @@
    },
    "stale": false,
    "total": 94,
-   "fetchedAt": "2026-11-30 02:04",
+   "fetchedAt": "2026-11-30 03:01",
    "ageDays": 21
   },
   {
@@ -35,7 +35,7 @@
    },
    "stale": false,
    "total": 12,
-   "fetchedAt": "2026-11-30 02:04",
+   "fetchedAt": "2026-11-30 03:01",
    "ageDays": 132
   },
   {
@@ -54,7 +54,7 @@
    },
    "stale": false,
    "total": 21,
-   "fetchedAt": "2026-11-30 02:04",
+   "fetchedAt": "2026-11-30 03:01",
    "ageDays": 395
   },
   {
@@ -72,7 +72,7 @@
    },
    "stale": false,
    "total": 207,
-   "fetchedAt": "2026-11-30 02:04",
+   "fetchedAt": "2026-11-30 03:01",
    "ageDays": 1
   }
  ],
