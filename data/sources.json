@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29 02:39",
+ "generatedAt": "2026-11-29 10:22",
  "cards": [
   {
    "key": "policy",
@@ -16,7 +16,7 @@
    },
    "stale": false,
    "total": 94,
-   "fetchedAt": "2026-11-29 02:39",
+   "fetchedAt": "2026-11-29 10:22",
    "ageDays": 20
   },
   {
@@ -35,7 +35,7 @@
    },
    "stale": false,
    "total": 12,
-   "fetchedAt": "2026-11-29 02:39",
+   "fetchedAt": "2026-11-29 10:22",
    "ageDays": 131
   },
   {
@@ -54,7 +54,7 @@
    },
    "stale": false,
    "total": 21,
-   "fetchedAt": "2026-11-29 02:39",
+   "fetchedAt": "2026-11-29 10:22",
    "ageDays": 394
   },
   {
@@ -63,17 +63,17 @@
    "indexUrl": "https://www.people.com.cn",
    "indexLabel": "people.com.cn",
    "from": "commentary",
-   "href": "http://paper.ce.cn/pc/content/202611/28/content_342594.html",
+   "href": "http://paper.ce.cn/pc/content/202611/29/content_342642.html",
    "latest": {
-    "title": "中国AI发展决不是“少数人的盛宴”",
-    "url": "http://paper.ce.cn/pc/content/202611/28/content_342594.html",
-    "date": "2026-11-28",
+    "title": "稳资本市场就是稳发展大局",
+    "url": "http://paper.ce.cn/pc/content/202611/29/content_342642.html",
+    "date": "2026-11-29",
     "source": "经济日报"
    },
    "stale": false,
-   "total": 206,
-   "fetchedAt": "2026-11-29 02:39",
-   "ageDays": 1
+   "total": 207,
+   "fetchedAt": "2026-11-29 10:22",
+   "ageDays": 0
   }
  ],
  "stale": false,

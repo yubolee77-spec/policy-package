@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-11-29 02:39",
+ "generatedAt": "2026-11-29 10:22",
  "month": 11,
  "hotPeriod": "11月",
- "candidateCount": 333,
+ "candidateCount": 334,
  "nodes": {
   "1-2月": {
    "status": "pass",
@@ -332,6 +332,14 @@
    "status": "hot",
    "docs": [
     {
+     "label": "2026-11-29 · 稳资本市场就是稳发展大局（经济日报）",
+     "title": "稳资本市场就是稳发展大局",
+     "url": "http://paper.ce.cn/pc/content/202611/29/content_342642.html",
+     "date": "2026-11-29",
+     "source": "经济日报",
+     "noise": false
+    },
+    {
      "label": "2026-11-28 · 中国AI发展决不是“少数人的盛宴”（经济日报）",
      "title": "中国AI发展决不是“少数人的盛宴”",
      "url": "http://paper.ce.cn/pc/content/202611/28/content_342594.html",
@@ -369,14 +377,6 @@
      "url": "https://www.csrc.gov.cn/csrc/c100028/c7673432/content.shtml",
      "date": "2026-11-27",
      "source": "证监会最新动态",
-     "noise": false
-    },
-    {
-     "label": "2026-11-27 · 2026年1—10月份全国规模以上工业企业利润增长16.0%（国家统计局最新数据发布）",
-     "title": "2026年1—10月份全国规模以上工业企业利润增长16.0%",
-     "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261127_1965949.html",
-     "date": "2026-11-27",
-     "source": "国家统计局最新数据发布",
      "noise": false
     }
    ],
