@@ -1,8 +1,18 @@
 {
   "lastUpdated": "2026-11-30",
-  "fetchedAt": "2026-11-30 02:55",
+  "fetchedAt": "2026-11-30 10:44",
   "monthLabel": "2026年11月",
   "timeline": [
+    {
+      "title": "2026年11月中国采购经理指数运行情况",
+      "desc": "国家统计局最新数据发布",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html",
+      "date": "2026-11-30",
+      "summary": "",
+      "tier": "dept",
+      "keywords": [],
+      "keySentence": "表2中国制造业PMI其他相关指标情况（经季节调整）。"
+    },
     {
       "title": "中国证监会传达学习贯彻国务院常务会议精神",
       "desc": "证监会最新动态",
@@ -10,8 +20,25 @@
       "date": "2026-11-27",
       "summary": "",
       "tier": "dept",
-      "keywords": [],
-      "keySentence": ""
+      "keywords": [
+        {
+          "type": "ding",
+          "text": "加力"
+        },
+        {
+          "type": "ding",
+          "text": "全力"
+        },
+        {
+          "type": "deg",
+          "text": "持续"
+        },
+        {
+          "type": "deg",
+          "text": "进一步"
+        }
+      ],
+      "keySentence": "国常会强调，加力发挥“国家队”稳市作用，进一步优化中央汇金公司的类“平准基金”功能，提供充足流动性保障。"
     },
     {
       "title": "中国证监会严肃查处两起编造传播证券市场误导性信息案件",
@@ -22,11 +49,15 @@
       "tier": "dept",
       "keywords": [
         {
+          "type": "ding",
+          "text": "加强"
+        },
+        {
           "type": "restrict",
           "text": "查处"
         }
       ],
-      "keySentence": ""
+      "keySentence": "中国证监会对资本市场造谣传谣零容忍，严惩编造、传播、散布虚假、误导性信息的行为，也提醒投资者加强信息辨别，不造谣不传谣不信谣。"
     },
     {
       "title": "中国证监会同意瓦楞原纸期货和期权注册",
@@ -36,7 +67,7 @@
       "summary": "",
       "tier": "dept",
       "keywords": [],
-      "keySentence": ""
+      "keySentence": "近日，中国证监会同意上海期货交易所瓦楞原纸期货和期权注册。"
     },
     {
       "title": "国务院常务会议：促进资本市场平稳健康发展",
@@ -47,11 +78,23 @@
       "tier": "dept",
       "keywords": [
         {
-          "type": "verb",
-          "text": "促进"
+          "type": "ding",
+          "text": "坚决"
+        },
+        {
+          "type": "ding",
+          "text": "加力"
+        },
+        {
+          "type": "deg",
+          "text": "持续"
+        },
+        {
+          "type": "deg",
+          "text": "进一步"
         }
       ],
-      "keySentence": ""
+      "keySentence": "要依法强化资本市场全链条监管，坚决查处财务造假、违规减持等行为，有效保护投资者合法权益。"
     },
     {
       "title": "2026年1—10月份全国规模以上工业企业利润增长16.0%",
@@ -155,8 +198,13 @@
       "date": "2026-11-18",
       "summary": "",
       "tier": "dept",
-      "keywords": [],
-      "keySentence": ""
+      "keywords": [
+        {
+          "type": "verb",
+          "text": "监管"
+        }
+      ],
+      "keySentence": "问：近日，发现互联网上传播“监管要求基金公司上报全部产品AI敞口”相关信息，请问这一情况是否属实。"
     },
     {
       "title": "两部门关于印发《以标准提升引领轻工业优化升级实施方案》的通知",
@@ -231,16 +279,6 @@
       "tier": "dept",
       "keywords": [],
       "keySentence": "社会消费品零售总额：是指企业（单位、个体户）通过交易售给个人、社会集团非生产、非经营用的实物商品金额，以及提供餐饮服务所取得的收入金额。"
-    },
-    {
-      "title": "2026年10月份能源生产情况",
-      "desc": "国家统计局最新数据发布",
-      "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965837.html",
-      "date": "2026-11-16",
-      "summary": "",
-      "tier": "dept",
-      "keywords": [],
-      "keySentence": "版权所有:国家统计局联系我们服务条款网站地图。"
     },
     {
       "title": "关于印发《“十五五”新型储能实施方案》的通知",
@@ -2909,11 +2947,49 @@
       "date": "",
       "summary": "",
       "tier": "dept",
-      "keywords": [],
-      "keySentence": ""
+      "keywords": [
+        {
+          "type": "ding",
+          "text": "加强"
+        },
+        {
+          "type": "deg",
+          "text": "深入"
+        },
+        {
+          "type": "verb",
+          "text": "推动"
+        },
+        {
+          "type": "verb",
+          "text": "落实"
+        }
+      ],
+      "keySentence": "刚刚下午3点，国务院发布《国务院关于加强监管防范风险推动资本市场高质量发展的若干意见》。"
     }
   ],
   "commentary": [
+    {
+      "url": "http://paper.ce.cn/pc/content/202611/30/content_342750.html",
+      "title": "中国经济优势正被重新定义",
+      "author": "□ 金观平",
+      "date": "2026-11-30",
+      "media": "经济日报",
+      "byline": "金观平",
+      "summary": "临近年底，关于中国经济的讨论多了起来。有人看到“热”的一面，关注高技术制造业和出口结构的变化；有人看到“冷”的一面，关注投资增速和房地产的调整。不同视角结论不尽相同，背后是一个更基础的问题：今天支撑中国经济的动力和优势，究竟是什么？过去谈起中国经济，",
+      "keywords": [
+        {
+          "type": "deg",
+          "text": "持续"
+        },
+        {
+          "type": "deg",
+          "text": "分类"
+        }
+      ],
+      "keySentence": "我国新能源汽车产销连续多年领跑全球，光伏组件、锂电池等绿色产品畅销世界，人工智能加速落地应用，生物技术、量子信息等前沿领域持续突破。",
+      "tier": ""
+    },
     {
       "url": "http://paper.ce.cn/pc/content/202611/29/content_342642.html",
       "title": "稳资本市场就是稳发展大局",
@@ -8624,8 +8700,25 @@
         "date": "2026-11-27",
         "summary": "",
         "tier": "dept",
-        "keywords": [],
-        "keySentence": ""
+        "keywords": [
+          {
+            "type": "ding",
+            "text": "加力"
+          },
+          {
+            "type": "ding",
+            "text": "全力"
+          },
+          {
+            "type": "deg",
+            "text": "持续"
+          },
+          {
+            "type": "deg",
+            "text": "进一步"
+          }
+        ],
+        "keySentence": "国常会强调，加力发挥“国家队”稳市作用，进一步优化中央汇金公司的类“平准基金”功能，提供充足流动性保障。"
       },
       {
         "title": "中国证监会严肃查处两起编造传播证券市场误导性信息案件",
@@ -8636,11 +8729,15 @@
         "tier": "dept",
         "keywords": [
           {
+            "type": "ding",
+            "text": "加强"
+          },
+          {
             "type": "restrict",
             "text": "查处"
           }
         ],
-        "keySentence": ""
+        "keySentence": "中国证监会对资本市场造谣传谣零容忍，严惩编造、传播、散布虚假、误导性信息的行为，也提醒投资者加强信息辨别，不造谣不传谣不信谣。"
       },
       {
         "title": "中国证监会同意瓦楞原纸期货和期权注册",
@@ -8650,7 +8747,7 @@
         "summary": "",
         "tier": "dept",
         "keywords": [],
-        "keySentence": ""
+        "keySentence": "近日，中国证监会同意上海期货交易所瓦楞原纸期货和期权注册。"
       },
       {
         "title": "国务院常务会议：促进资本市场平稳健康发展",
@@ -8661,11 +8758,23 @@
         "tier": "dept",
         "keywords": [
           {
-            "type": "verb",
-            "text": "促进"
+            "type": "ding",
+            "text": "坚决"
+          },
+          {
+            "type": "ding",
+            "text": "加力"
+          },
+          {
+            "type": "deg",
+            "text": "持续"
+          },
+          {
+            "type": "deg",
+            "text": "进一步"
           }
         ],
-        "keySentence": ""
+        "keySentence": "要依法强化资本市场全链条监管，坚决查处财务造假、违规减持等行为，有效保护投资者合法权益。"
       },
       {
         "title": "吴清主席会见印度驻华大使魏嘉盟",
@@ -8711,8 +8820,13 @@
         "date": "2026-11-18",
         "summary": "",
         "tier": "dept",
-        "keywords": [],
-        "keySentence": ""
+        "keywords": [
+          {
+            "type": "verb",
+            "text": "监管"
+          }
+        ],
+        "keySentence": "问：近日，发现互联网上传播“监管要求基金公司上报全部产品AI敞口”相关信息，请问这一情况是否属实。"
       },
       {
         "title": "2024年4月12日新闻发布会",
@@ -8721,8 +8835,25 @@
         "date": "",
         "summary": "",
         "tier": "dept",
-        "keywords": [],
-        "keySentence": ""
+        "keywords": [
+          {
+            "type": "ding",
+            "text": "加强"
+          },
+          {
+            "type": "deg",
+            "text": "深入"
+          },
+          {
+            "type": "verb",
+            "text": "推动"
+          },
+          {
+            "type": "verb",
+            "text": "落实"
+          }
+        ],
+        "keySentence": "刚刚下午3点，国务院发布《国务院关于加强监管防范风险推动资本市场高质量发展的若干意见》。"
       }
     ],
     "工信部最新政策文件": [
@@ -8885,6 +9016,16 @@
     ],
     "国家统计局最新数据发布": [
       {
+        "title": "2026年11月中国采购经理指数运行情况",
+        "desc": "国家统计局最新数据发布",
+        "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html",
+        "date": "2026-11-30",
+        "summary": "",
+        "tier": "dept",
+        "keywords": [],
+        "keySentence": "表2中国制造业PMI其他相关指标情况（经季节调整）。"
+      },
+      {
         "title": "2026年1—10月份全国规模以上工业企业利润增长16.0%",
         "desc": "国家统计局最新数据发布",
         "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261127_1965949.html",
@@ -8958,16 +9099,6 @@
         "tier": "dept",
         "keywords": [],
         "keySentence": "社会消费品零售总额：是指企业（单位、个体户）通过交易售给个人、社会集团非生产、非经营用的实物商品金额，以及提供餐饮服务所取得的收入金额。"
-      },
-      {
-        "title": "2026年10月份能源生产情况",
-        "desc": "国家统计局最新数据发布",
-        "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965837.html",
-        "date": "2026-11-16",
-        "summary": "",
-        "tier": "dept",
-        "keywords": [],
-        "keySentence": "版权所有:国家统计局联系我们服务条款网站地图。"
       }
     ],
     "交易所最新公告": [

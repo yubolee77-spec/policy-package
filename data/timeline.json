@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-11-30 03:01",
+ "generatedAt": "2026-11-30 10:53",
  "month": 11,
  "hotPeriod": "11月",
- "candidateCount": 334,
+ "candidateCount": 335,
  "nodes": {
   "1-2月": {
    "status": "pass",
@@ -332,6 +332,22 @@
    "status": "hot",
    "docs": [
     {
+     "label": "2026-11-30 · 2026年11月中国采购经理指数运行情况（国家统计局最新数据发布）",
+     "title": "2026年11月中国采购经理指数运行情况",
+     "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html",
+     "date": "2026-11-30",
+     "source": "国家统计局最新数据发布",
+     "noise": false
+    },
+    {
+     "label": "2026-11-30 · 中国经济优势正被重新定义（经济日报）",
+     "title": "中国经济优势正被重新定义",
+     "url": "http://paper.ce.cn/pc/content/202611/30/content_342750.html",
+     "date": "2026-11-30",
+     "source": "经济日报",
+     "noise": false
+    },
+    {
      "label": "2026-11-29 · 稳资本市场就是稳发展大局（经济日报）",
      "title": "稳资本市场就是稳发展大局",
      "url": "http://paper.ce.cn/pc/content/202611/29/content_342642.html",
@@ -359,22 +375,6 @@
      "label": "2026-11-27 · 中国证监会严肃查处两起编造传播证券市场误导性信息案件（证监会最新动态）",
      "title": "中国证监会严肃查处两起编造传播证券市场误导性信息案件",
      "url": "https://www.csrc.gov.cn/csrc/c100028/c7673660/content.shtml",
-     "date": "2026-11-27",
-     "source": "证监会最新动态",
-     "noise": false
-    },
-    {
-     "label": "2026-11-27 · 中国证监会同意瓦楞原纸期货和期权注册（证监会最新动态）",
-     "title": "中国证监会同意瓦楞原纸期货和期权注册",
-     "url": "https://www.csrc.gov.cn/csrc/c100028/c7673465/content.shtml",
-     "date": "2026-11-27",
-     "source": "证监会最新动态",
-     "noise": false
-    },
-    {
-     "label": "2026-11-27 · 国务院常务会议：促进资本市场平稳健康发展（证监会最新动态）",
-     "title": "国务院常务会议：促进资本市场平稳健康发展",
-     "url": "https://www.csrc.gov.cn/csrc/c100028/c7673432/content.shtml",
      "date": "2026-11-27",
      "source": "证监会最新动态",
      "noise": false
