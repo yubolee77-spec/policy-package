@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-30 10:53",
-  "asOf": "2026-11",
-  "asOfLabel": "2026年11月",
+  "generatedAt": "2026-12-01 00:09",
+  "asOf": "2026-12",
+  "asOfLabel": "2026年12月",
   "archiveTotal": 283,
   "archiveAdded": 0,
   "channels": [
@@ -16,6 +16,14 @@
       "period": {
         "month": {
           "cur": {
+            "key": "2026-12",
+            "label": "2026年12月",
+            "n": 0,
+            "amountYi": 0.0,
+            "amountCount": 0,
+            "industries": {}
+          },
+          "prev": {
             "key": "2026-11",
             "label": "2026年11月",
             "n": 1,
@@ -25,15 +33,7 @@
               "综合与其他": 1
             }
           },
-          "prev": {
-            "key": "2026-10",
-            "label": "2026年10月",
-            "n": 0,
-            "amountYi": 0.0,
-            "amountCount": 0,
-            "industries": {}
-          },
-          "deltaPct": 100.0,
+          "deltaPct": -100.0,
           "deltaAmountPct": null
         },
         "quarter": {
@@ -222,20 +222,11 @@
         "month": [
           {
             "name": "综合与其他",
-            "cur": 1,
-            "prev": 0,
-            "deltaPct": 100.0,
-            "items": [
-              {
-                "title": "《中央自然灾害救灾资金管理办法》修订印发",
-                "url": "https://zyhj.mof.gov.cn/zcfb/202611/t20261103_4003960.htm",
-                "date": "2026-11-03",
-                "org": "财政部",
-                "amountYi": null,
-                "src": "财政部官网栏目"
-              }
-            ],
-            "totalItems": 1
+            "cur": 0,
+            "prev": 1,
+            "deltaPct": -100.0,
+            "items": [],
+            "totalItems": 0
           }
         ],
         "quarter": [
@@ -536,16 +527,16 @@
       "period": {
         "month": {
           "cur": {
-            "key": "2026-11",
-            "label": "2026年11月",
+            "key": "2026-12",
+            "label": "2026年12月",
             "n": 0,
             "amountYi": 0.0,
             "amountCount": 0,
             "industries": {}
           },
           "prev": {
-            "key": "2026-10",
-            "label": "2026年10月",
+            "key": "2026-11",
+            "label": "2026年11月",
             "n": 0,
             "amountYi": 0.0,
             "amountCount": 0,
@@ -795,16 +786,16 @@
       "period": {
         "month": {
           "cur": {
-            "key": "2026-11",
-            "label": "2026年11月",
+            "key": "2026-12",
+            "label": "2026年12月",
             "n": 0,
             "amountYi": 0.0,
             "amountCount": 0,
             "industries": {}
           },
           "prev": {
-            "key": "2026-10",
-            "label": "2026年10月",
+            "key": "2026-11",
+            "label": "2026年11月",
             "n": 0,
             "amountYi": 0.0,
             "amountCount": 0,
@@ -1248,6 +1239,14 @@
       "period": {
         "month": {
           "cur": {
+            "key": "2026-12",
+            "label": "2026年12月",
+            "n": 0,
+            "amountYi": 0.0,
+            "amountCount": 0,
+            "industries": {}
+          },
+          "prev": {
             "key": "2026-11",
             "label": "2026年11月",
             "n": 24,
@@ -1261,20 +1260,7 @@
               "REITs 注册": 5
             }
           },
-          "prev": {
-            "key": "2026-10",
-            "label": "2026年10月",
-            "n": 34,
-            "amountYi": 0.0,
-            "amountCount": 0,
-            "industries": {
-              "首发上市（IPO）": 3,
-              "其他审核": 10,
-              "机构资格": 11,
-              "再融资": 10
-            }
-          },
-          "deltaPct": -29.4,
+          "deltaPct": -100.0,
           "deltaAmountPct": null
         },
         "quarter": {
@@ -1462,241 +1448,44 @@
       "industries": {
         "month": [
           {
+            "name": "REITs 注册",
+            "cur": 0,
+            "prev": 5,
+            "deltaPct": -100.0,
+            "items": [],
+            "totalItems": 0
+          },
+          {
             "name": "其他审核",
-            "cur": 6,
-            "prev": 10,
-            "deltaPct": -40.0,
-            "items": [
-              {
-                "title": "中国证监会严肃查处两起编造传播证券市场误导性信息案件",
-                "url": "https://www.csrc.gov.cn/csrc/c100028/c7673660/content.shtml",
-                "date": "2026-11-27",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "L1 政策速览"
-              },
-              {
-                "title": "自然资源部国家发展改革委中国人民银行金融监管总局中国证监会关于印发《海洋产业投融资指导目录（2026版）》的通知",
-                "url": "https://www.gov.cn/zhengce/zhengceku/202611/content_7086964.htm",
-                "date": "2026-11-20",
-                "org": "发改委",
-                "amountYi": null,
-                "src": "gov.cn 政策库"
-              },
-              {
-                "title": "关于同意浙江金道科技股份有限公司向不特定对象发行可转换公司债券注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c105922/c7672022/content.shtml",
-                "date": "2026-11-20",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "证券监管部门联合公安机关依法处罚编造传播资本市场虚假信息行为公布4起典型案例",
-                "url": "https://www.csrc.gov.cn/csrc/c100028/c7671953/content.shtml",
-                "date": "2026-11-20",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "L1 政策速览"
-              },
-              {
-                "title": "基金会管理条例",
-                "url": "https://www.gov.cn/zhengce/zhengceku/202611/content_7085662.htm",
-                "date": "2026-11-10",
-                "org": "国务院",
-                "amountYi": null,
-                "src": "gov.cn 政策库"
-              },
-              {
-                "title": "中国证监会与阿曼金融服务管理局签署《证券期货监管合作谅解备忘录》",
-                "url": "https://www.csrc.gov.cn/csrc/c100028/c7668983/content.shtml",
-                "date": "2026-11-05",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "L1 政策速览"
-              }
-            ],
-            "totalItems": 6
+            "cur": 0,
+            "prev": 6,
+            "deltaPct": -100.0,
+            "items": [],
+            "totalItems": 0
           },
           {
             "name": "再融资",
-            "cur": 6,
-            "prev": 10,
-            "deltaPct": -40.0,
-            "items": [
-              {
-                "title": "关于同意重庆美利信科技股份有限公司向特定对象发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c105922/c7672040/content.shtml",
-                "date": "2026-11-20",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意银川威力传动技术股份有限公司向特定对象发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c105922/c7672029/content.shtml",
-                "date": "2026-11-20",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意江西靖安农村商业银行股份有限公司向特定对象发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101830/c7673736/content.shtml",
-                "date": "2026-11-19",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意江西崇仁农村商业银行股份有限公司向特定对象发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101830/c7672225/content.shtml",
-                "date": "2026-11-17",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意江西资溪农村商业银行股份有限公司向特定对象发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101830/c7672217/content.shtml",
-                "date": "2026-11-10",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意江苏盱眙农村商业银行股份有限公司向特定对象发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101830/c7672221/content.shtml",
-                "date": "2026-11-04",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              }
-            ],
-            "totalItems": 6
-          },
-          {
-            "name": "REITs 注册",
-            "cur": 5,
-            "prev": 0,
-            "deltaPct": 100.0,
-            "items": [
-              {
-                "title": "关于准予红土创新星河集团封闭式商业不动产证券投资基金注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101895/c7668371/content.shtml",
-                "date": "2026-11-05",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于准予东方红申能股份新能源封闭式基础设施证券投资基金注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101895/c7668353/content.shtml",
-                "date": "2026-11-05",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于准予华夏大悦城封闭式商业不动产证券投资基金注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101895/c7668366/content.shtml",
-                "date": "2026-11-03",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于准予华夏华润置地封闭式商业不动产证券投资基金注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101895/c7668357/content.shtml",
-                "date": "2026-11-03",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于准予建信天津临港发展集团港口封闭式基础设施证券投资基金注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101895/c7668355/content.shtml",
-                "date": "2026-11-03",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              }
-            ],
-            "totalItems": 5
+            "cur": 0,
+            "prev": 6,
+            "deltaPct": -100.0,
+            "items": [],
+            "totalItems": 0
           },
           {
             "name": "机构资格",
-            "cur": 5,
-            "prev": 11,
-            "deltaPct": -54.5,
-            "items": [
-              {
-                "title": "关于核准银河基金管理有限公司合格境内机构投资者资格的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101888/c7673655/content.shtml",
-                "date": "2026-11-20",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于核准华源证券股份有限公司变更主要股东的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101846/c7673658/content.shtml",
-                "date": "2026-11-20",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于核准东财基金管理有限公司私募资产管理业务资格的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101889/c7672159/content.shtml",
-                "date": "2026-11-16",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于核准路博迈基金管理（中国）有限公司合格境内机构投资者资格的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101888/c7669280/content.shtml",
-                "date": "2026-11-05",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于核准泉果基金管理有限公司变更持股5%以上股东的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101881/c7669336/content.shtml",
-                "date": "2026-11-03",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              }
-            ],
-            "totalItems": 5
+            "cur": 0,
+            "prev": 5,
+            "deltaPct": -100.0,
+            "items": [],
+            "totalItems": 0
           },
           {
             "name": "首发上市（IPO）",
-            "cur": 2,
-            "prev": 3,
-            "deltaPct": -33.3,
-            "items": [
-              {
-                "title": "关于同意江苏耀坤液压股份有限公司首次公开发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c106385/c7670733/content.shtml",
-                "date": "2026-11-13",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意广东保伦电子股份有限公司首次公开发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c106385/c7669312/content.shtml",
-                "date": "2026-11-06",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              }
-            ],
-            "totalItems": 2
+            "cur": 0,
+            "prev": 2,
+            "deltaPct": -100.0,
+            "items": [],
+            "totalItems": 0
           }
         ],
         "quarter": [
@@ -2319,17 +2108,17 @@
   ],
   "movers": {
     "month": {
-      "up": [
+      "up": [],
+      "down": [
         {
           "name": "综合与其他",
-          "cur": 1,
-          "prev": 0,
-          "delta": 1,
-          "deltaPct": 100.0,
-          "url": "https://zyhj.mof.gov.cn/zcfb/202611/t20261103_4003960.htm"
+          "cur": 0,
+          "prev": 1,
+          "delta": -1,
+          "deltaPct": -100.0,
+          "url": ""
         }
       ],
-      "down": [],
       "flat": []
     },
     "quarter": {
@@ -2344,7 +2133,7 @@
           "url": "https://zyhj.mof.gov.cn/zcfb/202611/t20261103_4003960.htm"
         },
         {
-          "name": "教科文卫",
+          "name": "金融与资本",
           "cur": 0,
           "prev": 1,
           "delta": -1,
@@ -2352,7 +2141,7 @@
           "url": ""
         },
         {
-          "name": "金融与资本",
+          "name": "教科文卫",
           "cur": 0,
           "prev": 1,
           "delta": -1,
@@ -2457,20 +2246,20 @@
           "url": "https://www.gov.cn/zhengce/zhengceku/202601/content_7055567.htm"
         },
         {
-          "name": "交通基础设施",
-          "cur": 1,
-          "prev": 1,
-          "delta": 0,
-          "deltaPct": 0.0,
-          "url": "https://www.gov.cn/zhengce/zhengceku/202601/content_7054151.htm"
-        },
-        {
           "name": "金融与资本",
           "cur": 1,
           "prev": 1,
           "delta": 0,
           "deltaPct": 0.0,
           "url": "https://jrs.mof.gov.cn/zhengcefabu/phjr/202609/t20260929_3998312.htm"
+        },
+        {
+          "name": "交通基础设施",
+          "cur": 1,
+          "prev": 1,
+          "delta": 0,
+          "deltaPct": 0.0,
+          "url": "https://www.gov.cn/zhengce/zhengceku/202601/content_7054151.htm"
         }
       ]
     }
