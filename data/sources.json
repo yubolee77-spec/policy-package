@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02 07:08",
+ "generatedAt": "2026-12-02 10:06",
  "cards": [
   {
    "key": "policy",
@@ -16,7 +16,7 @@
    },
    "stale": false,
    "total": 94,
-   "fetchedAt": "2026-12-02 07:08",
+   "fetchedAt": "2026-12-02 10:06",
    "ageDays": 2
   },
   {
@@ -26,17 +26,17 @@
    "indexLabel": "财政部预算司·国债发行",
    "include": "国债",
    "exclude": "会见|会谈|座谈|巡视|招聘|任免|公示|考试|培训",
-   "href": "https://bgt.mof.gov.cn/zhuantilanmu/rdwyh/czyw/202612/t20261201_4005659.htm",
+   "href": "https://bgt.mof.gov.cn/zhuantilanmu/rdwyh/czyw/202612/t20261202_4005754.htm",
    "latest": {
-    "title": "关于2026年记账式贴现（七十八期）国债发行工作有关事宜的通知",
-    "url": "https://bgt.mof.gov.cn/zhuantilanmu/rdwyh/czyw/202612/t20261201_4005659.htm",
-    "date": "2026-12-01",
+    "title": "财政部将于12月在香港发行90亿元人民币国债",
+    "url": "https://bgt.mof.gov.cn/zhuantilanmu/rdwyh/czyw/202612/t20261202_4005754.htm",
+    "date": "2026-12-02",
     "source": "财政部"
    },
    "stale": false,
-   "total": 13,
-   "fetchedAt": "2026-12-02 07:08",
-   "ageDays": 1
+   "total": 14,
+   "fetchedAt": "2026-12-02 10:06",
+   "ageDays": 0
   },
   {
    "key": "localbond",
@@ -53,8 +53,8 @@
     "source": "gov.cn 文件库"
    },
    "stale": false,
-   "total": 11,
-   "fetchedAt": "2026-12-02 07:08",
+   "total": 4,
+   "fetchedAt": "2026-12-02 10:06",
    "ageDays": 397
   },
   {
@@ -72,7 +72,7 @@
    },
    "stale": false,
    "total": 210,
-   "fetchedAt": "2026-12-02 07:08",
+   "fetchedAt": "2026-12-02 10:06",
    "ageDays": 0
   }
  ],

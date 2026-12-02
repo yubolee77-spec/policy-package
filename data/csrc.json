@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-02 07:05",
- "mediaFetchedAt": "2026-12-02 07:05",
+ "generatedAt": "2026-12-02 10:02",
+ "mediaFetchedAt": "2026-12-02 10:02",
  "mediaStale": false,
  "mediaChannels": {
-  "eastmoney": 16,
+  "eastmoney": 13,
   "papers": 0
  },
  "kpi": {
-  "penaltyTotal": 229,
-  "penaltyMonth": 11,
+  "penaltyTotal": 228,
+  "penaltyMonth": 12,
   "approvalTotal": 173,
   "approvalMonth": 0,
   "reitsApproved30d": 5,
@@ -41,6 +41,16 @@
    "docNo": "",
    "party": "兰州亚成生物科技股份有限公司",
    "url": "https://www.csrc.gov.cn/gansu/c101379/c7674183/content.shtml"
+  },
+  {
+   "date": "2026-12-01",
+   "channel": "监管工作",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "辖区市场统计月报（2026年10月）",
+   "docNo": "",
+   "party": "2026年10月",
+   "url": "https://www.csrc.gov.cn/zhejiang/c103949/c7673913/content.shtml"
   },
   {
    "date": "2026-12-01",
@@ -341,6 +351,16 @@
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/guangxi/c104674/c7673434/content.shtml"
+  },
+  {
+   "date": "2026-11-27",
+   "channel": "通知公告",
+   "column": "辖区监管动态",
+   "tag": "警示函",
+   "title": "关于对西安天泽房地产土地资产评估有限公司采取出具警示函措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/shaanxi/c104628/c7674370/content.shtml"
   },
   {
    "date": "2026-11-27",
@@ -793,16 +813,6 @@
    "url": "https://www.csrc.gov.cn/guangdong/c104560/c7672706/content.shtml"
   },
   {
-   "date": "2026-11-24",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "监管谈话",
-   "title": "关于对白杨采取监管谈话的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/shanxi/c103686/c7672584/content.shtml"
-  },
-  {
    "date": "2026-11-23",
    "channel": "监管工作",
    "column": "辖区监管动态",
@@ -1091,26 +1101,6 @@
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/ningxia/c101455/c7670500/content.shtml"
-  },
-  {
-   "date": "2026-11-12",
-   "channel": "监管工作",
-   "column": "辖区监管动态",
-   "tag": "警示函",
-   "title": "关于对长春长发私募基金管理有限公司采取出具警示函措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/jilin/c103788/c7670476/content.shtml"
-  },
-  {
-   "date": "2026-11-12",
-   "channel": "监管工作",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "聚焦专精特新  促高质量发展——全国股转系统（北交所）联合调研重点企业",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/qingdao/c101719/c7670447/content.shtml"
   },
   {
    "date": "2026-10-23",
