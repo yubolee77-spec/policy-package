@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-02 16:21",
- "mediaFetchedAt": "2026-12-02 16:21",
+ "generatedAt": "2026-12-02 20:09",
+ "mediaFetchedAt": "2026-12-02 20:09",
  "mediaStale": false,
  "mediaChannels": {
-  "eastmoney": 13,
+  "eastmoney": 18,
   "papers": 0
  },
  "kpi": {
@@ -15,7 +15,7 @@
   "ipoApproved30d": 2,
   "mediaTotal": 120,
   "mediaStrong": 90,
-  "activeTotal": 194,
+  "activeTotal": 196,
   "successTotal": 151,
   "cycleRecentAvg": 268,
   "cyclePrevAvg": 260,
@@ -456,6 +456,16 @@
    "date": "2026-11-27",
    "channel": "行政监管措施",
    "column": "监管措施",
+   "tag": "责令改正",
+   "title": "关于对河南省黄淮资产管理有限公司采取责令改正行政监管措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/henan/c104282/c7674465/content.shtml"
+  },
+  {
+   "date": "2026-11-27",
+   "channel": "行政监管措施",
+   "column": "监管措施",
    "tag": "警示函",
    "title": "关于对胡军采取出具警示函措施的决定",
    "docNo": "",
@@ -841,16 +851,6 @@
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/tianjin/c103610/c7672782/content.shtml"
-  },
-  {
-   "date": "2026-11-24",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "监管措施",
-   "title": "中国证券监督管理委员会广西监管局行政监管措施决定书〔2026〕23号",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/guangxi/c104674/c7672724/content.shtml"
   },
   {
    "date": "2026-11-23",
@@ -4067,6 +4067,53 @@
    "strong": true
   },
   {
+   "date": "2026-12-02",
+   "media": "第一财经",
+   "title": "首单央企产业集团自贸离岸债落地，7家境内承销商实质性参与",
+   "url": "http://bank.eastmoney.com/a/202612023945480080.html",
+   "keyword": "首单",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-02",
+   "media": "每日经济新闻",
+   "title": "小米发布具身领域首个通用具身多视角生成与编辑模型：Xiaomi-Robotics-U1",
+   "url": "http://finance.eastmoney.com/a/202612023945462813.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-02",
+   "media": "财联社",
+   "title": "字节推出全球首个沉浸视频生成模型Seedance Space",
+   "url": "http://finance.eastmoney.com/a/202612023945396211.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-02",
+   "media": "上海证券报·中国证券网",
+   "title": "医渡科技参与世界数据组织医疗健康专委会首批共建计划",
+   "url": "http://finance.eastmoney.com/a/202612023945392662.html",
+   "keyword": "首批",
+   "topics": [
+    "算力/AI"
+   ],
+   "strong": true
+  },
+  {
+   "date": "2026-12-02",
+   "media": "财联社",
+   "title": "国家发改委组织召开首批标志性重大应用场景建设动员部署会议",
+   "url": "http://finance.eastmoney.com/a/202612023945394849.html",
+   "keyword": "首批",
+   "topics": [],
+   "strong": false
+  },
+  {
    "date": "2026-12-01",
    "media": "科创板日报",
    "title": "三星重工瞄准全球首个大型漂浮式数据中心",
@@ -5149,64 +5196,15 @@
    "keyword": "首个",
    "topics": [],
    "strong": true
-  },
-  {
-   "date": "2026-11-24",
-   "media": "21世纪经济报道",
-   "title": "针对AI深度伪造、模型投毒 我国牵头编制全球首个国际标准提案",
-   "url": "http://finance.eastmoney.com/a/202611243938790659.html",
-   "keyword": "首个",
-   "topics": [
-    "算力/AI"
-   ],
-   "strong": true
-  },
-  {
-   "date": "2026-11-24",
-   "media": "第一财经",
-   "title": "AI洗牌外贸十强城市，中西部首个万亿外贸城市要来了",
-   "url": "http://finance.eastmoney.com/a/202611243938659027.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-11-24",
-   "media": "中国新闻网",
-   "title": "中国牵头推动全球首个生成式人工智能治理国际标准提案",
-   "url": "http://finance.eastmoney.com/a/202611243938722522.html",
-   "keyword": "首个",
-   "topics": [
-    "算力/AI"
-   ],
-   "strong": true
-  },
-  {
-   "date": "2026-11-24",
-   "media": "中国新闻网",
-   "title": "民航首个“一网统管”数字化转型方案在海南机场试点落地",
-   "url": "http://finance.eastmoney.com/a/202611243938590238.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-11-24",
-   "media": "证券时报",
-   "title": "首批18只主动ETF上市 合计成交80亿元",
-   "url": "http://finance.eastmoney.com/a/202611243937743183.html",
-   "keyword": "首批",
-   "topics": [],
-   "strong": false
   }
  ],
  "review": {
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "total": 4405,
   "pipelineTotal": 815,
-  "activeTotal": 194,
+  "activeTotal": 196,
   "successTotal": 151,
-  "failTotal": 191,
+  "failTotal": 192,
   "stages": [
    {
     "name": "已受理",
@@ -5215,7 +5213,7 @@
    },
    {
     "name": "已问询",
-    "count": 159,
+    "count": 161,
     "kind": "active"
    },
    {
@@ -5235,7 +5233,7 @@
    },
    {
     "name": "已终止 / 撤回",
-    "count": 191,
+    "count": 192,
     "kind": "fail"
    }
   ],
@@ -5578,6 +5576,16 @@
    }
   ],
   "recentActive": [
+   {
+    "date": "2026-12-02",
+    "acceptDate": "2025-12-29",
+    "company": "西安新通药物研究股份有限公司",
+    "market": "科创板",
+    "industry": "医药制造业",
+    "state": "已问询",
+    "region": "陕西",
+    "sponsor": "中信证券股份有限公司"
+   },
    {
     "date": "2026-12-01",
     "acceptDate": "2026-06-08",
@@ -5967,16 +5975,6 @@
     "state": "上市委会议通过",
     "region": "江苏省 苏州市",
     "sponsor": "中信建投证券股份有限公司"
-   },
-   {
-    "date": "2026-11-05",
-    "acceptDate": "2026-06-29",
-    "company": "中机试验装备股份有限公司",
-    "market": "北交所",
-    "industry": "仪器仪表制造业",
-    "state": "已问询",
-    "region": "吉林省 长春市",
-    "sponsor": "东北证券股份有限公司"
    }
   ]
  }
