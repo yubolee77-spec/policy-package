@@ -1,8 +1,99 @@
 {
-  "lastUpdated": "2026-12-04",
-  "fetchedAt": "2026-12-04 13:30",
+  "lastUpdated": "2026-12-05",
+  "fetchedAt": "2026-12-05 02:09",
   "monthLabel": "2026年12月",
   "timeline": [
+    {
+      "title": "中国证监会举行宪法宣誓仪式",
+      "desc": "证监会最新动态",
+      "url": "https://www.csrc.gov.cn/csrc/c100028/c7675464/content.shtml",
+      "date": "2026-12-04",
+      "summary": "",
+      "tier": "dept",
+      "keywords": [
+        {
+          "type": "ding",
+          "text": "坚决"
+        },
+        {
+          "type": "deg",
+          "text": "持续"
+        },
+        {
+          "type": "deg",
+          "text": "深入"
+        },
+        {
+          "type": "verb",
+          "text": "监管"
+        }
+      ],
+      "keySentence": "深刻把握资本市场工作的政治性、人民性，深入学习习近平党建思想，全面贯彻党的二十届五中全会精神，自觉锤炼党性，坚决走好践行“两个维护”第一方阵。"
+    },
+    {
+      "title": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
+      "desc": "证监会最新动态",
+      "url": "https://www.csrc.gov.cn/csrc/c100028/c7675085/content.shtml",
+      "date": "2026-12-04",
+      "summary": "",
+      "tier": "dept",
+      "keywords": [
+        {
+          "type": "ding",
+          "text": "加强"
+        },
+        {
+          "type": "ding",
+          "text": "有力"
+        },
+        {
+          "type": "deg",
+          "text": "深入"
+        },
+        {
+          "type": "deg",
+          "text": "精准"
+        }
+      ],
+      "keySentence": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见。"
+    },
+    {
+      "title": "中国证监会就《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
+      "desc": "证监会最新动态",
+      "url": "https://www.csrc.gov.cn/csrc/c100028/c7675034/content.shtml",
+      "date": "2026-12-04",
+      "summary": "",
+      "tier": "dept",
+      "keywords": [
+        {
+          "type": "ding",
+          "text": "加强"
+        },
+        {
+          "type": "deg",
+          "text": "深入"
+        },
+        {
+          "type": "deg",
+          "text": "系统"
+        },
+        {
+          "type": "verb",
+          "text": "推动"
+        }
+      ],
+      "keySentence": "中国证监会就《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》公开征求意见。"
+    },
+    {
+      "title": "2026年11月下旬流通领域重要生产资料市场价格变动情况",
+      "desc": "国家统计局最新数据发布",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+      "date": "2026-12-03",
+      "summary": "",
+      "tier": "dept",
+      "keywords": [],
+      "keySentence": "流通领域重要生产资料市场价格，是指重要生产资料经营企业的批发和销售价格。"
+    },
     {
       "title": "工业和信息化部办公厅关于开展“智赋万企”人工智能赋能中小企业全国行活动的通知",
       "desc": "工信部最新政策文件",
@@ -84,9 +175,7 @@
       "summary": "",
       "tier": "dept",
       "keywords": [],
-      "keySentence": "版权所有:国家统计局联系我们服务条款网站地图。",
-      "carried": true,
-      "carriedFrom": "2026-12-04 05:49"
+      "keySentence": "版权所有:国家统计局联系我们服务条款网站地图。"
     },
     {
       "title": "《中国儿童发展纲要（2021—2030年）》中期统计监测报告",
@@ -96,9 +185,7 @@
       "summary": "",
       "tier": "dept",
       "keywords": [],
-      "keySentence": "版权所有:国家统计局联系我们服务条款网站地图。",
-      "carried": true,
-      "carriedFrom": "2026-12-04 05:49"
+      "keySentence": "版权所有:国家统计局联系我们服务条款网站地图。"
     },
     {
       "title": "2026年11月中国采购经理指数运行情况",
@@ -108,9 +195,7 @@
       "summary": "",
       "tier": "dept",
       "keywords": [],
-      "keySentence": "表2中国制造业PMI其他相关指标情况（经季节调整）。",
-      "carried": true,
-      "carriedFrom": "2026-12-04 05:49"
+      "keySentence": "表2中国制造业PMI其他相关指标情况（经季节调整）。"
     },
     {
       "title": "中国证监会传达学习贯彻国务院常务会议精神",
@@ -203,9 +288,7 @@
       "summary": "",
       "tier": "dept",
       "keywords": [],
-      "keySentence": "表22026年1-10月份规模以上工业企业经济效益指标。",
-      "carried": true,
-      "carriedFrom": "2026-12-04 05:49"
+      "keySentence": "表22026年1-10月份规模以上工业企业经济效益指标。"
     },
     {
       "title": "三部门关于印发《新一代通信网建设实施方案》的通知",
@@ -246,16 +329,6 @@
       "keySentence": ""
     },
     {
-      "title": "吴清主席会见印度驻华大使魏嘉盟",
-      "desc": "证监会最新动态",
-      "url": "https://www.csrc.gov.cn/csrc/c106311/c7672435/content.shtml",
-      "date": "2026-11-23",
-      "summary": "",
-      "tier": "dept",
-      "keywords": [],
-      "keySentence": "双方就全球金融市场形势、中印资本市场改革发展及增进务实合作等议题交换了意见。"
-    },
-    {
       "title": "2026年11月中旬流通领域重要生产资料市场价格变动情况",
       "desc": "国家统计局最新数据发布",
       "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261123_1965935.html",
@@ -263,51 +336,7 @@
       "summary": "",
       "tier": "dept",
       "keywords": [],
-      "keySentence": "流通领域重要生产资料市场价格，是指重要生产资料经营企业的批发和销售价格。",
-      "carried": true,
-      "carriedFrom": "2026-12-04 05:49"
-    },
-    {
-      "title": "证券监管部门联合公安机关依法处罚编造传播资本市场虚假信息行为 公布4起典型案例",
-      "desc": "证监会最新动态",
-      "url": "https://www.csrc.gov.cn/csrc/c100028/c7671953/content.shtml",
-      "date": "2026-11-20",
-      "summary": "",
-      "tier": "dept",
-      "keywords": [
-        {
-          "type": "ding",
-          "text": "有力"
-        },
-        {
-          "type": "deg",
-          "text": "进一步"
-        },
-        {
-          "type": "verb",
-          "text": "推动"
-        },
-        {
-          "type": "verb",
-          "text": "实施"
-        }
-      ],
-      "keySentence": "卢某对某APP人工智能生成的“游戏等互联网增值服务增值税税率将从6%调高至32%”相关信息未加甄别上传网络，陈某看到后转发至本人自媒体账号，进一步扩大谣言传播。"
-    },
-    {
-      "title": "中国证监会新闻发言人答记者问",
-      "desc": "证监会最新动态",
-      "url": "https://www.csrc.gov.cn/csrc/c100028/c7671451/content.shtml",
-      "date": "2026-11-18",
-      "summary": "",
-      "tier": "dept",
-      "keywords": [
-        {
-          "type": "verb",
-          "text": "监管"
-        }
-      ],
-      "keySentence": "问：近日，发现互联网上传播“监管要求基金公司上报全部产品AI敞口”相关信息，请问这一情况是否属实。"
+      "keySentence": "流通领域重要生产资料市场价格，是指重要生产资料经营企业的批发和销售价格。"
     },
     {
       "title": "两部门关于印发《以标准提升引领轻工业优化升级实施方案》的通知",
@@ -336,9 +365,7 @@
       "summary": "",
       "tier": "dept",
       "keywords": [],
-      "keySentence": "版权所有:国家统计局联系我们服务条款网站地图。",
-      "carried": true,
-      "carriedFrom": "2026-12-04 05:49"
+      "keySentence": "版权所有:国家统计局联系我们服务条款网站地图。"
     },
     {
       "title": "2026年10月份规模以上工业增加值增长4.8%",
@@ -353,21 +380,7 @@
           "text": "实施"
         }
       ],
-      "keySentence": "利用该指标，可以判断短期工业经济的运行走势和经济的景气程度，也是制定和调整经济政策、实施宏观调控的重要参考和依据。",
-      "carried": true,
-      "carriedFrom": "2026-12-04 05:49"
-    },
-    {
-      "title": "2026年1—10月份全国固定资产投资基本情况",
-      "desc": "国家统计局最新数据发布",
-      "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965841.html",
-      "date": "2026-11-16",
-      "summary": "",
-      "tier": "dept",
-      "keywords": [],
-      "keySentence": "固定资产投资（不含农户）：是以货币形式表现的在一定时期内完成的建造和购置固定资产的工作量以及与此有关的费用的总称。",
-      "carried": true,
-      "carriedFrom": "2026-12-04 05:49"
+      "keySentence": "利用该指标，可以判断短期工业经济的运行走势和经济的景气程度，也是制定和调整经济政策、实施宏观调控的重要参考和依据。"
     },
     {
       "title": "关于印发《“十五五”新型储能实施方案》的通知",
@@ -8798,6 +8811,87 @@
     ],
     "证监会最新动态": [
       {
+        "title": "中国证监会举行宪法宣誓仪式",
+        "desc": "证监会最新动态",
+        "url": "https://www.csrc.gov.cn/csrc/c100028/c7675464/content.shtml",
+        "date": "2026-12-04",
+        "summary": "",
+        "tier": "dept",
+        "keywords": [
+          {
+            "type": "ding",
+            "text": "坚决"
+          },
+          {
+            "type": "deg",
+            "text": "持续"
+          },
+          {
+            "type": "deg",
+            "text": "深入"
+          },
+          {
+            "type": "verb",
+            "text": "监管"
+          }
+        ],
+        "keySentence": "深刻把握资本市场工作的政治性、人民性，深入学习习近平党建思想，全面贯彻党的二十届五中全会精神，自觉锤炼党性，坚决走好践行“两个维护”第一方阵。"
+      },
+      {
+        "title": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
+        "desc": "证监会最新动态",
+        "url": "https://www.csrc.gov.cn/csrc/c100028/c7675085/content.shtml",
+        "date": "2026-12-04",
+        "summary": "",
+        "tier": "dept",
+        "keywords": [
+          {
+            "type": "ding",
+            "text": "加强"
+          },
+          {
+            "type": "ding",
+            "text": "有力"
+          },
+          {
+            "type": "deg",
+            "text": "深入"
+          },
+          {
+            "type": "deg",
+            "text": "精准"
+          }
+        ],
+        "keySentence": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见。"
+      },
+      {
+        "title": "中国证监会就《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
+        "desc": "证监会最新动态",
+        "url": "https://www.csrc.gov.cn/csrc/c100028/c7675034/content.shtml",
+        "date": "2026-12-04",
+        "summary": "",
+        "tier": "dept",
+        "keywords": [
+          {
+            "type": "ding",
+            "text": "加强"
+          },
+          {
+            "type": "deg",
+            "text": "深入"
+          },
+          {
+            "type": "deg",
+            "text": "系统"
+          },
+          {
+            "type": "verb",
+            "text": "推动"
+          }
+        ],
+        "keySentence": "中国证监会就《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》公开征求意见。"
+      },
+      {
         "title": "中国证监会传达学习贯彻国务院常务会议精神",
         "desc": "证监会最新动态",
         "url": "https://www.csrc.gov.cn/csrc/c100028/c7673674/content.shtml",
@@ -8879,58 +8973,6 @@
           }
         ],
         "keySentence": "要依法强化资本市场全链条监管，坚决查处财务造假、违规减持等行为，有效保护投资者合法权益。"
-      },
-      {
-        "title": "吴清主席会见印度驻华大使魏嘉盟",
-        "desc": "证监会最新动态",
-        "url": "https://www.csrc.gov.cn/csrc/c106311/c7672435/content.shtml",
-        "date": "2026-11-23",
-        "summary": "",
-        "tier": "dept",
-        "keywords": [],
-        "keySentence": "双方就全球金融市场形势、中印资本市场改革发展及增进务实合作等议题交换了意见。"
-      },
-      {
-        "title": "证券监管部门联合公安机关依法处罚编造传播资本市场虚假信息行为 公布4起典型案例",
-        "desc": "证监会最新动态",
-        "url": "https://www.csrc.gov.cn/csrc/c100028/c7671953/content.shtml",
-        "date": "2026-11-20",
-        "summary": "",
-        "tier": "dept",
-        "keywords": [
-          {
-            "type": "ding",
-            "text": "有力"
-          },
-          {
-            "type": "deg",
-            "text": "进一步"
-          },
-          {
-            "type": "verb",
-            "text": "推动"
-          },
-          {
-            "type": "verb",
-            "text": "实施"
-          }
-        ],
-        "keySentence": "卢某对某APP人工智能生成的“游戏等互联网增值服务增值税税率将从6%调高至32%”相关信息未加甄别上传网络，陈某看到后转发至本人自媒体账号，进一步扩大谣言传播。"
-      },
-      {
-        "title": "中国证监会新闻发言人答记者问",
-        "desc": "证监会最新动态",
-        "url": "https://www.csrc.gov.cn/csrc/c100028/c7671451/content.shtml",
-        "date": "2026-11-18",
-        "summary": "",
-        "tier": "dept",
-        "keywords": [
-          {
-            "type": "verb",
-            "text": "监管"
-          }
-        ],
-        "keySentence": "问：近日，发现互联网上传播“监管要求基金公司上报全部产品AI敞口”相关信息，请问这一情况是否属实。"
       },
       {
         "title": "2024年4月12日新闻发布会",
@@ -9128,6 +9170,16 @@
     ],
     "国家统计局最新数据发布": [
       {
+        "title": "2026年11月下旬流通领域重要生产资料市场价格变动情况",
+        "desc": "国家统计局最新数据发布",
+        "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+        "date": "2026-12-03",
+        "summary": "",
+        "tier": "dept",
+        "keywords": [],
+        "keySentence": "流通领域重要生产资料市场价格，是指重要生产资料经营企业的批发和销售价格。"
+      },
+      {
         "title": "《中国妇女发展纲要（2021—2030年）》中期统计监测报告",
         "desc": "国家统计局最新数据发布",
         "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965972.html",
@@ -9135,9 +9187,7 @@
         "summary": "",
         "tier": "dept",
         "keywords": [],
-        "keySentence": "版权所有:国家统计局联系我们服务条款网站地图。",
-        "carried": true,
-        "carriedFrom": "2026-12-04 05:49"
+        "keySentence": "版权所有:国家统计局联系我们服务条款网站地图。"
       },
       {
         "title": "《中国儿童发展纲要（2021—2030年）》中期统计监测报告",
@@ -9147,9 +9197,7 @@
         "summary": "",
         "tier": "dept",
         "keywords": [],
-        "keySentence": "版权所有:国家统计局联系我们服务条款网站地图。",
-        "carried": true,
-        "carriedFrom": "2026-12-04 05:49"
+        "keySentence": "版权所有:国家统计局联系我们服务条款网站地图。"
       },
       {
         "title": "2026年11月中国采购经理指数运行情况",
@@ -9159,9 +9207,7 @@
         "summary": "",
         "tier": "dept",
         "keywords": [],
-        "keySentence": "表2中国制造业PMI其他相关指标情况（经季节调整）。",
-        "carried": true,
-        "carriedFrom": "2026-12-04 05:49"
+        "keySentence": "表2中国制造业PMI其他相关指标情况（经季节调整）。"
       },
       {
         "title": "2026年1—10月份全国规模以上工业企业利润增长16.0%",
@@ -9171,9 +9217,7 @@
         "summary": "",
         "tier": "dept",
         "keywords": [],
-        "keySentence": "表22026年1-10月份规模以上工业企业经济效益指标。",
-        "carried": true,
-        "carriedFrom": "2026-12-04 05:49"
+        "keySentence": "表22026年1-10月份规模以上工业企业经济效益指标。"
       },
       {
         "title": "2026年11月中旬流通领域重要生产资料市场价格变动情况",
@@ -9183,9 +9227,7 @@
         "summary": "",
         "tier": "dept",
         "keywords": [],
-        "keySentence": "流通领域重要生产资料市场价格，是指重要生产资料经营企业的批发和销售价格。",
-        "carried": true,
-        "carriedFrom": "2026-12-04 05:49"
+        "keySentence": "流通领域重要生产资料市场价格，是指重要生产资料经营企业的批发和销售价格。"
       },
       {
         "title": "10月份国民经济运行总体平稳、向新向优",
@@ -9195,9 +9237,7 @@
         "summary": "",
         "tier": "dept",
         "keywords": [],
-        "keySentence": "版权所有:国家统计局联系我们服务条款网站地图。",
-        "carried": true,
-        "carriedFrom": "2026-12-04 05:49"
+        "keySentence": "版权所有:国家统计局联系我们服务条款网站地图。"
       },
       {
         "title": "2026年10月份规模以上工业增加值增长4.8%",
@@ -9212,21 +9252,7 @@
             "text": "实施"
           }
         ],
-        "keySentence": "利用该指标，可以判断短期工业经济的运行走势和经济的景气程度，也是制定和调整经济政策、实施宏观调控的重要参考和依据。",
-        "carried": true,
-        "carriedFrom": "2026-12-04 05:49"
-      },
-      {
-        "title": "2026年1—10月份全国固定资产投资基本情况",
-        "desc": "国家统计局最新数据发布",
-        "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965841.html",
-        "date": "2026-11-16",
-        "summary": "",
-        "tier": "dept",
-        "keywords": [],
-        "keySentence": "固定资产投资（不含农户）：是以货币形式表现的在一定时期内完成的建造和购置固定资产的工作量以及与此有关的费用的总称。",
-        "carried": true,
-        "carriedFrom": "2026-12-04 05:49"
+        "keySentence": "利用该指标，可以判断短期工业经济的运行走势和经济的景气程度，也是制定和调整经济政策、实施宏观调控的重要参考和依据。"
       }
     ],
     "交易所最新公告": [
@@ -9252,9 +9278,5 @@
         "summary": ""
       }
     ]
-  },
-  "carriedSources": {
-    "国家统计局最新数据发布": 8
-  },
-  "carriedFrom": "2026-12-04 05:49"
+  }
 }
