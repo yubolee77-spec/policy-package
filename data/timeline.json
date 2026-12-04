@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-04 05:57",
+ "generatedAt": "2026-12-04 13:35",
  "month": 12,
  "hotPeriod": "12月",
- "candidateCount": 337,
+ "candidateCount": 338,
  "nodes": {
   "1-2月": {
    "status": "pass",
@@ -385,6 +385,14 @@
   "12月": {
    "status": "hot",
    "docs": [
+    {
+     "label": "2026-12-04 · “波澜不惊”凸显能源安全底气（经济日报）",
+     "title": "“波澜不惊”凸显能源安全底气",
+     "url": "http://paper.ce.cn/pc/content/202612/04/content_342912.html",
+     "date": "2026-12-04",
+     "source": "经济日报",
+     "noise": false
+    },
     {
      "label": "2026-12-02 · 工业和信息化部办公厅关于开展“智赋万企”人工智能赋能中小企业全国行活动的通知（工信部最新政策文件）",
      "title": "工业和信息化部办公厅关于开展“智赋万企”人工智能赋能中小企业全国行活动的通知",

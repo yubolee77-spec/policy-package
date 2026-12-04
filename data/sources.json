@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04 05:57",
+ "generatedAt": "2026-12-04 13:35",
  "cards": [
   {
    "key": "policy",
@@ -16,7 +16,7 @@
    },
    "stale": false,
    "total": 94,
-   "fetchedAt": "2026-12-04 05:57",
+   "fetchedAt": "2026-12-04 13:35",
    "ageDays": 4
   },
   {
@@ -35,7 +35,7 @@
    },
    "stale": false,
    "total": 14,
-   "fetchedAt": "2026-12-04 05:57",
+   "fetchedAt": "2026-12-04 13:35",
    "ageDays": 2
   },
   {
@@ -53,8 +53,8 @@
     "source": "gov.cn 文件库"
    },
    "stale": false,
-   "total": 14,
-   "fetchedAt": "2026-12-04 05:57",
+   "total": 21,
+   "fetchedAt": "2026-12-04 13:35",
    "ageDays": 399
   },
   {
@@ -63,17 +63,17 @@
    "indexUrl": "https://www.people.com.cn",
    "indexLabel": "people.com.cn",
    "from": "commentary",
-   "href": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261202_3316631.shtml",
+   "href": "http://paper.ce.cn/pc/content/202612/04/content_342912.html",
    "latest": {
-    "title": "经济日报评论员：融入烟火日常绽放非遗光彩",
-    "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261202_3316631.shtml",
-    "date": "2026-12-02",
+    "title": "“波澜不惊”凸显能源安全底气",
+    "url": "http://paper.ce.cn/pc/content/202612/04/content_342912.html",
+    "date": "2026-12-04",
     "source": "经济日报"
    },
    "stale": false,
-   "total": 210,
-   "fetchedAt": "2026-12-04 05:57",
-   "ageDays": 2
+   "total": 211,
+   "fetchedAt": "2026-12-04 13:35",
+   "ageDays": 0
   }
  ],
  "stale": false,
