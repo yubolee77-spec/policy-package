@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-05 16:13",
- "mediaFetchedAt": "2026-12-05 16:13",
+ "generatedAt": "2026-12-06 02:15",
+ "mediaFetchedAt": "2026-12-06 02:15",
  "mediaStale": false,
  "mediaChannels": {
-  "eastmoney": 29,
-  "papers": 1
+  "eastmoney": 30,
+  "papers": 0
  },
  "kpi": {
   "penaltyTotal": 238,
@@ -14,7 +14,7 @@
   "reitsApproved30d": 2,
   "ipoApproved30d": 3,
   "mediaTotal": 120,
-  "mediaStrong": 83,
+  "mediaStrong": 82,
   "activeTotal": 198,
   "successTotal": 150,
   "cycleRecentAvg": 262,
@@ -4204,6 +4204,55 @@
   },
   {
    "date": "2026-12-05",
+   "media": "界面新闻",
+   "title": "国内首个口服GLP-1减重药开卖，售价最低666元/盒",
+   "url": "https://finance.eastmoney.com/a/202612053948442257.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-05",
+   "media": "央视新闻",
+   "title": "盐+煤热量接力 我国首个“零功率”上网项目投产",
+   "url": "https://insurance.eastmoney.com/a/202612053948436274.html",
+   "keyword": "首个",
+   "topics": [
+    "新能源"
+   ],
+   "strong": true
+  },
+  {
+   "date": "2026-12-05",
+   "media": "每日经济新闻",
+   "title": "我国首个“零功率”上网项目投产",
+   "url": "https://finance.eastmoney.com/a/202612053948442638.html",
+   "keyword": "首个",
+   "topics": [
+    "新能源"
+   ],
+   "strong": true
+  },
+  {
+   "date": "2026-12-05",
+   "media": "财联社",
+   "title": "首个信息通信行业反诈自律公约发布",
+   "url": "https://finance.eastmoney.com/a/202612053948425372.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-05",
+   "media": "科创板日报",
+   "title": "中国首个获批口服GLP-1减重药物启动商业供货 电商单价666元起",
+   "url": "https://finance.eastmoney.com/a/202612053948429343.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-05",
    "media": "证券时报",
    "title": "首批15只场外股债恒定比例指数基金正式上报 为保险、理财等中长期资金提供标准化配置工具",
    "url": "https://fund.eastmoney.com/a/202612053948139953.html",
@@ -4234,6 +4283,24 @@
    "media": "每日经济新闻",
    "title": "一类新型指数产品来了！首批股债恒定比例指数基金申报，主打低波动配置",
    "url": "https://stock.eastmoney.com/a/202612053948371369.html",
+   "keyword": "首批",
+   "topics": [],
+   "strong": false
+  },
+  {
+   "date": "2026-12-05",
+   "media": "证券时报网",
+   "title": "长春首批雪假开启 美团：11月“长春玩雪”搜索量环比上涨超6倍",
+   "url": "https://finance.eastmoney.com/a/202612053948458087.html",
+   "keyword": "首批",
+   "topics": [],
+   "strong": false
+  },
+  {
+   "date": "2026-12-05",
+   "media": "第一财经",
+   "title": "首批三项湾区节水标准正式发布",
+   "url": "https://finance.eastmoney.com/a/202612053948429445.html",
    "keyword": "首批",
    "topics": [],
    "strong": false
@@ -5212,73 +5279,6 @@
    "keyword": "首批",
    "topics": [],
    "strong": false
-  },
-  {
-   "date": "2026-11-27",
-   "media": "新华财经",
-   "title": "【环球财经】宇通客车拉美首家服务中心落地智利",
-   "url": "http://finance.eastmoney.com/a/202611273941684217.html",
-   "keyword": "首家",
-   "topics": [],
-   "strong": false
-  },
-  {
-   "date": "2026-11-26",
-   "media": "上海证券报·中国证券网",
-   "title": "全国首单五类业态资产支持专项计划落地 柳钢集团拓宽存量资产盘活路径",
-   "url": "http://bond.eastmoney.com/a/202611263940459726.html",
-   "keyword": "首单",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-11-26",
-   "media": "证券时报网",
-   "title": "全国首单国际航行船舶生物甲烷加注业务落地青岛港",
-   "url": "http://finance.eastmoney.com/a/202611263940446139.html",
-   "keyword": "首单",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-11-26",
-   "media": "21世纪经济报道",
-   "title": "广东首个跨地市“三前置”航空货站今年跨境电商出口超4亿元",
-   "url": "http://finance.eastmoney.com/a/202611263940441531.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-11-26",
-   "media": "界面新闻",
-   "title": "粤港澳大湾区首个变速抽蓄工程输水系统完工",
-   "url": "http://finance.eastmoney.com/a/202611263939979357.html",
-   "keyword": "首个",
-   "topics": [
-    "新能源"
-   ],
-   "strong": true
-  },
-  {
-   "date": "2026-11-26",
-   "media": "财联社",
-   "title": "马斯克旗下脑机接口公司Neuralink已获得FDA批准推出Link 这是美国首个植入式脑机接口的关键性试验",
-   "url": "http://finance.eastmoney.com/a/202611263939947418.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-11-26",
-   "media": "证券日报",
-   "title": "浦江中国AI词元业务进入试运行阶段 已接入首批客户",
-   "url": "http://finance.eastmoney.com/a/202611263940471936.html",
-   "keyword": "首批",
-   "topics": [
-    "算力/AI"
-   ],
-   "strong": true
   }
  ],
  "review": {
