@@ -1,8 +1,35 @@
 {
   "lastUpdated": "2026-12-06",
-  "fetchedAt": "2026-12-06 10:22",
+  "fetchedAt": "2026-12-06 21:52",
   "monthLabel": "2026年12月",
   "timeline": [
+    {
+      "title": "中国证监会有关部门负责人就公司治理专项行动进展情况答记者问",
+      "desc": "证监会最新动态",
+      "url": "https://www.csrc.gov.cn/csrc/c100028/c7675583/content.shtml",
+      "date": "2026-12-06",
+      "summary": "",
+      "tier": "dept",
+      "keywords": [
+        {
+          "type": "ding",
+          "text": "强化"
+        },
+        {
+          "type": "deg",
+          "text": "深化"
+        },
+        {
+          "type": "verb",
+          "text": "推动"
+        },
+        {
+          "type": "verb",
+          "text": "促进"
+        }
+      ],
+      "keySentence": "11月27日，国务院常务会议指出，要依法强化资本市场全链条监管。"
+    },
     {
       "title": "中国证监会举行宪法宣誓仪式",
       "desc": "证监会最新动态",
@@ -252,33 +279,6 @@
       "tier": "dept",
       "keywords": [],
       "keySentence": "近日，中国证监会同意上海期货交易所瓦楞原纸期货和期权注册。"
-    },
-    {
-      "title": "国务院常务会议：促进资本市场平稳健康发展",
-      "desc": "证监会最新动态",
-      "url": "https://www.csrc.gov.cn/csrc/c100028/c7673432/content.shtml",
-      "date": "2026-11-27",
-      "summary": "",
-      "tier": "dept",
-      "keywords": [
-        {
-          "type": "ding",
-          "text": "坚决"
-        },
-        {
-          "type": "ding",
-          "text": "加力"
-        },
-        {
-          "type": "deg",
-          "text": "持续"
-        },
-        {
-          "type": "deg",
-          "text": "进一步"
-        }
-      ],
-      "keySentence": "要依法强化资本市场全链条监管，坚决查处财务造假、违规减持等行为，有效保护投资者合法权益。"
     },
     {
       "title": "2026年1—10月份全国规模以上工业企业利润增长16.0%",
@@ -8840,6 +8840,33 @@
     ],
     "证监会最新动态": [
       {
+        "title": "中国证监会有关部门负责人就公司治理专项行动进展情况答记者问",
+        "desc": "证监会最新动态",
+        "url": "https://www.csrc.gov.cn/csrc/c100028/c7675583/content.shtml",
+        "date": "2026-12-06",
+        "summary": "",
+        "tier": "dept",
+        "keywords": [
+          {
+            "type": "ding",
+            "text": "强化"
+          },
+          {
+            "type": "deg",
+            "text": "深化"
+          },
+          {
+            "type": "verb",
+            "text": "推动"
+          },
+          {
+            "type": "verb",
+            "text": "促进"
+          }
+        ],
+        "keySentence": "11月27日，国务院常务会议指出，要依法强化资本市场全链条监管。"
+      },
+      {
         "title": "中国证监会举行宪法宣誓仪式",
         "desc": "证监会最新动态",
         "url": "https://www.csrc.gov.cn/csrc/c100028/c7675464/content.shtml",
@@ -8975,33 +9002,6 @@
         "tier": "dept",
         "keywords": [],
         "keySentence": "近日，中国证监会同意上海期货交易所瓦楞原纸期货和期权注册。"
-      },
-      {
-        "title": "国务院常务会议：促进资本市场平稳健康发展",
-        "desc": "证监会最新动态",
-        "url": "https://www.csrc.gov.cn/csrc/c100028/c7673432/content.shtml",
-        "date": "2026-11-27",
-        "summary": "",
-        "tier": "dept",
-        "keywords": [
-          {
-            "type": "ding",
-            "text": "坚决"
-          },
-          {
-            "type": "ding",
-            "text": "加力"
-          },
-          {
-            "type": "deg",
-            "text": "持续"
-          },
-          {
-            "type": "deg",
-            "text": "进一步"
-          }
-        ],
-        "keySentence": "要依法强化资本市场全链条监管，坚决查处财务造假、违规减持等行为，有效保护投资者合法权益。"
       },
       {
         "title": "2024年4月12日新闻发布会",

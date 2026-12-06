@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06 10:28",
+ "generatedAt": "2026-12-06 21:58",
  "month": 12,
  "hotPeriod": "12月",
  "candidateCount": 339,
@@ -386,6 +386,14 @@
    "status": "hot",
    "docs": [
     {
+     "label": "2026-12-06 · 中国证监会有关部门负责人就公司治理专项行动进展情况答记者问（证监会最新动态）",
+     "title": "中国证监会有关部门负责人就公司治理专项行动进展情况答记者问",
+     "url": "https://www.csrc.gov.cn/csrc/c100028/c7675583/content.shtml",
+     "date": "2026-12-06",
+     "source": "证监会最新动态",
+     "noise": false
+    },
+    {
      "label": "2026-12-06 · 强化市场驱动 落实全面节约（经济日报）",
      "title": "强化市场驱动 落实全面节约",
      "url": "http://paper.ce.cn/pc/content/202612/06/content_343015.html",
@@ -423,14 +431,6 @@
      "url": "http://paper.ce.cn/pc/content/202612/04/content_342912.html",
      "date": "2026-12-04",
      "source": "经济日报",
-     "noise": false
-    },
-    {
-     "label": "2026-12-03 · 2026年11月下旬流通领域重要生产资料市场价格变动情况（国家统计局最新数据发布）",
-     "title": "2026年11月下旬流通领域重要生产资料市场价格变动情况",
-     "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
-     "date": "2026-12-03",
-     "source": "国家统计局最新数据发布",
      "noise": false
     }
    ],

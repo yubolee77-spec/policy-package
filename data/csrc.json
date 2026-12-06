@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-06 10:24",
- "mediaFetchedAt": "2026-12-06 10:24",
+ "generatedAt": "2026-12-06 21:54",
+ "mediaFetchedAt": "2026-12-06 21:54",
  "mediaStale": false,
  "mediaChannels": {
   "eastmoney": 27,
@@ -8,14 +8,14 @@
  },
  "kpi": {
   "penaltyTotal": 238,
-  "penaltyMonth": 71,
+  "penaltyMonth": 72,
   "approvalTotal": 174,
   "approvalMonth": 13,
   "reitsApproved30d": 0,
   "ipoApproved30d": 3,
   "mediaTotal": 120,
-  "mediaStrong": 83,
-  "activeTotal": 198,
+  "mediaStrong": 84,
+  "activeTotal": 200,
   "successTotal": 150,
   "cycleRecentAvg": 262,
   "cyclePrevAvg": 228,
@@ -261,6 +261,16 @@
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/zhejiang/c103952/c7674637/content.shtml"
+  },
+  {
+   "date": "2026-12-04",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "责令改正",
+   "title": "关于海信家电集团股份有限公司采取责令改正监管措施的决定",
+   "docNo": "〔2026〕37号",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/qingdao/c104028/c7675114/content.shtml"
   },
   {
    "date": "2026-12-04",
@@ -831,16 +841,6 @@
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/fujian/c104066/c7674707/content.shtml"
-  },
-  {
-   "date": "2026-11-30",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "监管措施",
-   "title": "中国证券监督管理委员会广西监管局行政监管措施决定书〔2026〕22号",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/guangxi/c104674/c7673911/content.shtml"
   },
   {
    "date": "2026-11-27",
@@ -4156,6 +4156,48 @@
    "strong": true
   },
   {
+   "date": "2026-12-06",
+   "media": "界面新闻",
+   "title": "众生药业：昂拉地韦片新增适应症III期临床试验完成首例参与者入组",
+   "url": "https://finance.eastmoney.com/a/202612063948553070.html",
+   "keyword": "首例",
+   "topics": [
+    "生物医药"
+   ],
+   "strong": true
+  },
+  {
+   "date": "2026-12-06",
+   "media": "财联社",
+   "title": "众生药业：昂拉地韦片新增适应症III期临床试验完成首例入组",
+   "url": "https://finance.eastmoney.com/a/202612063948535923.html",
+   "keyword": "首例",
+   "topics": [
+    "生物医药"
+   ],
+   "strong": true
+  },
+  {
+   "date": "2026-12-06",
+   "media": "界面新闻",
+   "title": "国内首个聚焦共享充电宝服务领域的湾区标准落地",
+   "url": "https://finance.eastmoney.com/a/202612063948508964.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-06",
+   "media": "央视新闻",
+   "title": "国家航天局发布首批商业航天公共试验与中试验证平台目录",
+   "url": "https://finance.eastmoney.com/a/202612063948538091.html",
+   "keyword": "首批",
+   "topics": [
+    "商业航天"
+   ],
+   "strong": true
+  },
+  {
    "date": "2026-12-05",
    "media": "新华财经",
    "title": "中广核首单“证电合一”跨境绿电交易落地",
@@ -5241,51 +5283,13 @@
     "消费/文旅"
    ],
    "strong": true
-  },
-  {
-   "date": "2026-11-27",
-   "media": "中国新闻网",
-   "title": "中国有望建成全球首个核聚变能源工程供热示范堆先导堆型",
-   "url": "http://finance.eastmoney.com/a/202611273941987848.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-11-27",
-   "media": "新华财经",
-   "title": "上海将推出全国首个电商直播间品质管控地方标准",
-   "url": "http://biz.eastmoney.com/a/202611273941693374.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-11-27",
-   "media": "中国新闻网",
-   "title": "探访西部首单产业园区公募REITs：于方寸焕新间，看见运营韧性",
-   "url": "http://bond.eastmoney.com/a/202611273942043811.html",
-   "keyword": "首单",
-   "topics": [
-    "REITs"
-   ],
-   "strong": true
-  },
-  {
-   "date": "2026-11-27",
-   "media": "第一财经",
-   "title": "深蓝汽车将首批搭载华为星驰智驾",
-   "url": "http://finance.eastmoney.com/a/202611273940996890.html",
-   "keyword": "首批",
-   "topics": [],
-   "strong": false
   }
  ],
  "review": {
   "asOf": "2026-12-04",
   "total": 4405,
   "pipelineTotal": 810,
-  "activeTotal": 198,
+  "activeTotal": 200,
   "successTotal": 150,
   "failTotal": 191,
   "stages": [
@@ -5296,7 +5300,7 @@
    },
    {
     "name": "已问询",
-    "count": 164,
+    "count": 166,
     "kind": "active"
    },
    {
