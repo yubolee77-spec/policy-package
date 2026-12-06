@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06 03:05",
+ "generatedAt": "2026-12-06 10:28",
  "cards": [
   {
    "key": "policy",
@@ -16,7 +16,7 @@
    },
    "stale": false,
    "total": 94,
-   "fetchedAt": "2026-12-06 03:05",
+   "fetchedAt": "2026-12-06 10:28",
    "ageDays": 6
   },
   {
@@ -35,7 +35,7 @@
    },
    "stale": false,
    "total": 14,
-   "fetchedAt": "2026-12-06 03:05",
+   "fetchedAt": "2026-12-06 10:28",
    "ageDays": 4
   },
   {
@@ -54,7 +54,7 @@
    },
    "stale": false,
    "total": 21,
-   "fetchedAt": "2026-12-06 03:05",
+   "fetchedAt": "2026-12-06 10:28",
    "ageDays": 401
   },
   {
@@ -63,17 +63,17 @@
    "indexUrl": "https://www.people.com.cn",
    "indexLabel": "people.com.cn",
    "from": "commentary",
-   "href": "http://paper.ce.cn/pc/content/202612/04/content_342912.html",
+   "href": "http://paper.ce.cn/pc/content/202612/06/content_343015.html",
    "latest": {
-    "title": "“波澜不惊”凸显能源安全底气",
-    "url": "http://paper.ce.cn/pc/content/202612/04/content_342912.html",
-    "date": "2026-12-04",
+    "title": "强化市场驱动 落实全面节约",
+    "url": "http://paper.ce.cn/pc/content/202612/06/content_343015.html",
+    "date": "2026-12-06",
     "source": "经济日报"
    },
    "stale": false,
-   "total": 211,
-   "fetchedAt": "2026-12-06 03:05",
-   "ageDays": 2
+   "total": 212,
+   "fetchedAt": "2026-12-06 10:28",
+   "ageDays": 0
   }
  ],
  "stale": false,

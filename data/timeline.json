@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-06 03:05",
+ "generatedAt": "2026-12-06 10:28",
  "month": 12,
  "hotPeriod": "12月",
- "candidateCount": 338,
+ "candidateCount": 339,
  "nodes": {
   "1-2月": {
    "status": "pass",
@@ -386,6 +386,14 @@
    "status": "hot",
    "docs": [
     {
+     "label": "2026-12-06 · 强化市场驱动 落实全面节约（经济日报）",
+     "title": "强化市场驱动 落实全面节约",
+     "url": "http://paper.ce.cn/pc/content/202612/06/content_343015.html",
+     "date": "2026-12-06",
+     "source": "经济日报",
+     "noise": false
+    },
+    {
      "label": "2026-12-04 · 中国证监会举行宪法宣誓仪式（证监会最新动态）",
      "title": "中国证监会举行宪法宣誓仪式",
      "url": "https://www.csrc.gov.cn/csrc/c100028/c7675464/content.shtml",
@@ -423,14 +431,6 @@
      "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
      "date": "2026-12-03",
      "source": "国家统计局最新数据发布",
-     "noise": false
-    },
-    {
-     "label": "2026-12-02 · 工业和信息化部办公厅关于开展“智赋万企”人工智能赋能中小企业全国行活动的通知（工信部最新政策文件）",
-     "title": "工业和信息化部办公厅关于开展“智赋万企”人工智能赋能中小企业全国行活动的通知",
-     "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7087890.htm",
-     "date": "2026-12-02",
-     "source": "工信部最新政策文件",
      "noise": false
     }
    ],
