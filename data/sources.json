@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06 21:58",
+ "generatedAt": "2026-12-07 02:07",
  "cards": [
   {
    "key": "policy",
@@ -16,8 +16,8 @@
    },
    "stale": false,
    "total": 94,
-   "fetchedAt": "2026-12-06 21:58",
-   "ageDays": 6
+   "fetchedAt": "2026-12-07 02:07",
+   "ageDays": 7
   },
   {
    "key": "bond",
@@ -35,8 +35,8 @@
    },
    "stale": false,
    "total": 14,
-   "fetchedAt": "2026-12-06 21:58",
-   "ageDays": 4
+   "fetchedAt": "2026-12-07 02:07",
+   "ageDays": 5
   },
   {
    "key": "localbond",
@@ -54,8 +54,8 @@
    },
    "stale": false,
    "total": 21,
-   "fetchedAt": "2026-12-06 21:58",
-   "ageDays": 401
+   "fetchedAt": "2026-12-07 02:07",
+   "ageDays": 402
   },
   {
    "key": "media",
@@ -72,8 +72,8 @@
    },
    "stale": false,
    "total": 212,
-   "fetchedAt": "2026-12-06 21:58",
-   "ageDays": 0
+   "fetchedAt": "2026-12-07 02:07",
+   "ageDays": 1
   }
  ],
  "stale": false,
