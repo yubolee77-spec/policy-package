@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08 03:13",
+ "generatedAt": "2026-12-08 07:08",
  "cards": [
   {
    "key": "policy",
@@ -16,7 +16,7 @@
    },
    "stale": false,
    "total": 94,
-   "fetchedAt": "2026-12-08 03:13",
+   "fetchedAt": "2026-12-08 07:08",
    "ageDays": 8
   },
   {
@@ -35,7 +35,7 @@
    },
    "stale": false,
    "total": 13,
-   "fetchedAt": "2026-12-08 03:13",
+   "fetchedAt": "2026-12-08 07:08",
    "ageDays": 1
   },
   {
@@ -53,8 +53,8 @@
     "source": "gov.cn 文件库"
    },
    "stale": false,
-   "total": 21,
-   "fetchedAt": "2026-12-08 03:13",
+   "total": 14,
+   "fetchedAt": "2026-12-08 07:08",
    "ageDays": 403
   },
   {
@@ -63,17 +63,17 @@
    "indexUrl": "https://www.people.com.cn",
    "indexLabel": "people.com.cn",
    "from": "commentary",
-   "href": "http://paper.ce.cn/pc/content/202612/07/content_343064.html",
+   "href": "http://paper.people.com.cn/rmrb/pc/content/202612/08/content_30195326.html",
    "latest": {
-    "title": "锚定主攻方向深化医疗改革",
-    "url": "http://paper.ce.cn/pc/content/202612/07/content_343064.html",
-    "date": "2026-12-07",
-    "source": "经济日报"
+    "title": "百年变局中，“稳”是一种“硬通货”",
+    "url": "http://paper.people.com.cn/rmrb/pc/content/202612/08/content_30195326.html",
+    "date": "2026-12-08",
+    "source": "人民日报"
    },
    "stale": false,
-   "total": 213,
-   "fetchedAt": "2026-12-08 03:13",
-   "ageDays": 1
+   "total": 214,
+   "fetchedAt": "2026-12-08 07:08",
+   "ageDays": 0
   }
  ],
  "stale": false,

@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-08 03:13",
+ "generatedAt": "2026-12-08 07:08",
  "month": 12,
  "hotPeriod": "12月",
- "candidateCount": 340,
+ "candidateCount": 341,
  "nodes": {
   "1-2月": {
    "status": "pass",
@@ -386,6 +386,14 @@
    "status": "hot",
    "docs": [
     {
+     "label": "2026-12-08 · 百年变局中，“稳”是一种“硬通货”（人民日报）",
+     "title": "百年变局中，“稳”是一种“硬通货”",
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/08/content_30195326.html",
+     "date": "2026-12-08",
+     "source": "人民日报",
+     "noise": false
+    },
+    {
      "label": "2026-12-07 · 锚定主攻方向深化医疗改革（经济日报）",
      "title": "锚定主攻方向深化医疗改革",
      "url": "http://paper.ce.cn/pc/content/202612/07/content_343064.html",
@@ -421,14 +429,6 @@
      "label": "2026-12-04 · 中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见（证监会最新动态）",
      "title": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
      "url": "https://www.csrc.gov.cn/csrc/c100028/c7675085/content.shtml",
-     "date": "2026-12-04",
-     "source": "证监会最新动态",
-     "noise": false
-    },
-    {
-     "label": "2026-12-04 · 中国证监会就《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》公开征求意见（证监会最新动态）",
-     "title": "中国证监会就《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
-     "url": "https://www.csrc.gov.cn/csrc/c100028/c7675034/content.shtml",
      "date": "2026-12-04",
      "source": "证监会最新动态",
      "noise": false
