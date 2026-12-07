@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-08 00:07",
- "mediaFetchedAt": "2026-12-08 00:07",
+ "generatedAt": "2026-12-08 03:05",
+ "mediaFetchedAt": "2026-12-08 03:05",
  "mediaStale": false,
  "mediaChannels": {
-  "eastmoney": 35,
+  "eastmoney": 36,
   "papers": 0
  },
  "kpi": {
@@ -4127,6 +4127,15 @@
  ],
  "media": [
   {
+   "date": "2026-12-08",
+   "media": "财联社",
+   "title": "据芝加哥期权交易所：EDGX交易所在首个隔夜交易时段完成约3,300万股股票的撮合交易 涉及约13.2万笔交易",
+   "url": "https://finance.eastmoney.com/a/202612083949317893.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
    "date": "2026-12-07",
    "media": "每日经济新闻",
    "title": "中证协最新公布！证券公司投行业务三项质量评价结果出炉；中信证券落地首单成渝双城经济圈主题多名CDS | 券商基金早参",
@@ -5253,17 +5262,6 @@
    "url": "http://finance.eastmoney.com/a/202611303942989819.html",
    "keyword": "首个",
    "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-11-30",
-   "media": "上海证券报·中国证券网",
-   "title": "中国天楹辽源项目投产 首批电制甲醇下线",
-   "url": "http://finance.eastmoney.com/a/202611303943169323.html",
-   "keyword": "首批",
-   "topics": [
-    "新能源"
-   ],
    "strong": true
   }
  ],
