@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07 10:41",
+ "generatedAt": "2026-12-08 00:12",
  "cards": [
   {
    "key": "policy",
@@ -16,8 +16,8 @@
    },
    "stale": false,
    "total": 94,
-   "fetchedAt": "2026-12-07 10:41",
-   "ageDays": 7
+   "fetchedAt": "2026-12-08 00:12",
+   "ageDays": 8
   },
   {
    "key": "bond",
@@ -26,17 +26,17 @@
    "indexLabel": "财政部预算司·国债发行",
    "include": "国债",
    "exclude": "会见|会谈|座谈|巡视|招聘|任免|公示|考试|培训",
-   "href": "https://bgt.mof.gov.cn/zhuantilanmu/rdwyh/czyw/202612/t20261202_4005775.htm",
+   "href": "https://bgt.mof.gov.cn/zhuantilanmu/rdwyh/czyw/202612/t20261207_4006008.htm",
    "latest": {
-    "title": "关于2026年记账式附息（十九期）国债第二次续发行工作有关事宜的通知",
-    "url": "https://bgt.mof.gov.cn/zhuantilanmu/rdwyh/czyw/202612/t20261202_4005775.htm",
-    "date": "2026-12-02",
+    "title": "关于2026年记账式附息（二十四期）国债第一次续发行工作有关事宜的通知",
+    "url": "https://bgt.mof.gov.cn/zhuantilanmu/rdwyh/czyw/202612/t20261207_4006008.htm",
+    "date": "2026-12-07",
     "source": "财政部"
    },
    "stale": false,
-   "total": 14,
-   "fetchedAt": "2026-12-07 10:41",
-   "ageDays": 5
+   "total": 13,
+   "fetchedAt": "2026-12-08 00:12",
+   "ageDays": 1
   },
   {
    "key": "localbond",
@@ -54,8 +54,8 @@
    },
    "stale": false,
    "total": 21,
-   "fetchedAt": "2026-12-07 10:41",
-   "ageDays": 402
+   "fetchedAt": "2026-12-08 00:12",
+   "ageDays": 403
   },
   {
    "key": "media",
@@ -72,8 +72,8 @@
    },
    "stale": false,
    "total": 213,
-   "fetchedAt": "2026-12-07 10:41",
-   "ageDays": 0
+   "fetchedAt": "2026-12-08 00:12",
+   "ageDays": 1
   }
  ],
  "stale": false,
