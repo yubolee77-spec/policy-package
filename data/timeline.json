@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-07 03:01",
+ "generatedAt": "2026-12-07 10:41",
  "month": 12,
  "hotPeriod": "12月",
- "candidateCount": 339,
+ "candidateCount": 340,
  "nodes": {
   "1-2月": {
    "status": "pass",
@@ -386,6 +386,14 @@
    "status": "hot",
    "docs": [
     {
+     "label": "2026-12-07 · 锚定主攻方向深化医疗改革（经济日报）",
+     "title": "锚定主攻方向深化医疗改革",
+     "url": "http://paper.ce.cn/pc/content/202612/07/content_343064.html",
+     "date": "2026-12-07",
+     "source": "经济日报",
+     "noise": false
+    },
+    {
      "label": "2026-12-06 · 中国证监会有关部门负责人就公司治理专项行动进展情况答记者问（证监会最新动态）",
      "title": "中国证监会有关部门负责人就公司治理专项行动进展情况答记者问",
      "url": "https://www.csrc.gov.cn/csrc/c100028/c7675583/content.shtml",
@@ -423,14 +431,6 @@
      "url": "https://www.csrc.gov.cn/csrc/c100028/c7675034/content.shtml",
      "date": "2026-12-04",
      "source": "证监会最新动态",
-     "noise": false
-    },
-    {
-     "label": "2026-12-04 · “波澜不惊”凸显能源安全底气（经济日报）",
-     "title": "“波澜不惊”凸显能源安全底气",
-     "url": "http://paper.ce.cn/pc/content/202612/04/content_342912.html",
-     "date": "2026-12-04",
-     "source": "经济日报",
      "noise": false
     }
    ],
