@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-09 05:32",
+ "generatedAt": "2026-12-09 06:14",
  "month": 12,
  "hotPeriod": "12月",
- "candidateCount": 341,
+ "candidateCount": 343,
  "nodes": {
   "1-2月": {
    "status": "pass",
@@ -386,6 +386,22 @@
    "status": "hot",
    "docs": [
     {
+     "label": "2026-12-09 · 向“新”转型，为世界提供发展新范式（人民日报）",
+     "title": "向“新”转型，为世界提供发展新范式",
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/09/content_30195473.html",
+     "date": "2026-12-09",
+     "source": "人民日报",
+     "noise": false
+    },
+    {
+     "label": "2026-12-09 · 经济日报评论员：“两个战略”并列突出有何深意（经济日报）",
+     "title": "经济日报评论员：“两个战略”并列突出有何深意",
+     "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261209_3324071.shtml",
+     "date": "2026-12-09",
+     "source": "经济日报",
+     "noise": false
+    },
+    {
      "label": "2026-12-08 · 工业和信息化部等五部门关于印发《乳制品产业提质升级指导意见》的通知（工信部最新政策文件）",
      "title": "工业和信息化部等五部门关于印发《乳制品产业提质升级指导意见》的通知",
      "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7088181.htm",
@@ -414,22 +430,6 @@
      "title": "中国证监会有关部门负责人就公司治理专项行动进展情况答记者问",
      "url": "https://www.csrc.gov.cn/csrc/c100028/c7675583/content.shtml",
      "date": "2026-12-06",
-     "source": "证监会最新动态",
-     "noise": false
-    },
-    {
-     "label": "2026-12-06 · 强化市场驱动 落实全面节约（经济日报）",
-     "title": "强化市场驱动 落实全面节约",
-     "url": "http://paper.ce.cn/pc/content/202612/06/content_343015.html",
-     "date": "2026-12-06",
-     "source": "经济日报",
-     "noise": false
-    },
-    {
-     "label": "2026-12-04 · 中国证监会举行宪法宣誓仪式（证监会最新动态）",
-     "title": "中国证监会举行宪法宣誓仪式",
-     "url": "https://www.csrc.gov.cn/csrc/c100028/c7675464/content.shtml",
-     "date": "2026-12-04",
      "source": "证监会最新动态",
      "noise": false
     }

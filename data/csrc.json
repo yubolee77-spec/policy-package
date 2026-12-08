@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-09 05:29",
- "mediaFetchedAt": "2026-12-09 05:29",
+ "generatedAt": "2026-12-09 06:10",
+ "mediaFetchedAt": "2026-12-09 06:10",
  "mediaStale": false,
  "mediaChannels": {
-  "eastmoney": 21,
+  "eastmoney": 20,
   "papers": 0
  },
  "kpi": {
@@ -22,36 +22,6 @@
   "cycleVerdict": "基本持平"
  },
  "penalty": [
-  {
-   "date": "2026-12-08",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "警示函",
-   "title": "关于对浙江华洋赛车股份有限公司及相关人员采取出具警示函措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/zhejiang/c103952/c7675969/content.shtml"
-  },
-  {
-   "date": "2026-12-08",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "警示函",
-   "title": "关于对浙江六和律师事务所、朱炜、陈帆采取出具警示函监管措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/zhejiang/c103952/c7675968/content.shtml"
-  },
-  {
-   "date": "2026-12-08",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "责令改正",
-   "title": "关于对曹亮采取责令改正措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/zhejiang/c103952/c7675957/content.shtml"
-  },
   {
    "date": "2026-12-08",
    "channel": "监管工作",
@@ -93,39 +63,39 @@
    "url": "https://www.csrc.gov.cn/dalian/c101569/c7675900/content.shtml"
   },
   {
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "channel": "行政监管措施",
    "column": "监管措施",
    "tag": "警示函",
-   "title": "关于对云南南天电子信息产业股份有限公司采取责令改正并出具警示函、对徐宏灿等人采取出具警示函措施的决定",
+   "title": "关于对浙江华洋赛车股份有限公司及相关人员采取出具警示函措施的决定",
    "docNo": "",
    "party": "",
-   "url": "https://www.csrc.gov.cn/yunnan/c104788/c7675773/content.shtml"
+   "url": "https://www.csrc.gov.cn/zhejiang/c103952/c7675969/content.shtml"
   },
   {
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "channel": "行政监管措施",
    "column": "监管措施",
    "tag": "警示函",
-   "title": "关于对重庆市大足天青石矿业有限公司及杨廷刚采取出具警示函措施的决定",
+   "title": "关于对浙江六和律师事务所、朱炜、陈帆采取出具警示函监管措施的决定",
    "docNo": "",
    "party": "",
-   "url": "https://www.csrc.gov.cn/chongqing/c104814/c7675765/content.shtml"
+   "url": "https://www.csrc.gov.cn/zhejiang/c103952/c7675968/content.shtml"
+  },
+  {
+   "date": "2026-12-08",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "责令改正",
+   "title": "关于对曹亮采取责令改正措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/zhejiang/c103952/c7675957/content.shtml"
   },
   {
    "date": "2026-12-07",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "警示函",
-   "title": "关于对重庆开源创新城市运营管理集团有限公司及蒋远方采取出具警示函措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/chongqing/c104814/c7675762/content.shtml"
-  },
-  {
-   "date": "2026-12-07",
-   "channel": "行政监管措施",
-   "column": "监管措施",
+   "channel": "监管工作",
+   "column": "辖区监管动态",
    "tag": "警示函",
    "title": "关于对吉林省永熙投资管理有限公司采取出具警示函监督管理措施的决定",
    "docNo": "",
@@ -134,18 +104,8 @@
   },
   {
    "date": "2026-12-07",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "责令改正",
-   "title": "江苏证监局关于对南京云创大数据科技股份有限公司采取责令改正措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/jiangsu/c103895/c7675747/content.shtml"
-  },
-  {
-   "date": "2026-12-07",
-   "channel": "行政监管措施",
-   "column": "监管措施",
+   "channel": "监管工作",
+   "column": "辖区监管动态",
    "tag": "警示函",
    "title": "关于对东北亚万众创投资管理（吉林）有限公司采取出具警示函监督管理措施的决定",
    "docNo": "",
@@ -154,33 +114,13 @@
   },
   {
    "date": "2026-12-07",
-   "channel": "行政监管措施",
-   "column": "监管措施",
+   "channel": "监管工作",
+   "column": "辖区监管动态",
    "tag": "警示函",
    "title": "关于对吉林省地山私募基金有限公司采取出具警示函监督管理措施的决定",
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/jilin/c103788/c7675728/content.shtml"
-  },
-  {
-   "date": "2026-12-07",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "责令改正",
-   "title": "江苏证监局关于对苏州国发创业投资控股有限公司采取责令改正措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/jiangsu/c103894/c7675705/content.shtml"
-  },
-  {
-   "date": "2026-12-07",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "警示函",
-   "title": "关于对海顺证券投资咨询有限公司浙江分公司采取出具警示函措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/zhejiang/c103952/c7675686/content.shtml"
   },
   {
    "date": "2026-12-07",
@@ -231,6 +171,126 @@
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/dalian/c104229/c7675591/content.shtml"
+  },
+  {
+   "date": "2026-12-07",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "警示函",
+   "title": "关于对云南南天电子信息产业股份有限公司采取责令改正并出具警示函、对徐宏灿等人采取出具警示函措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/yunnan/c104788/c7675773/content.shtml"
+  },
+  {
+   "date": "2026-12-07",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "警示函",
+   "title": "关于对重庆市大足天青石矿业有限公司及杨廷刚采取出具警示函措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/chongqing/c104814/c7675765/content.shtml"
+  },
+  {
+   "date": "2026-12-07",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "警示函",
+   "title": "关于对重庆开源创新城市运营管理集团有限公司及蒋远方采取出具警示函措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/chongqing/c104814/c7675762/content.shtml"
+  },
+  {
+   "date": "2026-12-07",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "责令改正",
+   "title": "江苏证监局关于对南京云创大数据科技股份有限公司采取责令改正措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/jiangsu/c103895/c7675747/content.shtml"
+  },
+  {
+   "date": "2026-12-07",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "责令改正",
+   "title": "江苏证监局关于对苏州国发创业投资控股有限公司采取责令改正措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/jiangsu/c103894/c7675705/content.shtml"
+  },
+  {
+   "date": "2026-12-07",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "警示函",
+   "title": "关于对海顺证券投资咨询有限公司浙江分公司采取出具警示函措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/zhejiang/c103952/c7675686/content.shtml"
+  },
+  {
+   "date": "2026-12-04",
+   "channel": "监管工作",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "北交所“走进海南省”交流培训活动在海口市成功举办",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/hainan/c101037/c7675144/content.shtml"
+  },
+  {
+   "date": "2026-12-04",
+   "channel": "监管工作",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "四川辖区证券公司作品获评省互联网辟谣优秀作品",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/sichuan/c101113/c7675131/content.shtml"
+  },
+  {
+   "date": "2026-12-04",
+   "channel": "监管工作",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "重庆辖区党建引领企业高质量发展主题活动（北交所专场）顺利举办",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/chongqing/c101075/c7675121/content.shtml"
+  },
+  {
+   "date": "2026-12-04",
+   "channel": "监管工作",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "辽宁辖区2026年10月期货经营机构及市场概况",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/liaoning/c100467/c7675083/content.shtml"
+  },
+  {
+   "date": "2026-12-04",
+   "channel": "通知公告",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "厦门证监局证券期货经营机构行政许可事项审核过程公示表2026-12-4",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/xiamen/c104096/c7674952/content.shtml"
+  },
+  {
+   "date": "2026-12-04",
+   "channel": "监管工作",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "厦门辖区并购重组政策解读暨产业交流会成功举办",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/xiamen/c101757/c7674951/content.shtml"
   },
   {
    "date": "2026-12-04",
@@ -583,64 +643,34 @@
    "url": "https://www.csrc.gov.cn/guangdong/c104560/c7675001/content.shtml"
   },
   {
-   "date": "2026-12-04",
+   "date": "2026-12-03",
    "channel": "监管工作",
    "column": "辖区监管动态",
    "tag": "监管措施",
-   "title": "北交所“走进海南省”交流培训活动在海口市成功举办",
+   "title": "云南局在德宏州举办“防范化解地方金融风险 企业上司培育暨政府投资基金政策宣介专题培训班”",
    "docNo": "",
    "party": "",
-   "url": "https://www.csrc.gov.cn/hainan/c101037/c7675144/content.shtml"
+   "url": "https://www.csrc.gov.cn/yunnan/c101227/c7674708/content.shtml"
   },
   {
-   "date": "2026-12-04",
+   "date": "2026-12-03",
    "channel": "监管工作",
    "column": "辖区监管动态",
    "tag": "监管措施",
-   "title": "四川辖区证券公司作品获评省互联网辟谣优秀作品",
+   "title": "四川局党委专题学习贯彻党的二十届五中全会精神",
    "docNo": "",
    "party": "",
-   "url": "https://www.csrc.gov.cn/sichuan/c101113/c7675131/content.shtml"
+   "url": "https://www.csrc.gov.cn/sichuan/c101113/c7674680/content.shtml"
   },
   {
-   "date": "2026-12-04",
+   "date": "2026-12-03",
    "channel": "监管工作",
    "column": "辖区监管动态",
    "tag": "监管措施",
-   "title": "重庆辖区党建引领企业高质量发展主题活动（北交所专场）顺利举办",
+   "title": "2026年10月吉林辖区资本市场概况",
    "docNo": "",
    "party": "",
-   "url": "https://www.csrc.gov.cn/chongqing/c101075/c7675121/content.shtml"
-  },
-  {
-   "date": "2026-12-04",
-   "channel": "监管工作",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "辽宁辖区2026年10月期货经营机构及市场概况",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/liaoning/c100467/c7675083/content.shtml"
-  },
-  {
-   "date": "2026-12-04",
-   "channel": "通知公告",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "厦门证监局证券期货经营机构行政许可事项审核过程公示表2026-12-4",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/xiamen/c104096/c7674952/content.shtml"
-  },
-  {
-   "date": "2026-12-04",
-   "channel": "监管工作",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "厦门辖区并购重组政策解读暨产业交流会成功举办",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/xiamen/c101757/c7674951/content.shtml"
+   "url": "https://www.csrc.gov.cn/jilin/c100505/c7674564/content.shtml"
   },
   {
    "date": "2026-12-03",
@@ -753,46 +783,6 @@
    "url": "https://www.csrc.gov.cn/jiangsu/c103892/c7674887/content.shtml"
   },
   {
-   "date": "2026-12-03",
-   "channel": "监管工作",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "云南局在德宏州举办“防范化解地方金融风险 企业上司培育暨政府投资基金政策宣介专题培训班”",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/yunnan/c101227/c7674708/content.shtml"
-  },
-  {
-   "date": "2026-12-03",
-   "channel": "监管工作",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "四川局党委专题学习贯彻党的二十届五中全会精神",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/sichuan/c101113/c7674680/content.shtml"
-  },
-  {
-   "date": "2026-12-03",
-   "channel": "监管工作",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "2026年10月吉林辖区资本市场概况",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/jilin/c100505/c7674564/content.shtml"
-  },
-  {
-   "date": "2026-12-02",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "警示函",
-   "title": "关于对安徽新安资产评估有限公司采取出具警示函措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/anhui/c103990/c7674434/content.shtml"
-  },
-  {
    "date": "2026-12-02",
    "channel": "监管工作",
    "column": "辖区监管动态",
@@ -833,14 +823,14 @@
    "url": "https://www.csrc.gov.cn/gansu/c101379/c7674381/content.shtml"
   },
   {
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "channel": "行政监管措施",
    "column": "监管措施",
    "tag": "警示函",
-   "title": "关于对林东洋采取出具警示函措施的决定",
+   "title": "关于对安徽新安资产评估有限公司采取出具警示函措施的决定",
    "docNo": "",
    "party": "",
-   "url": "https://www.csrc.gov.cn/anhui/c103990/c7674188/content.shtml"
+   "url": "https://www.csrc.gov.cn/anhui/c103990/c7674434/content.shtml"
   },
   {
    "date": "2026-12-01",
@@ -901,6 +891,16 @@
    "docNo": "",
    "party": "截至2026年11月27日",
    "url": "https://www.csrc.gov.cn/guizhou/c104856/c7674561/content.shtml"
+  },
+  {
+   "date": "2026-12-01",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "警示函",
+   "title": "关于对林东洋采取出具警示函措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/anhui/c103990/c7674188/content.shtml"
   },
   {
    "date": "2026-11-30",

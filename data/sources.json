@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09 05:32",
+ "generatedAt": "2026-12-09 06:14",
  "cards": [
   {
    "key": "policy",
@@ -16,7 +16,7 @@
    },
    "stale": false,
    "total": 94,
-   "fetchedAt": "2026-12-09 05:32",
+   "fetchedAt": "2026-12-09 06:14",
    "ageDays": 9
   },
   {
@@ -35,7 +35,7 @@
    },
    "stale": false,
    "total": 14,
-   "fetchedAt": "2026-12-09 05:32",
+   "fetchedAt": "2026-12-09 06:14",
    "ageDays": 2
   },
   {
@@ -54,7 +54,7 @@
    },
    "stale": false,
    "total": 21,
-   "fetchedAt": "2026-12-09 05:32",
+   "fetchedAt": "2026-12-09 06:14",
    "ageDays": 404
   },
   {
@@ -63,17 +63,17 @@
    "indexUrl": "https://www.people.com.cn",
    "indexLabel": "people.com.cn",
    "from": "commentary",
-   "href": "http://paper.people.com.cn/rmrb/pc/content/202612/08/content_30195326.html",
+   "href": "http://paper.people.com.cn/rmrb/pc/content/202612/09/content_30195473.html",
    "latest": {
-    "title": "百年变局中，“稳”是一种“硬通货”",
-    "url": "http://paper.people.com.cn/rmrb/pc/content/202612/08/content_30195326.html",
-    "date": "2026-12-08",
+    "title": "向“新”转型，为世界提供发展新范式",
+    "url": "http://paper.people.com.cn/rmrb/pc/content/202612/09/content_30195473.html",
+    "date": "2026-12-09",
     "source": "人民日报"
    },
    "stale": false,
-   "total": 214,
-   "fetchedAt": "2026-12-09 05:32",
-   "ageDays": 1
+   "total": 216,
+   "fetchedAt": "2026-12-09 06:14",
+   "ageDays": 0
   }
  ],
  "stale": false,
