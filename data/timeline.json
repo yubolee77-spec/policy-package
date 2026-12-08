@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08 15:07",
+ "generatedAt": "2026-12-09 02:10",
  "month": 12,
  "hotPeriod": "12月",
  "candidateCount": 341,
@@ -386,6 +386,14 @@
    "status": "hot",
    "docs": [
     {
+     "label": "2026-12-08 · 工业和信息化部等五部门关于印发《乳制品产业提质升级指导意见》的通知（工信部最新政策文件）",
+     "title": "工业和信息化部等五部门关于印发《乳制品产业提质升级指导意见》的通知",
+     "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7088181.htm",
+     "date": "2026-12-08",
+     "source": "工信部最新政策文件",
+     "noise": false
+    },
+    {
      "label": "2026-12-08 · 百年变局中，“稳”是一种“硬通货”（人民日报）",
      "title": "百年变局中，“稳”是一种“硬通货”",
      "url": "http://paper.people.com.cn/rmrb/pc/content/202612/08/content_30195326.html",
@@ -421,14 +429,6 @@
      "label": "2026-12-04 · 中国证监会举行宪法宣誓仪式（证监会最新动态）",
      "title": "中国证监会举行宪法宣誓仪式",
      "url": "https://www.csrc.gov.cn/csrc/c100028/c7675464/content.shtml",
-     "date": "2026-12-04",
-     "source": "证监会最新动态",
-     "noise": false
-    },
-    {
-     "label": "2026-12-04 · 中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见（证监会最新动态）",
-     "title": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
-     "url": "https://www.csrc.gov.cn/csrc/c100028/c7675085/content.shtml",
      "date": "2026-12-04",
      "source": "证监会最新动态",
      "noise": false
