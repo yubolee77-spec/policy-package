@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09 15:07",
+ "generatedAt": "2026-12-10 02:28",
  "cards": [
   {
    "key": "policy",
@@ -16,8 +16,8 @@
    },
    "stale": false,
    "total": 94,
-   "fetchedAt": "2026-12-09 15:07",
-   "ageDays": 9
+   "fetchedAt": "2026-12-10 02:28",
+   "ageDays": 10
   },
   {
    "key": "bond",
@@ -34,9 +34,9 @@
     "source": "财政部"
    },
    "stale": false,
-   "total": 15,
-   "fetchedAt": "2026-12-09 15:07",
-   "ageDays": 0
+   "total": 14,
+   "fetchedAt": "2026-12-10 02:28",
+   "ageDays": 1
   },
   {
    "key": "localbond",
@@ -54,8 +54,8 @@
    },
    "stale": false,
    "total": 21,
-   "fetchedAt": "2026-12-09 15:07",
-   "ageDays": 404
+   "fetchedAt": "2026-12-10 02:28",
+   "ageDays": 405
   },
   {
    "key": "media",
@@ -72,8 +72,8 @@
    },
    "stale": false,
    "total": 217,
-   "fetchedAt": "2026-12-09 15:07",
-   "ageDays": 0
+   "fetchedAt": "2026-12-10 02:28",
+   "ageDays": 1
   }
  ],
  "stale": false,
