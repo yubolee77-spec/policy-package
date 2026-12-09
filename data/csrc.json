@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-09 06:10",
- "mediaFetchedAt": "2026-12-09 06:10",
+ "generatedAt": "2026-12-09 15:05",
+ "mediaFetchedAt": "2026-12-09 15:05",
  "mediaStale": false,
  "mediaChannels": {
-  "eastmoney": 20,
+  "eastmoney": 27,
   "papers": 0
  },
  "kpi": {
   "penaltyTotal": 237,
-  "penaltyMonth": 88,
+  "penaltyMonth": 90,
   "approvalTotal": 174,
   "approvalMonth": 13,
   "reitsApproved30d": 0,
@@ -22,6 +22,56 @@
   "cycleVerdict": "基本持平"
  },
  "penalty": [
+  {
+   "date": "2026-12-09",
+   "channel": "通知公告",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "关于公布2026年浙江辖区律师事务所从事证券法律业务现场检查随机抽取结果的通知",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/zhejiang/c103944/c7676210/content.shtml"
+  },
+  {
+   "date": "2026-12-09",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "警示函",
+   "title": "关于对宁波国钰资产管理有限公司采取出具警示函措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/ningbo/c104130/c7676212/content.shtml"
+  },
+  {
+   "date": "2026-12-09",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "警示函",
+   "title": "关于对韩飞翔采取出具警示函措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/ningbo/c104130/c7676209/content.shtml"
+  },
+  {
+   "date": "2026-12-09",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "警示函",
+   "title": "关于对宁波坤鼎股权投资管理有限公司采取出具警示函措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/ningbo/c104130/c7676204/content.shtml"
+  },
+  {
+   "date": "2026-12-09",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "警示函",
+   "title": "关于对大信会计师事务所（特殊普通合伙）以及胡俊、谭婷婷和张敏敏采取出具警示函措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/anhui/c103990/c7676164/content.shtml"
+  },
   {
    "date": "2026-12-08",
    "channel": "监管工作",
@@ -144,6 +194,16 @@
   },
   {
    "date": "2026-12-07",
+   "channel": "通知公告",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "贵州证监局行政许可申请、受理及审核情况公示表（截至2026年12月4日）",
+   "docNo": "",
+   "party": "截至2026年12月4日",
+   "url": "https://www.csrc.gov.cn/guizhou/c104856/c7676201/content.shtml"
+  },
+  {
+   "date": "2026-12-07",
    "channel": "监管工作",
    "column": "辖区监管动态",
    "tag": "监管措施",
@@ -231,6 +291,16 @@
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/zhejiang/c103952/c7675686/content.shtml"
+  },
+  {
+   "date": "2026-12-07",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "警示函",
+   "title": "江苏证监局关于对无锡国经投资管理有限公司采取出具警示函措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/jiangsu/c103894/c7676151/content.shtml"
   },
   {
    "date": "2026-12-04",
@@ -643,6 +713,16 @@
    "url": "https://www.csrc.gov.cn/guangdong/c104560/c7675001/content.shtml"
   },
   {
+   "date": "2026-12-04",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "警示函",
+   "title": "关于对烟台中宠食品股份有限公司及相关责任人员采取出具警示函措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/shandong/c104218/c7676148/content.shtml"
+  },
+  {
    "date": "2026-12-03",
    "channel": "监管工作",
    "column": "辖区监管动态",
@@ -743,46 +823,6 @@
    "url": "https://www.csrc.gov.cn/sichuan/c104902/c7674674/content.shtml"
   },
   {
-   "date": "2026-12-03",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "警示函",
-   "title": "深圳证监局关于对深圳市广融汇股权投资基金管理有限公司、赖思宏采取出具警示函措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/shenzhen/c104320/c7674641/content.shtml"
-  },
-  {
-   "date": "2026-12-03",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "责令改正",
-   "title": "关于对安徽中安智新私募基金管理有限公司采取责令改正措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/anhui/c103990/c7674631/content.shtml"
-  },
-  {
-   "date": "2026-12-03",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "警示函",
-   "title": "江苏证监局关于对昆山玖兆康乾投资管理有限公司采取出具警示函行政监管措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/jiangsu/c103894/c7674598/content.shtml"
-  },
-  {
-   "date": "2026-12-03",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "警示函",
-   "title": "江苏证监局关于对程银星采取出具警示函行政监管措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/jiangsu/c103892/c7674887/content.shtml"
-  },
-  {
    "date": "2026-12-02",
    "channel": "监管工作",
    "column": "辖区监管动态",
@@ -821,16 +861,6 @@
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/gansu/c101379/c7674381/content.shtml"
-  },
-  {
-   "date": "2026-12-02",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "警示函",
-   "title": "关于对安徽新安资产评估有限公司采取出具警示函措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/anhui/c103990/c7674434/content.shtml"
   },
   {
    "date": "2026-12-01",
@@ -891,16 +921,6 @@
    "docNo": "",
    "party": "截至2026年11月27日",
    "url": "https://www.csrc.gov.cn/guizhou/c104856/c7674561/content.shtml"
-  },
-  {
-   "date": "2026-12-01",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "警示函",
-   "title": "关于对林东洋采取出具警示函措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/anhui/c103990/c7674188/content.shtml"
   },
   {
    "date": "2026-11-30",
@@ -1171,26 +1191,6 @@
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/qingdao/c101719/c7672295/content.shtml"
-  },
-  {
-   "date": "2026-11-20",
-   "channel": "通知公告",
-   "column": "辖区监管动态",
-   "tag": "警示函",
-   "title": "关于对曹宁采取出具警示函措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/shaanxi/c104628/c7675388/content.shtml"
-  },
-  {
-   "date": "2026-11-20",
-   "channel": "通知公告",
-   "column": "辖区监管动态",
-   "tag": "警示函",
-   "title": "关于对第一创业证券股份有限公司西安唐延路证券营业部采取出具警示函措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/shaanxi/c104628/c7675344/content.shtml"
   },
   {
    "date": "2026-10-23",
@@ -4137,6 +4137,113 @@
  ],
  "media": [
   {
+   "date": "2026-12-09",
+   "media": "中国证券报·中证网",
+   "title": "昆仑万维推出全球首个全音频一体化模型SkyAudio",
+   "url": "https://finance.eastmoney.com/a/202612093951078990.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-09",
+   "media": "科创板日报",
+   "title": "首个为物理智能体原生设计的世界动作模型 大晓机器人开源开悟世界模型3.2",
+   "url": "https://finance.eastmoney.com/a/202612093951047532.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-09",
+   "media": "证券时报网",
+   "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+   "url": "https://finance.eastmoney.com/a/202612093951018273.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-09",
+   "media": "财联社",
+   "title": "新加坡交易所计划明年推出亚洲首个预测市场",
+   "url": "https://stock.eastmoney.com/a/202612093950964692.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-09",
+   "media": "21世纪经济报道",
+   "title": "国内首个智驾车险落地，港股汽车ETF天弘（159028）近60日获资金净流入，机构称2027年智驾产业链有望进入放量周期",
+   "url": "https://stock.eastmoney.com/a/202612093950957628.html",
+   "keyword": "首个",
+   "topics": [
+    "新能源"
+   ],
+   "strong": true
+  },
+  {
+   "date": "2026-12-09",
+   "media": "21世纪经济报道",
+   "title": "国内首个智驾险落地 首批覆盖八家车企372款产品丨盘前线索",
+   "url": "https://insurance.eastmoney.com/a/202612093950936866.html",
+   "keyword": "首个",
+   "topics": [
+    "新能源"
+   ],
+   "strong": true
+  },
+  {
+   "date": "2026-12-09",
+   "media": "21世纪经济报道",
+   "title": "工信部召开新一代通信网建设推进会；国内首个智驾险落地丨盘前情报",
+   "url": "https://finance.eastmoney.com/a/202612093950727785.html",
+   "keyword": "首个",
+   "topics": [
+    "新能源"
+   ],
+   "strong": true
+  },
+  {
+   "date": "2026-12-09",
+   "media": "财联社",
+   "title": "【早报】华尔街投行，唱多中国AI股；英伟达连跌5日；国内首个智驾险落地，首批覆盖八家车企",
+   "url": "https://insurance.eastmoney.com/a/202612093950498184.html",
+   "keyword": "首批",
+   "topics": [
+    "集成电路"
+   ],
+   "strong": true
+  },
+  {
+   "date": "2026-12-09",
+   "media": "新华社",
+   "title": "欧盟将两美企列为首批云计算服务“守门人”企业",
+   "url": "https://finance.eastmoney.com/a/202612093951025050.html",
+   "keyword": "首批",
+   "topics": [],
+   "strong": false
+  },
+  {
+   "date": "2026-12-09",
+   "media": "界面新闻",
+   "title": "全国首批南非车厘子抵达上海",
+   "url": "https://finance.eastmoney.com/a/202612093950995384.html",
+   "keyword": "首批",
+   "topics": [],
+   "strong": false
+  },
+  {
+   "date": "2026-12-09",
+   "media": "21世纪经济报道",
+   "title": "均衡智选主动ETF汇添富（581010）盘中活跃，首批主动ETF调仓动向浮现",
+   "url": "https://stock.eastmoney.com/a/202612093950988252.html",
+   "keyword": "首批",
+   "topics": [],
+   "strong": false
+  },
+  {
    "date": "2026-12-08",
    "media": "财联社",
    "title": "据芝加哥期权交易所：EDGX交易所在首个隔夜交易时段完成约3,300万股股票的撮合交易 涉及约13.2万笔交易",
@@ -5183,118 +5290,15 @@
    "keyword": "首批",
    "topics": [],
    "strong": false
-  },
-  {
-   "date": "2026-12-02",
-   "media": "新华财经",
-   "title": "【新华解读】锚定产值规模翻倍目标 生物制造产业迎来首个国家级五年规划",
-   "url": "http://finance.eastmoney.com/a/202612023944644370.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-02",
-   "media": "上海证券报·中国证券网",
-   "title": "苏州BioBAY入选中国资本市场学会首批基层调研点",
-   "url": "http://finance.eastmoney.com/a/202612023945349029.html",
-   "keyword": "首批",
-   "topics": [
-    "生物医药"
-   ],
-   "strong": true
-  },
-  {
-   "date": "2026-12-02",
-   "media": "第一财经",
-   "title": "首单央企产业集团自贸离岸债落地，7家境内承销商实质性参与",
-   "url": "http://bank.eastmoney.com/a/202612023945480080.html",
-   "keyword": "首单",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-02",
-   "media": "每日经济新闻",
-   "title": "小米发布具身领域首个通用具身多视角生成与编辑模型：Xiaomi-Robotics-U1",
-   "url": "http://finance.eastmoney.com/a/202612023945462813.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-02",
-   "media": "财联社",
-   "title": "字节推出全球首个沉浸视频生成模型Seedance Space",
-   "url": "http://finance.eastmoney.com/a/202612023945396211.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-02",
-   "media": "上海证券报·中国证券网",
-   "title": "医渡科技参与世界数据组织医疗健康专委会首批共建计划",
-   "url": "http://finance.eastmoney.com/a/202612023945392662.html",
-   "keyword": "首批",
-   "topics": [
-    "算力/AI"
-   ],
-   "strong": true
-  },
-  {
-   "date": "2026-12-02",
-   "media": "中国新闻网",
-   "title": "国内首例砂砾岩油藏SAGD电加热开发先导试验取得阶段性成功",
-   "url": "http://finance.eastmoney.com/a/202612023945713893.html",
-   "keyword": "首例",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-02",
-   "media": "中国新闻网",
-   "title": "中国首个“合规+金融”具身智能数据出海服务载体落地天津",
-   "url": "http://finance.eastmoney.com/a/202612023945670348.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-02",
-   "media": "财联社",
-   "title": "国家发改委组织召开首批标志性重大应用场景建设动员部署会议",
-   "url": "http://finance.eastmoney.com/a/202612023945394849.html",
-   "keyword": "首批",
-   "topics": [],
-   "strong": false
-  },
-  {
-   "date": "2026-12-02",
-   "media": "财联社",
-   "title": "中信、国泰海通首批入会，券商入列银行间清算“全牌照”，意味着什么？",
-   "url": "http://bond.eastmoney.com/a/202612023945730661.html",
-   "keyword": "首批",
-   "topics": [],
-   "strong": false
-  },
-  {
-   "date": "2026-12-02",
-   "media": "央视新闻",
-   "title": "肯尼亚启动商业原油生产 首批原油将运往蒙巴萨",
-   "url": "http://finance.eastmoney.com/a/202612023945589785.html",
-   "keyword": "首批",
-   "topics": [],
-   "strong": false
   }
  ],
  "review": {
   "asOf": "2026-12-07",
   "total": 4406,
-  "pipelineTotal": 810,
+  "pipelineTotal": 809,
   "activeTotal": 204,
   "successTotal": 150,
-  "failTotal": 191,
+  "failTotal": 190,
   "stages": [
    {
     "name": "已受理",
@@ -5323,7 +5327,7 @@
    },
    {
     "name": "已终止 / 撤回",
-    "count": 191,
+    "count": 190,
     "kind": "fail"
    }
   ],
@@ -5334,7 +5338,7 @@
    },
    {
     "name": "创业板",
-    "count": 170
+    "count": 169
    },
    {
     "name": "科创板",

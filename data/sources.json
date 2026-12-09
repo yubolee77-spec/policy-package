@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09 06:14",
+ "generatedAt": "2026-12-09 15:07",
  "cards": [
   {
    "key": "policy",
@@ -16,7 +16,7 @@
    },
    "stale": false,
    "total": 94,
-   "fetchedAt": "2026-12-09 06:14",
+   "fetchedAt": "2026-12-09 15:07",
    "ageDays": 9
   },
   {
@@ -26,17 +26,17 @@
    "indexLabel": "财政部预算司·国债发行",
    "include": "国债",
    "exclude": "会见|会谈|座谈|巡视|招聘|任免|公示|考试|培训",
-   "href": "https://bgt.mof.gov.cn/zhuantilanmu/rdwyh/czyw/202612/t20261207_4006009.htm",
+   "href": "https://bgt.mof.gov.cn/zhuantilanmu/rdwyh/czyw/202612/t20261209_4006166.htm",
    "latest": {
-    "title": "关于2026年记账式附息（二十五期）国债发行工作有关事宜的通知",
-    "url": "https://bgt.mof.gov.cn/zhuantilanmu/rdwyh/czyw/202612/t20261207_4006009.htm",
-    "date": "2026-12-07",
+    "title": "财政部在香港成功发行2026年第六期90亿元人民币国债",
+    "url": "https://bgt.mof.gov.cn/zhuantilanmu/rdwyh/czyw/202612/t20261209_4006166.htm",
+    "date": "2026-12-09",
     "source": "财政部"
    },
    "stale": false,
-   "total": 14,
-   "fetchedAt": "2026-12-09 06:14",
-   "ageDays": 2
+   "total": 15,
+   "fetchedAt": "2026-12-09 15:07",
+   "ageDays": 0
   },
   {
    "key": "localbond",
@@ -54,7 +54,7 @@
    },
    "stale": false,
    "total": 21,
-   "fetchedAt": "2026-12-09 06:14",
+   "fetchedAt": "2026-12-09 15:07",
    "ageDays": 404
   },
   {
@@ -71,8 +71,8 @@
     "source": "人民日报"
    },
    "stale": false,
-   "total": 216,
-   "fetchedAt": "2026-12-09 06:14",
+   "total": 217,
+   "fetchedAt": "2026-12-09 15:07",
    "ageDays": 0
   }
  ],

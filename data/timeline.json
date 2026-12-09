@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-09 06:14",
+ "generatedAt": "2026-12-09 15:07",
  "month": 12,
  "hotPeriod": "12月",
- "candidateCount": 343,
+ "candidateCount": 344,
  "nodes": {
   "1-2月": {
    "status": "pass",
@@ -386,6 +386,22 @@
    "status": "hot",
    "docs": [
     {
+     "label": "2026-12-09 · 2026年11月份居民消费价格同比上涨0.6%（国家统计局最新数据发布）",
+     "title": "2026年11月份居民消费价格同比上涨0.6%",
+     "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html",
+     "date": "2026-12-09",
+     "source": "国家统计局最新数据发布",
+     "noise": false
+    },
+    {
+     "label": "2026-12-09 · 2026年11月份工业生产者出厂价格同比上涨5.3% 环比下降0.3%（国家统计局最新数据发布）",
+     "title": "2026年11月份工业生产者出厂价格同比上涨5.3% 环比下降0.3%",
+     "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html",
+     "date": "2026-12-09",
+     "source": "国家统计局最新数据发布",
+     "noise": false
+    },
+    {
      "label": "2026-12-09 · 向“新”转型，为世界提供发展新范式（人民日报）",
      "title": "向“新”转型，为世界提供发展新范式",
      "url": "http://paper.people.com.cn/rmrb/pc/content/202612/09/content_30195473.html",
@@ -402,35 +418,19 @@
      "noise": false
     },
     {
+     "label": "2026-12-09 · 从“两个时间”看开放中国吸引力（评论员观察）（经济日报）",
+     "title": "从“两个时间”看开放中国吸引力（评论员观察）",
+     "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261209_3324793.shtml",
+     "date": "2026-12-09",
+     "source": "经济日报",
+     "noise": false
+    },
+    {
      "label": "2026-12-08 · 工业和信息化部等五部门关于印发《乳制品产业提质升级指导意见》的通知（工信部最新政策文件）",
      "title": "工业和信息化部等五部门关于印发《乳制品产业提质升级指导意见》的通知",
      "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7088181.htm",
      "date": "2026-12-08",
      "source": "工信部最新政策文件",
-     "noise": false
-    },
-    {
-     "label": "2026-12-08 · 百年变局中，“稳”是一种“硬通货”（人民日报）",
-     "title": "百年变局中，“稳”是一种“硬通货”",
-     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/08/content_30195326.html",
-     "date": "2026-12-08",
-     "source": "人民日报",
-     "noise": false
-    },
-    {
-     "label": "2026-12-07 · 锚定主攻方向深化医疗改革（经济日报）",
-     "title": "锚定主攻方向深化医疗改革",
-     "url": "http://paper.ce.cn/pc/content/202612/07/content_343064.html",
-     "date": "2026-12-07",
-     "source": "经济日报",
-     "noise": false
-    },
-    {
-     "label": "2026-12-06 · 中国证监会有关部门负责人就公司治理专项行动进展情况答记者问（证监会最新动态）",
-     "title": "中国证监会有关部门负责人就公司治理专项行动进展情况答记者问",
-     "url": "https://www.csrc.gov.cn/csrc/c100028/c7675583/content.shtml",
-     "date": "2026-12-06",
-     "source": "证监会最新动态",
      "noise": false
     }
    ],
