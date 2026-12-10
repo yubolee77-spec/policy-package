@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-10 08:14",
- "mediaFetchedAt": "2026-12-10 08:14",
+ "generatedAt": "2026-12-10 09:11",
+ "mediaFetchedAt": "2026-12-10 09:11",
  "mediaStale": false,
  "mediaChannels": {
-  "eastmoney": 17,
+  "eastmoney": 18,
   "papers": 0
  },
  "kpi": {
@@ -4137,6 +4137,17 @@
    "strong": true
   },
   {
+   "date": "2026-12-10",
+   "media": "界面新闻",
+   "title": "国网巴电CPFL公司中标巴西首个储能项目",
+   "url": "https://finance.eastmoney.com/a/202612103951864955.html",
+   "keyword": "首个",
+   "topics": [
+    "新能源"
+   ],
+   "strong": true
+  },
+  {
    "date": "2026-12-09",
    "media": "中国证券报·中证网",
    "title": "昆仑万维推出全球首个全音频一体化模型SkyAudio",
@@ -5258,19 +5269,6 @@
    "url": "http://finance.eastmoney.com/a/202612033946846885.html",
    "keyword": "首个",
    "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-03",
-   "media": "证券日报",
-   "title": "首批聚集60余家主体 重庆市空天信息产业协会在两江新区成立",
-   "url": "http://finance.eastmoney.com/a/202612033946799234.html",
-   "keyword": "首批",
-   "topics": [
-    "低空经济",
-    "集成电路",
-    "商业航天"
-   ],
    "strong": true
   }
  ],
