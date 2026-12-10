@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10 04:42",
+ "generatedAt": "2026-12-10 08:17",
  "cards": [
   {
    "key": "policy",
@@ -16,7 +16,7 @@
    },
    "stale": false,
    "total": 94,
-   "fetchedAt": "2026-12-10 04:42",
+   "fetchedAt": "2026-12-10 08:17",
    "ageDays": 10
   },
   {
@@ -35,7 +35,7 @@
    },
    "stale": false,
    "total": 14,
-   "fetchedAt": "2026-12-10 04:42",
+   "fetchedAt": "2026-12-10 08:17",
    "ageDays": 1
   },
   {
@@ -54,7 +54,7 @@
    },
    "stale": false,
    "total": 21,
-   "fetchedAt": "2026-12-10 04:42",
+   "fetchedAt": "2026-12-10 08:17",
    "ageDays": 405
   },
   {
@@ -63,17 +63,17 @@
    "indexUrl": "https://www.people.com.cn",
    "indexLabel": "people.com.cn",
    "from": "commentary",
-   "href": "http://paper.people.com.cn/rmrb/pc/content/202612/09/content_30195473.html",
+   "href": "http://paper.people.com.cn/rmrb/pc/content/202612/10/content_30195692.html",
    "latest": {
-    "title": "向“新”转型，为世界提供发展新范式",
-    "url": "http://paper.people.com.cn/rmrb/pc/content/202612/09/content_30195473.html",
-    "date": "2026-12-09",
+    "title": "从两张报表到两张名片",
+    "url": "http://paper.people.com.cn/rmrb/pc/content/202612/10/content_30195692.html",
+    "date": "2026-12-10",
     "source": "人民日报"
    },
    "stale": false,
-   "total": 217,
-   "fetchedAt": "2026-12-10 04:42",
-   "ageDays": 1
+   "total": 219,
+   "fetchedAt": "2026-12-10 08:17",
+   "ageDays": 0
   }
  ],
  "stale": false,

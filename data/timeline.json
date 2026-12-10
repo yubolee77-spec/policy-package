@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-10 04:42",
+ "generatedAt": "2026-12-10 08:17",
  "month": 12,
  "hotPeriod": "12月",
- "candidateCount": 344,
+ "candidateCount": 346,
  "nodes": {
   "1-2月": {
    "status": "pass",
@@ -386,6 +386,22 @@
    "status": "hot",
    "docs": [
     {
+     "label": "2026-12-10 · 从两张报表到两张名片（人民日报）",
+     "title": "从两张报表到两张名片",
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/10/content_30195692.html",
+     "date": "2026-12-10",
+     "source": "人民日报",
+     "noise": false
+    },
+    {
+     "label": "2026-12-10 · 风浪再大，以“和”为舟就能靠岸（人民日报）",
+     "title": "风浪再大，以“和”为舟就能靠岸",
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/10/content_30195694.html",
+     "date": "2026-12-10",
+     "source": "人民日报",
+     "noise": false
+    },
+    {
      "label": "2026-12-09 · 2026年11月份居民消费价格同比上涨0.6%（国家统计局最新数据发布）",
      "title": "2026年11月份居民消费价格同比上涨0.6%",
      "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html",
@@ -415,22 +431,6 @@
      "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261209_3324071.shtml",
      "date": "2026-12-09",
      "source": "经济日报",
-     "noise": false
-    },
-    {
-     "label": "2026-12-09 · 从“两个时间”看开放中国吸引力（评论员观察）（经济日报）",
-     "title": "从“两个时间”看开放中国吸引力（评论员观察）",
-     "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261209_3324793.shtml",
-     "date": "2026-12-09",
-     "source": "经济日报",
-     "noise": false
-    },
-    {
-     "label": "2026-12-08 · 工业和信息化部等五部门关于印发《乳制品产业提质升级指导意见》的通知（工信部最新政策文件）",
-     "title": "工业和信息化部等五部门关于印发《乳制品产业提质升级指导意见》的通知",
-     "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7088181.htm",
-     "date": "2026-12-08",
-     "source": "工信部最新政策文件",
      "noise": false
     }
    ],
