@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11 04:14",
+ "generatedAt": "2026-12-11 06:37",
  "cards": [
   {
    "key": "policy",
@@ -16,7 +16,7 @@
    },
    "stale": false,
    "total": 94,
-   "fetchedAt": "2026-12-11 04:14",
+   "fetchedAt": "2026-12-11 06:37",
    "ageDays": 11
   },
   {
@@ -26,17 +26,17 @@
    "indexLabel": "财政部预算司·国债发行",
    "include": "国债",
    "exclude": "会见|会谈|座谈|巡视|招聘|任免|公示|考试|培训",
-   "href": "https://www.gov.cn/zhengce/202607/content_7076206.htm",
+   "href": "https://bgt.mof.gov.cn/zhuantilanmu/rdwyh/czyw/202612/t20261209_4006207.htm",
    "latest": {
-    "title": "220亿元超长期特别国债，支持老旧营运货车报废更新",
-    "url": "https://www.gov.cn/zhengce/202607/content_7076206.htm",
-    "date": "2026-07-21",
-    "source": "gov.cn 文件库"
+    "title": "关于2026年记账式贴现（八十期）国债发行工作有关事宜的通知",
+    "url": "https://bgt.mof.gov.cn/zhuantilanmu/rdwyh/czyw/202612/t20261209_4006207.htm",
+    "date": "2026-12-09",
+    "source": "财政部"
    },
    "stale": false,
-   "total": 12,
-   "fetchedAt": "2026-12-11 04:14",
-   "ageDays": 143
+   "total": 15,
+   "fetchedAt": "2026-12-11 06:37",
+   "ageDays": 2
   },
   {
    "key": "localbond",
@@ -53,8 +53,8 @@
     "source": "gov.cn 文件库"
    },
    "stale": false,
-   "total": 4,
-   "fetchedAt": "2026-12-11 04:14",
+   "total": 21,
+   "fetchedAt": "2026-12-11 06:37",
    "ageDays": 406
   },
   {
@@ -63,17 +63,17 @@
    "indexUrl": "https://www.people.com.cn",
    "indexLabel": "people.com.cn",
    "from": "commentary",
-   "href": "http://paper.people.com.cn/rmrb/pc/content/202612/10/content_30195692.html",
+   "href": "http://paper.ce.cn/pc/content/202612/11/content_343255.html",
    "latest": {
-    "title": "从两张报表到两张名片",
-    "url": "http://paper.people.com.cn/rmrb/pc/content/202612/10/content_30195692.html",
-    "date": "2026-12-10",
-    "source": "人民日报"
+    "title": "“积极有为”底色不变 “效”字提上新高度",
+    "url": "http://paper.ce.cn/pc/content/202612/11/content_343255.html",
+    "date": "2026-12-11",
+    "source": "经济日报"
    },
    "stale": false,
-   "total": 219,
-   "fetchedAt": "2026-12-11 04:14",
-   "ageDays": 1
+   "total": 221,
+   "fetchedAt": "2026-12-11 06:37",
+   "ageDays": 0
   }
  ],
  "stale": false,
