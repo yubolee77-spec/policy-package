@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-11 15:07",
+  "updated": "2026-12-12 05:25",
   "items": [
+    {
+      "url": "https://www.csrc.gov.cn/csrc/c106385/c7676867/content.shtml",
+      "title": "关于同意广东龙行天下科技股份有限公司首次公开发行股票注册的批复",
+      "date": "2026-12-11",
+      "org": "证监会",
+      "channel": "capital",
+      "industry": "首发上市（IPO）",
+      "amountYi": null,
+      "src": "证监会审核台账"
+    },
+    {
+      "url": "https://www.csrc.gov.cn/csrc/c101895/c7676849/content.shtml",
+      "title": "关于准予汇添富上海地产租赁住房封闭式基础设施证券投资基金变更注册的批复",
+      "date": "2026-12-11",
+      "org": "证监会",
+      "channel": "capital",
+      "industry": "REITs 注册",
+      "amountYi": null,
+      "src": "证监会审核台账"
+    },
+    {
+      "url": "https://www.csrc.gov.cn/csrc/c101895/c7676841/content.shtml",
+      "title": "关于准予嘉实京东仓储物流封闭式基础设施证券投资基金变更注册的批复",
+      "date": "2026-12-11",
+      "org": "证监会",
+      "channel": "capital",
+      "industry": "REITs 注册",
+      "amountYi": null,
+      "src": "证监会审核台账"
+    },
+    {
+      "url": "https://www.csrc.gov.cn/csrc/c101857/c7676855/content.shtml",
+      "title": "关于核准长江证券股份有限公司上市证券做市交易业务资格的批复",
+      "date": "2026-12-08",
+      "org": "证监会",
+      "channel": "capital",
+      "industry": "机构资格",
+      "amountYi": null,
+      "src": "证监会审核台账"
+    },
     {
       "url": "https://www.csrc.gov.cn/csrc/c105917/c7675191/content.shtml",
       "title": "关于同意广东微容电子科技股份有限公司首次公开发行股票注册的批复",
@@ -8,6 +48,16 @@
       "org": "证监会",
       "channel": "capital",
       "industry": "首发上市（IPO）",
+      "amountYi": null,
+      "src": "证监会审核台账"
+    },
+    {
+      "url": "https://www.csrc.gov.cn/csrc/c106386/c7676735/content.shtml",
+      "title": "关于同意芜湖三联锻造股份有限公司向不特定对象发行可转换公司债券注册的批复",
+      "date": "2026-12-04",
+      "org": "证监会",
+      "channel": "capital",
+      "industry": "其他审核",
       "amountYi": null,
       "src": "证监会审核台账"
     },
@@ -238,6 +288,16 @@
       "org": "证监会",
       "channel": "capital",
       "industry": "机构资格",
+      "amountYi": null,
+      "src": "证监会审核台账"
+    },
+    {
+      "url": "https://www.csrc.gov.cn/csrc/c101830/c7676926/content.shtml",
+      "title": "关于同意深圳市科金明电子股份有限公司向不特定合格投资者公开发行股票注册的批复",
+      "date": "2026-11-05",
+      "org": "证监会",
+      "channel": "capital",
+      "industry": "其他审核",
       "amountYi": null,
       "src": "证监会审核台账"
     },

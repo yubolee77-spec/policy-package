@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-11 15:07",
+  "generatedAt": "2026-12-12 05:24",
   "asOf": "2026-12",
   "asOfLabel": "2026年12月",
-  "archiveTotal": 289,
-  "archiveAdded": 0,
+  "archiveTotal": 295,
+  "archiveAdded": 6,
   "channels": [
     {
       "key": "special_fund",
@@ -1241,44 +1241,47 @@
           "cur": {
             "key": "2026-12",
             "label": "2026年12月",
-            "n": 4,
+            "n": 9,
             "amountYi": 0.0,
             "amountCount": 0,
             "industries": {
-              "首发上市（IPO）": 1,
+              "首发上市（IPO）": 2,
+              "REITs 注册": 2,
+              "机构资格": 1,
+              "其他审核": 1,
               "再融资": 3
             }
           },
           "prev": {
             "key": "2026-11",
             "label": "2026年11月",
-            "n": 25,
+            "n": 26,
             "amountYi": 0.0,
             "amountCount": 0,
             "industries": {
               "机构资格": 6,
-              "其他审核": 6,
+              "其他审核": 7,
               "再融资": 6,
               "首发上市（IPO）": 2,
               "REITs 注册": 5
             }
           },
-          "deltaPct": -84.0,
+          "deltaPct": -65.4,
           "deltaAmountPct": null
         },
         "quarter": {
           "cur": {
             "key": "2026Q4",
             "label": "2026年第4季度",
-            "n": 64,
+            "n": 70,
             "amountYi": 0.0,
             "amountCount": 0,
             "industries": {
-              "首发上市（IPO）": 6,
-              "再融资": 20,
-              "机构资格": 17,
-              "其他审核": 16,
-              "REITs 注册": 5
+              "首发上市（IPO）": 7,
+              "REITs 注册": 7,
+              "机构资格": 18,
+              "其他审核": 18,
+              "再融资": 20
             }
           },
           "prev": {
@@ -1296,22 +1299,22 @@
               "并购重组": 2
             }
           },
-          "deltaPct": -31.2,
+          "deltaPct": -24.7,
           "deltaAmountPct": null
         },
         "year": {
           "cur": {
             "key": "2026",
             "label": "2026年",
-            "n": 174,
+            "n": 180,
             "amountYi": 0.0,
             "amountCount": 0,
             "industries": {
-              "首发上市（IPO）": 18,
+              "首发上市（IPO）": 19,
+              "REITs 注册": 21,
+              "机构资格": 49,
+              "其他审核": 54,
               "再融资": 32,
-              "机构资格": 48,
-              "其他审核": 52,
-              "REITs 注册": 19,
               "并购重组": 5
             }
           },
@@ -1328,7 +1331,7 @@
               "并购重组": 3
             }
           },
-          "deltaPct": 461.3,
+          "deltaPct": 480.6,
           "deltaAmountPct": null
         }
       },
@@ -1397,13 +1400,13 @@
           {
             "key": "2026-11",
             "label": "2026年11月",
-            "n": 25,
+            "n": 26,
             "amountYi": 0.0
           },
           {
             "key": "2026-12",
             "label": "2026年12月",
-            "n": 4,
+            "n": 9,
             "amountYi": 0.0
           }
         ],
@@ -1429,7 +1432,7 @@
           {
             "key": "2026Q4",
             "label": "2026年第4季度",
-            "n": 64,
+            "n": 70,
             "amountYi": 0.0
           }
         ],
@@ -1443,7 +1446,7 @@
           {
             "key": "2026",
             "label": "2026年",
-            "n": 174,
+            "n": 180,
             "amountYi": 0.0
           }
         ]
@@ -1484,11 +1487,44 @@
             "totalItems": 3
           },
           {
-            "name": "首发上市（IPO）",
-            "cur": 1,
-            "prev": 2,
-            "deltaPct": -50.0,
+            "name": "REITs 注册",
+            "cur": 2,
+            "prev": 5,
+            "deltaPct": -60.0,
             "items": [
+              {
+                "title": "关于准予汇添富上海地产租赁住房封闭式基础设施证券投资基金变更注册的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c101895/c7676849/content.shtml",
+                "date": "2026-12-11",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              },
+              {
+                "title": "关于准予嘉实京东仓储物流封闭式基础设施证券投资基金变更注册的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c101895/c7676841/content.shtml",
+                "date": "2026-12-11",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              }
+            ],
+            "totalItems": 2
+          },
+          {
+            "name": "首发上市（IPO）",
+            "cur": 2,
+            "prev": 2,
+            "deltaPct": 0.0,
+            "items": [
+              {
+                "title": "关于同意广东龙行天下科技股份有限公司首次公开发行股票注册的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c106385/c7676867/content.shtml",
+                "date": "2026-12-11",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              },
               {
                 "title": "关于同意广东微容电子科技股份有限公司首次公开发行股票注册的批复",
                 "url": "https://www.csrc.gov.cn/csrc/c105917/c7675191/content.shtml",
@@ -1498,31 +1534,41 @@
                 "src": "证监会审核台账"
               }
             ],
-            "totalItems": 1
-          },
-          {
-            "name": "REITs 注册",
-            "cur": 0,
-            "prev": 5,
-            "deltaPct": -100.0,
-            "items": [],
-            "totalItems": 0
+            "totalItems": 2
           },
           {
             "name": "其他审核",
-            "cur": 0,
-            "prev": 6,
-            "deltaPct": -100.0,
-            "items": [],
-            "totalItems": 0
+            "cur": 1,
+            "prev": 7,
+            "deltaPct": -85.7,
+            "items": [
+              {
+                "title": "关于同意芜湖三联锻造股份有限公司向不特定对象发行可转换公司债券注册的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c106386/c7676735/content.shtml",
+                "date": "2026-12-04",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              }
+            ],
+            "totalItems": 1
           },
           {
             "name": "机构资格",
-            "cur": 0,
+            "cur": 1,
             "prev": 6,
-            "deltaPct": -100.0,
-            "items": [],
-            "totalItems": 0
+            "deltaPct": -83.3,
+            "items": [
+              {
+                "title": "关于核准长江证券股份有限公司上市证券做市交易业务资格的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c101857/c7676855/content.shtml",
+                "date": "2026-12-08",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              }
+            ],
+            "totalItems": 1
           }
         ],
         "quarter": [
@@ -1584,68 +1630,19 @@
             "totalItems": 20
           },
           {
-            "name": "机构资格",
-            "cur": 17,
-            "prev": 31,
-            "deltaPct": -45.2,
-            "items": [
-              {
-                "title": "关于核准申港证券股份有限公司变更主要股东的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101846/c7675189/content.shtml",
-                "date": "2026-11-30",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于核准银河基金管理有限公司合格境内机构投资者资格的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101888/c7673655/content.shtml",
-                "date": "2026-11-20",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于核准华源证券股份有限公司变更主要股东的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101846/c7673658/content.shtml",
-                "date": "2026-11-20",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于核准东财基金管理有限公司私募资产管理业务资格的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101889/c7672159/content.shtml",
-                "date": "2026-11-16",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于核准路博迈基金管理（中国）有限公司合格境内机构投资者资格的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101888/c7669280/content.shtml",
-                "date": "2026-11-05",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于核准泉果基金管理有限公司变更持股5%以上股东的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101881/c7669336/content.shtml",
-                "date": "2026-11-03",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              }
-            ],
-            "totalItems": 17
-          },
-          {
             "name": "其他审核",
-            "cur": 16,
+            "cur": 18,
             "prev": 22,
-            "deltaPct": -27.3,
+            "deltaPct": -18.2,
             "items": [
+              {
+                "title": "关于同意芜湖三联锻造股份有限公司向不特定对象发行可转换公司债券注册的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c106386/c7676735/content.shtml",
+                "date": "2026-12-04",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              },
               {
                 "title": "中国证监会严肃查处两起编造传播证券市场误导性信息案件",
                 "url": "https://www.csrc.gov.cn/csrc/c100028/c7673660/content.shtml",
@@ -1685,24 +1682,138 @@
                 "org": "国务院",
                 "amountYi": null,
                 "src": "gov.cn 政策库"
+              }
+            ],
+            "totalItems": 18
+          },
+          {
+            "name": "机构资格",
+            "cur": 18,
+            "prev": 31,
+            "deltaPct": -41.9,
+            "items": [
+              {
+                "title": "关于核准长江证券股份有限公司上市证券做市交易业务资格的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c101857/c7676855/content.shtml",
+                "date": "2026-12-08",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
               },
               {
-                "title": "中国证监会与阿曼金融服务管理局签署《证券期货监管合作谅解备忘录》",
-                "url": "https://www.csrc.gov.cn/csrc/c100028/c7668983/content.shtml",
+                "title": "关于核准申港证券股份有限公司变更主要股东的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c101846/c7675189/content.shtml",
+                "date": "2026-11-30",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              },
+              {
+                "title": "关于核准银河基金管理有限公司合格境内机构投资者资格的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c101888/c7673655/content.shtml",
+                "date": "2026-11-20",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              },
+              {
+                "title": "关于核准华源证券股份有限公司变更主要股东的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c101846/c7673658/content.shtml",
+                "date": "2026-11-20",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              },
+              {
+                "title": "关于核准东财基金管理有限公司私募资产管理业务资格的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c101889/c7672159/content.shtml",
+                "date": "2026-11-16",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              },
+              {
+                "title": "关于核准路博迈基金管理（中国）有限公司合格境内机构投资者资格的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c101888/c7669280/content.shtml",
                 "date": "2026-11-05",
                 "org": "证监会",
                 "amountYi": null,
-                "src": "L1 政策速览"
+                "src": "证监会审核台账"
               }
             ],
-            "totalItems": 16
+            "totalItems": 18
+          },
+          {
+            "name": "REITs 注册",
+            "cur": 7,
+            "prev": 14,
+            "deltaPct": -50.0,
+            "items": [
+              {
+                "title": "关于准予汇添富上海地产租赁住房封闭式基础设施证券投资基金变更注册的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c101895/c7676849/content.shtml",
+                "date": "2026-12-11",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              },
+              {
+                "title": "关于准予嘉实京东仓储物流封闭式基础设施证券投资基金变更注册的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c101895/c7676841/content.shtml",
+                "date": "2026-12-11",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              },
+              {
+                "title": "关于准予红土创新星河集团封闭式商业不动产证券投资基金注册的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c101895/c7668371/content.shtml",
+                "date": "2026-11-05",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              },
+              {
+                "title": "关于准予东方红申能股份新能源封闭式基础设施证券投资基金注册的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c101895/c7668353/content.shtml",
+                "date": "2026-11-05",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              },
+              {
+                "title": "关于准予华夏大悦城封闭式商业不动产证券投资基金注册的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c101895/c7668366/content.shtml",
+                "date": "2026-11-03",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              },
+              {
+                "title": "关于准予华夏华润置地封闭式商业不动产证券投资基金注册的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c101895/c7668357/content.shtml",
+                "date": "2026-11-03",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              }
+            ],
+            "totalItems": 7
           },
           {
             "name": "首发上市（IPO）",
-            "cur": 6,
+            "cur": 7,
             "prev": 12,
-            "deltaPct": -50.0,
+            "deltaPct": -41.7,
             "items": [
+              {
+                "title": "关于同意广东龙行天下科技股份有限公司首次公开发行股票注册的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c106385/c7676867/content.shtml",
+                "date": "2026-12-11",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              },
               {
                 "title": "关于同意广东微容电子科技股份有限公司首次公开发行股票注册的批复",
                 "url": "https://www.csrc.gov.cn/csrc/c105917/c7675191/content.shtml",
@@ -1742,66 +1853,9 @@
                 "org": "证监会",
                 "amountYi": null,
                 "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意苏州朗高电机科技股份有限公司首次公开发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c105917/c7665060/content.shtml",
-                "date": "2026-10-16",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
               }
             ],
-            "totalItems": 6
-          },
-          {
-            "name": "REITs 注册",
-            "cur": 5,
-            "prev": 14,
-            "deltaPct": -64.3,
-            "items": [
-              {
-                "title": "关于准予红土创新星河集团封闭式商业不动产证券投资基金注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101895/c7668371/content.shtml",
-                "date": "2026-11-05",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于准予东方红申能股份新能源封闭式基础设施证券投资基金注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101895/c7668353/content.shtml",
-                "date": "2026-11-05",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于准予华夏大悦城封闭式商业不动产证券投资基金注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101895/c7668366/content.shtml",
-                "date": "2026-11-03",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于准予华夏华润置地封闭式商业不动产证券投资基金注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101895/c7668357/content.shtml",
-                "date": "2026-11-03",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于准予建信天津临港发展集团港口封闭式基础设施证券投资基金注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101895/c7668355/content.shtml",
-                "date": "2026-11-03",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              }
-            ],
-            "totalItems": 5
+            "totalItems": 7
           },
           {
             "name": "并购重组",
@@ -1815,10 +1869,18 @@
         "year": [
           {
             "name": "其他审核",
-            "cur": 52,
+            "cur": 54,
             "prev": 23,
-            "deltaPct": 126.1,
+            "deltaPct": 134.8,
             "items": [
+              {
+                "title": "关于同意芜湖三联锻造股份有限公司向不特定对象发行可转换公司债券注册的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c106386/c7676735/content.shtml",
+                "date": "2026-12-04",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              },
               {
                 "title": "中国证监会严肃查处两起编造传播证券市场误导性信息案件",
                 "url": "https://www.csrc.gov.cn/csrc/c100028/c7673660/content.shtml",
@@ -1858,24 +1920,24 @@
                 "org": "国务院",
                 "amountYi": null,
                 "src": "gov.cn 政策库"
-              },
-              {
-                "title": "中国证监会与阿曼金融服务管理局签署《证券期货监管合作谅解备忘录》",
-                "url": "https://www.csrc.gov.cn/csrc/c100028/c7668983/content.shtml",
-                "date": "2026-11-05",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "L1 政策速览"
               }
             ],
-            "totalItems": 52
+            "totalItems": 54
           },
           {
             "name": "机构资格",
-            "cur": 48,
+            "cur": 49,
             "prev": 1,
-            "deltaPct": 4700.0,
+            "deltaPct": 4800.0,
             "items": [
+              {
+                "title": "关于核准长江证券股份有限公司上市证券做市交易业务资格的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c101857/c7676855/content.shtml",
+                "date": "2026-12-08",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              },
               {
                 "title": "关于核准申港证券股份有限公司变更主要股东的批复",
                 "url": "https://www.csrc.gov.cn/csrc/c101846/c7675189/content.shtml",
@@ -1915,17 +1977,9 @@
                 "org": "证监会",
                 "amountYi": null,
                 "src": "证监会审核台账"
-              },
-              {
-                "title": "关于核准泉果基金管理有限公司变更持股5%以上股东的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101881/c7669336/content.shtml",
-                "date": "2026-11-03",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
               }
             ],
-            "totalItems": 48
+            "totalItems": 49
           },
           {
             "name": "再融资",
@@ -1986,10 +2040,26 @@
           },
           {
             "name": "REITs 注册",
-            "cur": 19,
+            "cur": 21,
             "prev": 4,
-            "deltaPct": 375.0,
+            "deltaPct": 425.0,
             "items": [
+              {
+                "title": "关于准予汇添富上海地产租赁住房封闭式基础设施证券投资基金变更注册的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c101895/c7676849/content.shtml",
+                "date": "2026-12-11",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              },
+              {
+                "title": "关于准予嘉实京东仓储物流封闭式基础设施证券投资基金变更注册的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c101895/c7676841/content.shtml",
+                "date": "2026-12-11",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              },
               {
                 "title": "关于准予红土创新星河集团封闭式商业不动产证券投资基金注册的批复",
                 "url": "https://www.csrc.gov.cn/csrc/c101895/c7668371/content.shtml",
@@ -2021,32 +2091,24 @@
                 "org": "证监会",
                 "amountYi": null,
                 "src": "证监会审核台账"
-              },
-              {
-                "title": "关于准予建信天津临港发展集团港口封闭式基础设施证券投资基金注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101895/c7668355/content.shtml",
-                "date": "2026-11-03",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于准予中金开元旅业封闭式商业不动产证券投资基金注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101895/c7662083/content.shtml",
-                "date": "2026-09-30",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
               }
             ],
-            "totalItems": 19
+            "totalItems": 21
           },
           {
             "name": "首发上市（IPO）",
-            "cur": 18,
+            "cur": 19,
             "prev": 0,
             "deltaPct": 100.0,
             "items": [
+              {
+                "title": "关于同意广东龙行天下科技股份有限公司首次公开发行股票注册的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c106385/c7676867/content.shtml",
+                "date": "2026-12-11",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              },
               {
                 "title": "关于同意广东微容电子科技股份有限公司首次公开发行股票注册的批复",
                 "url": "https://www.csrc.gov.cn/csrc/c105917/c7675191/content.shtml",
@@ -2086,17 +2148,9 @@
                 "org": "证监会",
                 "amountYi": null,
                 "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意苏州朗高电机科技股份有限公司首次公开发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c105917/c7665060/content.shtml",
-                "date": "2026-10-16",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
               }
             ],
-            "totalItems": 18
+            "totalItems": 19
           },
           {
             "name": "并购重组",
@@ -2265,7 +2319,7 @@
           "url": "https://jkw.mof.gov.cn/zhengcefabu/202609/t20260901_3996425.htm"
         },
         {
-          "name": "新兴产业",
+          "name": "城市更新与住房",
           "cur": 0,
           "prev": 2,
           "delta": -2,
@@ -2273,7 +2327,7 @@
           "url": ""
         },
         {
-          "name": "城市更新与住房",
+          "name": "新兴产业",
           "cur": 0,
           "prev": 2,
           "delta": -2,
@@ -2311,12 +2365,62 @@
   },
   "recent": [
     {
+      "url": "https://www.csrc.gov.cn/csrc/c106385/c7676867/content.shtml",
+      "title": "关于同意广东龙行天下科技股份有限公司首次公开发行股票注册的批复",
+      "date": "2026-12-11",
+      "org": "证监会",
+      "channel": "capital",
+      "industry": "首发上市（IPO）",
+      "amountYi": null,
+      "src": "证监会审核台账"
+    },
+    {
+      "url": "https://www.csrc.gov.cn/csrc/c101895/c7676849/content.shtml",
+      "title": "关于准予汇添富上海地产租赁住房封闭式基础设施证券投资基金变更注册的批复",
+      "date": "2026-12-11",
+      "org": "证监会",
+      "channel": "capital",
+      "industry": "REITs 注册",
+      "amountYi": null,
+      "src": "证监会审核台账"
+    },
+    {
+      "url": "https://www.csrc.gov.cn/csrc/c101895/c7676841/content.shtml",
+      "title": "关于准予嘉实京东仓储物流封闭式基础设施证券投资基金变更注册的批复",
+      "date": "2026-12-11",
+      "org": "证监会",
+      "channel": "capital",
+      "industry": "REITs 注册",
+      "amountYi": null,
+      "src": "证监会审核台账"
+    },
+    {
+      "url": "https://www.csrc.gov.cn/csrc/c101857/c7676855/content.shtml",
+      "title": "关于核准长江证券股份有限公司上市证券做市交易业务资格的批复",
+      "date": "2026-12-08",
+      "org": "证监会",
+      "channel": "capital",
+      "industry": "机构资格",
+      "amountYi": null,
+      "src": "证监会审核台账"
+    },
+    {
       "url": "https://www.csrc.gov.cn/csrc/c105917/c7675191/content.shtml",
       "title": "关于同意广东微容电子科技股份有限公司首次公开发行股票注册的批复",
       "date": "2026-12-04",
       "org": "证监会",
       "channel": "capital",
       "industry": "首发上市（IPO）",
+      "amountYi": null,
+      "src": "证监会审核台账"
+    },
+    {
+      "url": "https://www.csrc.gov.cn/csrc/c106386/c7676735/content.shtml",
+      "title": "关于同意芜湖三联锻造股份有限公司向不特定对象发行可转换公司债券注册的批复",
+      "date": "2026-12-04",
+      "org": "证监会",
+      "channel": "capital",
+      "industry": "其他审核",
       "amountYi": null,
       "src": "证监会审核台账"
     },
@@ -2547,6 +2651,16 @@
       "org": "证监会",
       "channel": "capital",
       "industry": "机构资格",
+      "amountYi": null,
+      "src": "证监会审核台账"
+    },
+    {
+      "url": "https://www.csrc.gov.cn/csrc/c101830/c7676926/content.shtml",
+      "title": "关于同意深圳市科金明电子股份有限公司向不特定合格投资者公开发行股票注册的批复",
+      "date": "2026-11-05",
+      "org": "证监会",
+      "channel": "capital",
+      "industry": "其他审核",
       "amountYi": null,
       "src": "证监会审核台账"
     },
@@ -3447,66 +3561,6 @@
       "org": "证监会",
       "channel": "capital",
       "industry": "首发上市（IPO）",
-      "amountYi": null,
-      "src": "证监会审核台账"
-    },
-    {
-      "url": "https://www.csrc.gov.cn/csrc/c100028/c7655025/content.shtml",
-      "title": "中国证监会发布《关于资本市场支持构建房地产发展新模式的意见》",
-      "date": "2026-08-28",
-      "org": "证监会",
-      "channel": "capital",
-      "industry": "其他审核",
-      "amountYi": null,
-      "src": "证监会审核台账"
-    },
-    {
-      "url": "https://www.csrc.gov.cn/csrc/c101830/c7656788/content.shtml",
-      "title": "关于同意贵州南方乳业股份有限公司向不特定合格投资者公开发行股票注册的批复",
-      "date": "2026-08-27",
-      "org": "证监会",
-      "channel": "capital",
-      "industry": "其他审核",
-      "amountYi": null,
-      "src": "证监会审核台账"
-    },
-    {
-      "url": "https://www.csrc.gov.cn/csrc/c101830/c7658095/content.shtml",
-      "title": "关于同意淮南文峰光电科技股份有限公司向不特定合格投资者公开发行股票注册的批复",
-      "date": "2026-08-27",
-      "org": "证监会",
-      "channel": "capital",
-      "industry": "其他审核",
-      "amountYi": null,
-      "src": "证监会审核台账"
-    },
-    {
-      "url": "https://www.csrc.gov.cn/csrc/c101830/c7658106/content.shtml",
-      "title": "关于同意远大健康科技（天津）股份有限公司向不特定合格投资者公开发行股票注册的批复",
-      "date": "2026-08-27",
-      "org": "证监会",
-      "channel": "capital",
-      "industry": "其他审核",
-      "amountYi": null,
-      "src": "证监会审核台账"
-    },
-    {
-      "url": "https://www.csrc.gov.cn/csrc/c101885/c7657876/content.shtml",
-      "title": "关于核准五锐集团（新加坡）有限公司合格境外投资者资格的批复",
-      "date": "2026-08-21",
-      "org": "证监会",
-      "channel": "capital",
-      "industry": "机构资格",
-      "amountYi": null,
-      "src": "证监会审核台账"
-    },
-    {
-      "url": "https://www.csrc.gov.cn/csrc/c101885/c7657866/content.shtml",
-      "title": "关于核准胜诺国际贸易有限公司合格境外投资者资格的批复",
-      "date": "2026-08-21",
-      "org": "证监会",
-      "channel": "capital",
-      "industry": "机构资格",
       "amountYi": null,
       "src": "证监会审核台账"
     }
