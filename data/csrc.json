@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-11 10:46",
- "mediaFetchedAt": "2026-12-11 10:46",
+ "generatedAt": "2026-12-11 11:59",
+ "mediaFetchedAt": "2026-12-11 11:59",
  "mediaStale": false,
  "mediaChannels": {
-  "eastmoney": 24,
+  "eastmoney": 25,
   "papers": 0
  },
  "kpi": {
@@ -4174,6 +4174,15 @@
   },
   {
    "date": "2026-12-11",
+   "media": "财联社",
+   "title": "生物制造产业迎来资本市场“晴雨表” 全国首个生物制造产业发展指数正式发布",
+   "url": "https://stock.eastmoney.com/a/202612113953315247.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-11",
    "media": "每日经济新闻",
    "title": "红旗最大经销商停摆？门店关停、公司被限高 多地车主追讨补贴；工作人员：首批补贴登记名单已超200人",
    "url": "https://finance.eastmoney.com/a/202612113952750588.html",
@@ -5262,15 +5271,6 @@
    "media": "每日经济新闻",
    "title": "江苏首单“TIR+保税”业务发车 跨境出海再辟陆路新通道",
    "url": "https://finance.eastmoney.com/a/202612043948100184.html",
-   "keyword": "首单",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-04",
-   "media": "每日经济新闻",
-   "title": "近一月CCER林业方法学密集落地：岳阳林纸旗下碳汇平台首单第三方造林项目完成登记",
-   "url": "http://finance.eastmoney.com/a/202612043947624259.html",
    "keyword": "首单",
    "topics": [],
    "strong": true
