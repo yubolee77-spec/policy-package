@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-12 05:24",
+ "generatedAt": "2026-12-12 07:24",
  "month": 12,
  "hotPeriod": "12月",
- "candidateCount": 349,
+ "candidateCount": 351,
  "nodes": {
   "1-2月": {
    "status": "pass",
@@ -386,6 +386,22 @@
    "status": "hot",
    "docs": [
     {
+     "label": "2026-12-12 · 以战略全局眼光把握经济工作重大问题（经济日报）",
+     "title": "以战略全局眼光把握经济工作重大问题",
+     "url": "http://paper.ce.cn/pc/content/202612/12/content_343371.html",
+     "date": "2026-12-12",
+     "source": "经济日报",
+     "noise": false
+    },
+    {
+     "label": "2026-12-12 · 金观平：以战略全局眼光把握经济工作重大问题（经济日报）",
+     "title": "金观平：以战略全局眼光把握经济工作重大问题",
+     "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261212_3327981.shtml",
+     "date": "2026-12-12",
+     "source": "经济日报",
+     "noise": false
+    },
+    {
      "label": "2026-12-11 · 中国证监会严肃查处晶华微财务造假案件（证监会最新动态）",
      "title": "中国证监会严肃查处晶华微财务造假案件",
      "url": "https://www.csrc.gov.cn/csrc/c100028/c7676746/content.shtml",
@@ -415,22 +431,6 @@
      "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261211_3326595.shtml",
      "date": "2026-12-11",
      "source": "经济日报",
-     "noise": false
-    },
-    {
-     "label": "2026-12-11 · 人民日报评论员：不断开创文艺事业繁荣发展新局面——论学习贯彻习近平总书记在中国文联十二大、中国作协十一大开幕式上重要讲话（经济日报）",
-     "title": "人民日报评论员：不断开创文艺事业繁荣发展新局面——论学习贯彻习近平总书记在中国文联十二大、中国作协十一大开幕式上重要讲话",
-     "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261211_3327899.shtml",
-     "date": "2026-12-11",
-     "source": "经济日报",
-     "noise": false
-    },
-    {
-     "label": "2026-12-10 · 从两张报表到两张名片（人民日报）",
-     "title": "从两张报表到两张名片",
-     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/10/content_30195692.html",
-     "date": "2026-12-10",
-     "source": "人民日报",
      "noise": false
     }
    ],

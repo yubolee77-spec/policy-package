@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-12 05:21",
- "mediaFetchedAt": "2026-12-12 05:21",
+ "generatedAt": "2026-12-12 07:17",
+ "mediaFetchedAt": "2026-12-12 07:17",
  "mediaStale": false,
  "mediaChannels": {
-  "eastmoney": 37,
-  "papers": 0
+  "eastmoney": 36,
+  "papers": 1
  },
  "kpi": {
   "penaltyTotal": 230,
@@ -4079,6 +4079,27 @@
   },
   {
    "date": "2026-12-12",
+   "media": "财联社",
+   "title": "GPT-6.3亮相！首个原生理解音视频的前沿模型 可自主工作一整天",
+   "url": "https://finance.eastmoney.com/a/202612123953951670.html",
+   "keyword": "首个",
+   "topics": [
+    "算力/AI"
+   ],
+   "strong": true
+  },
+  {
+   "date": "2026-12-12",
+   "media": "人民日报",
+   "title": "我国牵头制定的全球首个法定数字货币ISO国际标准发布",
+   "url": "http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196019.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true,
+   "src": "党媒数字报直扫"
+  },
+  {
+   "date": "2026-12-12",
    "media": "中国新闻网",
    "title": "跨境支付通（内地-澳门）将上线 首批22家机构参与",
    "url": "https://forex.eastmoney.com/a/202612113953917369.html",
@@ -5198,26 +5219,6 @@
    "keyword": "首例",
    "topics": [
     "生物医药"
-   ],
-   "strong": true
-  },
-  {
-   "date": "2026-12-06",
-   "media": "界面新闻",
-   "title": "国内首个聚焦共享充电宝服务领域的湾区标准落地",
-   "url": "https://finance.eastmoney.com/a/202612063948508964.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-06",
-   "media": "央视新闻",
-   "title": "国家航天局发布首批商业航天公共试验与中试验证平台目录",
-   "url": "https://finance.eastmoney.com/a/202612063948538091.html",
-   "keyword": "首批",
-   "topics": [
-    "商业航天"
    ],
    "strong": true
   }

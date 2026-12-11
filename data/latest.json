@@ -1,6 +1,6 @@
 {
   "lastUpdated": "2026-12-12",
-  "fetchedAt": "2026-12-12 05:19",
+  "fetchedAt": "2026-12-12 07:14",
   "monthLabel": "2026年12月",
   "timeline": [
     {
@@ -3029,6 +3029,47 @@
   ],
   "commentary": [
     {
+      "url": "http://paper.ce.cn/pc/content/202612/12/content_343371.html",
+      "title": "以战略全局眼光把握经济工作重大问题",
+      "author": "□ 金观平",
+      "date": "2026-12-12",
+      "media": "经济日报",
+      "byline": "金观平",
+      "summary": "一年一度的中央经济工作会议，既是部署来年经济工作的行动指南，也是洞察治国理政思路的关键窗口。刚刚举行的中央经济工作会议指出，“做好明年经济工作，要把握好几个重大问题”。从往年部署“抓好以下重点任务”，到今年强调“要把握好几个重大问题”，意味深长，凸显出立足中国式现代化全局谋划经济发展的战略自觉，",
+      "keywords": [
+        {
+          "type": "ding",
+          "text": "加快"
+        },
+        {
+          "type": "deg",
+          "text": "深入"
+        },
+        {
+          "type": "deg",
+          "text": "有序"
+        },
+        {
+          "type": "verb",
+          "text": "推动"
+        }
+      ],
+      "keySentence": "供强需弱矛盾突出，是当前经济运行绕不开的问题，必须加快破除制约经济循环的卡点堵点。",
+      "tier": ""
+    },
+    {
+      "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261212_3327981.shtml",
+      "title": "金观平：以战略全局眼光把握经济工作重大问题",
+      "author": "金观平",
+      "byline": "金观平",
+      "date": "2026-12-12",
+      "media": "经济日报",
+      "summary": "",
+      "keywords": [],
+      "keySentence": "",
+      "tier": ""
+    },
+    {
       "url": "http://paper.ce.cn/pc/content/202612/11/content_343255.html",
       "title": "“积极有为”底色不变 “效”字提上新高度",
       "author": "□ 金观平",
@@ -3085,7 +3126,8 @@
         }
       ],
       "keySentence": "",
-      "tier": ""
+      "tier": "",
+      "summaryTried": 1
     },
     {
       "url": "http://paper.people.com.cn/rmrb/pc/content/202612/10/content_30195692.html",
