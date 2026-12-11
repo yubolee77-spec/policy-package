@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-11 06:27",
- "mediaFetchedAt": "2026-12-11 06:27",
+ "generatedAt": "2026-12-11 10:46",
+ "mediaFetchedAt": "2026-12-11 10:46",
  "mediaStale": false,
  "mediaChannels": {
-  "eastmoney": 23,
+  "eastmoney": 24,
   "papers": 0
  },
  "kpi": {
@@ -14,7 +14,7 @@
   "reitsApproved30d": 0,
   "ipoApproved30d": 2,
   "mediaTotal": 120,
-  "mediaStrong": 83,
+  "mediaStrong": 85,
   "activeTotal": 205,
   "successTotal": 150,
   "cycleRecentAvg": 237,
@@ -22,6 +22,16 @@
   "cycleVerdict": "基本持平"
  },
  "penalty": [
+  {
+   "date": "2026-12-11",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "警示函",
+   "title": "关于对浙江百川导体技术股份有限公司及相关人员采取出具警示函措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/zhejiang/c103952/c7676643/content.shtml"
+  },
   {
    "date": "2026-12-10",
    "channel": "通知公告",
@@ -141,6 +151,16 @@
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/hunan/c104484/c7676466/content.shtml"
+  },
+  {
+   "date": "2026-12-10",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "责令改正",
+   "title": "关于对海顺证券投资咨询有限公司采取责令改正及责令增加内部合规检查次数并提交合规检查报告措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/ningbo/c104130/c7676640/content.shtml"
   },
   {
    "date": "2026-12-09",
@@ -881,26 +901,6 @@
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/qinghai/c104510/c7675028/content.shtml"
-  },
-  {
-   "date": "2026-12-04",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "警示函",
-   "title": "青海证监局关于对宋生煜、党睿采取出具警示函措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/qinghai/c104510/c7675018/content.shtml"
-  },
-  {
-   "date": "2026-12-04",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "警示函",
-   "title": "关于对浙江东方基因生物制品股份有限公司及相关人员采取出具警示函措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/zhejiang/c103952/c7675012/content.shtml"
   },
   {
    "date": "2026-12-03",
@@ -4138,6 +4138,42 @@
   },
   {
    "date": "2026-12-11",
+   "media": "界面新闻",
+   "title": "我国首个海上注碳增气平台今天离港启运",
+   "url": "https://finance.eastmoney.com/a/202612113953297414.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-11",
+   "media": "财联社",
+   "title": "国投证券、深证信息联合发布国内首个生物制造产业证券市场指数",
+   "url": "https://finance.eastmoney.com/a/202612113953294144.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-11",
+   "media": "科创板日报",
+   "title": "首个网友共创的IP被官方认领 “千问大小姐”入驻千问APP",
+   "url": "https://finance.eastmoney.com/a/202612113953290045.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-11",
+   "media": "界面新闻",
+   "title": "我国首个饮用水水源地水质国标发布",
+   "url": "https://finance.eastmoney.com/a/202612113952802332.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-11",
    "media": "每日经济新闻",
    "title": "红旗最大经销商停摆？门店关停、公司被限高 多地车主追讨补贴；工作人员：首批补贴登记名单已超200人",
    "url": "https://finance.eastmoney.com/a/202612113952750588.html",
@@ -5238,44 +5274,6 @@
    "keyword": "首单",
    "topics": [],
    "strong": true
-  },
-  {
-   "date": "2026-12-04",
-   "media": "证券时报网",
-   "title": "北京市首个三文鱼加工项目落地大兴机场综保区",
-   "url": "https://finance.eastmoney.com/a/202612043947982617.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-04",
-   "media": "每日经济新闻",
-   "title": "已投入超12亿元研发，恒瑞医药氟唑帕利斩获前列腺癌领域首个适应证",
-   "url": "https://finance.eastmoney.com/a/202612043947844786.html",
-   "keyword": "首个",
-   "topics": [
-    "生物医药"
-   ],
-   "strong": true
-  },
-  {
-   "date": "2026-12-04",
-   "media": "上海证券报",
-   "title": "科创板首家市值退市公司今日摘牌 起底*ST卓然四大财务造假手法",
-   "url": "http://finance.eastmoney.com/a/202612043946957954.html",
-   "keyword": "首家",
-   "topics": [],
-   "strong": false
-  },
-  {
-   "date": "2026-12-04",
-   "media": "人民日报",
-   "title": "中国援蒙古国棚户区改造项目迎来首批住户入住",
-   "url": "http://finance.eastmoney.com/a/202612043946985146.html",
-   "keyword": "首批",
-   "topics": [],
-   "strong": false
   }
  ],
  "review": {
