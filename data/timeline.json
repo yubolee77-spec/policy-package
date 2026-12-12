@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12 07:24",
+ "generatedAt": "2026-12-12 10:46",
  "month": 12,
  "hotPeriod": "12月",
  "candidateCount": 351,
@@ -402,19 +402,19 @@
      "noise": false
     },
     {
-     "label": "2026-12-11 · 中国证监会严肃查处晶华微财务造假案件（证监会最新动态）",
-     "title": "中国证监会严肃查处晶华微财务造假案件",
-     "url": "https://www.csrc.gov.cn/csrc/c100028/c7676746/content.shtml",
-     "date": "2026-12-11",
-     "source": "证监会最新动态",
-     "noise": false
-    },
-    {
      "label": "2026-12-11 · 国家统计局关于2026年粮食产量数据的公告（国家统计局最新数据发布）",
      "title": "国家统计局关于2026年粮食产量数据的公告",
      "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261211_1966059.html",
      "date": "2026-12-11",
      "source": "国家统计局最新数据发布",
+     "noise": false
+    },
+    {
+     "label": "2026-12-11 · 中国证监会严肃查处晶华微财务造假案件（证监会最新动态）",
+     "title": "中国证监会严肃查处晶华微财务造假案件",
+     "url": "https://www.csrc.gov.cn/csrc/c100028/c7676746/content.shtml",
+     "date": "2026-12-11",
+     "source": "证监会最新动态",
      "noise": false
     },
     {
