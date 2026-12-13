@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-13 09:21",
- "mediaFetchedAt": "2026-12-13 09:21",
+ "generatedAt": "2026-12-13 10:28",
+ "mediaFetchedAt": "2026-12-13 10:28",
  "mediaStale": false,
  "mediaChannels": {
-  "eastmoney": 32,
+  "eastmoney": 33,
   "papers": 0
  },
  "kpi": {
@@ -4085,6 +4085,15 @@
    "strong": true
   },
   {
+   "date": "2026-12-13",
+   "media": "界面新闻",
+   "title": "泡泡玛特美国首家全球旗舰店将于12月18日开业",
+   "url": "https://finance.eastmoney.com/a/202612133954279937.html",
+   "keyword": "首家",
+   "topics": [],
+   "strong": false
+  },
+  {
    "date": "2026-12-12",
    "media": "证券日报",
    "title": "北京试点智能网联新能源汽车商业保险 首批共15家险企及8家车企参与",
@@ -5205,15 +5214,6 @@
    "media": "21世纪经济报道",
    "title": "乐山商行落地四川首批“天府绿惠贷”，企业能碳表现成贷款利率“调节器”",
    "url": "https://bank.eastmoney.com/a/202612073948988567.html",
-   "keyword": "首批",
-   "topics": [],
-   "strong": false
-  },
-  {
-   "date": "2026-12-07",
-   "media": "21世纪经济报道",
-   "title": "首批三家股份行AIC成立满一年，上半年净赚2.82亿元",
-   "url": "https://bank.eastmoney.com/a/202612073948970939.html",
    "keyword": "首批",
    "topics": [],
    "strong": false
