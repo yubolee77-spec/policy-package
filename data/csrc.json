@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-13 15:07",
- "mediaFetchedAt": "2026-12-13 15:07",
+ "generatedAt": "2026-12-14 03:29",
+ "mediaFetchedAt": "2026-12-14 03:29",
  "mediaStale": false,
  "mediaChannels": {
-  "eastmoney": 31,
+  "eastmoney": 27,
   "papers": 0
  },
  "kpi": {
@@ -14,7 +14,7 @@
   "reitsApproved30d": 2,
   "ipoApproved30d": 3,
   "mediaTotal": 120,
-  "mediaStrong": 86,
+  "mediaStrong": 87,
   "activeTotal": 206,
   "successTotal": 150,
   "cycleRecentAvg": 237,
@@ -4086,10 +4086,37 @@
   },
   {
    "date": "2026-12-13",
+   "media": "上海证券报·中国证券网",
+   "title": "天岳先进获首个千片级12英寸衬底订单 碳化硅大尺寸迭代提速",
+   "url": "https://finance.eastmoney.com/a/202612133954354042.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-13",
    "media": "界面新闻",
    "title": "泡泡玛特美国首家全球旗舰店将于12月18日开业",
    "url": "https://finance.eastmoney.com/a/202612133954279937.html",
    "keyword": "首家",
+   "topics": [],
+   "strong": false
+  },
+  {
+   "date": "2026-12-13",
+   "media": "中国证券报·中证网",
+   "title": "太阳纸业：子公司获瓦楞原纸期货首批交割厂库资质",
+   "url": "https://finance.eastmoney.com/a/202612133954384337.html",
+   "keyword": "首批",
+   "topics": [],
+   "strong": false
+  },
+  {
+   "date": "2026-12-13",
+   "media": "财联社",
+   "title": "太阳纸业：子公司成为瓦楞原纸期货首批交割厂库",
+   "url": "https://finance.eastmoney.com/a/202612133954327383.html",
+   "keyword": "首批",
    "topics": [],
    "strong": false
   },
@@ -5190,37 +5217,10 @@
    "keyword": "首批",
    "topics": [],
    "strong": false
-  },
-  {
-   "date": "2026-12-07",
-   "media": "上海证券报·中国证券网",
-   "title": "花落三家机构 首批四只香港ETF登陆马来西亚市场",
-   "url": "https://hk.eastmoney.com/a/202612073949073890.html",
-   "keyword": "首批",
-   "topics": [],
-   "strong": false
-  },
-  {
-   "date": "2026-12-07",
-   "media": "21世纪经济报道",
-   "title": "房地产ETF上涨；首批主动ETF调仓动向浮现 | ETF晚报",
-   "url": "https://stock.eastmoney.com/a/202612073949199378.html",
-   "keyword": "首批",
-   "topics": [],
-   "strong": false
-  },
-  {
-   "date": "2026-12-07",
-   "media": "21世纪经济报道",
-   "title": "乐山商行落地四川首批“天府绿惠贷”，企业能碳表现成贷款利率“调节器”",
-   "url": "https://bank.eastmoney.com/a/202612073948988567.html",
-   "keyword": "首批",
-   "topics": [],
-   "strong": false
   }
  ],
  "review": {
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-13",
   "total": 4407,
   "pipelineTotal": 811,
   "activeTotal": 206,
@@ -5239,12 +5239,12 @@
    },
    {
     "name": "上市委会议通过",
-    "count": 10,
+    "count": 9,
     "kind": "active"
    },
    {
     "name": "提交注册",
-    "count": 23,
+    "count": 24,
     "kind": "active"
    },
    {
@@ -5603,6 +5603,16 @@
   ],
   "recentActive": [
    {
+    "date": "2026-12-13",
+    "acceptDate": "2026-06-30",
+    "company": "深圳市华普微电子股份有限公司",
+    "market": "创业板",
+    "industry": "计算机、通信和其他电子设备制造业",
+    "state": "提交注册",
+    "region": "广东",
+    "sponsor": "国泰海通证券股份有限公司"
+   },
+   {
     "date": "2026-12-11",
     "acceptDate": "2026-12-11",
     "company": "浙江力玄运动科技股份有限公司",
@@ -5661,16 +5671,6 @@
     "state": "已收到注册申请材料",
     "region": "广东",
     "sponsor": "招商证券股份有限公司"
-   },
-   {
-    "date": "2026-12-10",
-    "acceptDate": "2026-06-30",
-    "company": "深圳市华普微电子股份有限公司",
-    "market": "创业板",
-    "industry": "计算机、通信和其他电子设备制造业",
-    "state": "上市委会议通过",
-    "region": "广东",
-    "sponsor": "国泰海通证券股份有限公司"
    },
    {
     "date": "2026-12-09",

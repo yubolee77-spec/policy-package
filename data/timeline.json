@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-13 15:09",
+ "generatedAt": "2026-12-14 03:33",
  "month": 12,
  "hotPeriod": "12月",
- "candidateCount": 352,
+ "candidateCount": 353,
  "nodes": {
   "1-2月": {
    "status": "pass",
@@ -394,6 +394,14 @@
      "noise": false
     },
     {
+     "label": "2026-12-13 · 钟声：以真相守护历史，以正义捍卫和平（经济日报）",
+     "title": "钟声：以真相守护历史，以正义捍卫和平",
+     "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328675.shtml",
+     "date": "2026-12-13",
+     "source": "经济日报",
+     "noise": false
+    },
+    {
      "label": "2026-12-12 · 以战略全局眼光把握经济工作重大问题（经济日报）",
      "title": "以战略全局眼光把握经济工作重大问题",
      "url": "http://paper.ce.cn/pc/content/202612/12/content_343371.html",
@@ -423,14 +431,6 @@
      "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261211_1966059.html",
      "date": "2026-12-11",
      "source": "国家统计局最新数据发布",
-     "noise": false
-    },
-    {
-     "label": "2026-12-11 · “积极有为”底色不变 “效”字提上新高度（经济日报）",
-     "title": "“积极有为”底色不变 “效”字提上新高度",
-     "url": "http://paper.ce.cn/pc/content/202612/11/content_343255.html",
-     "date": "2026-12-11",
-     "source": "经济日报",
      "noise": false
     }
    ],
