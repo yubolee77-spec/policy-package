@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13 06:06",
+ "generatedAt": "2026-12-13 09:24",
  "cards": [
   {
    "key": "policy",
@@ -16,7 +16,7 @@
    },
    "stale": false,
    "total": 94,
-   "fetchedAt": "2026-12-13 06:06",
+   "fetchedAt": "2026-12-13 09:24",
    "ageDays": 13
   },
   {
@@ -35,7 +35,7 @@
    },
    "stale": false,
    "total": 14,
-   "fetchedAt": "2026-12-13 06:06",
+   "fetchedAt": "2026-12-13 09:24",
    "ageDays": 2
   },
   {
@@ -54,7 +54,7 @@
    },
    "stale": false,
    "total": 21,
-   "fetchedAt": "2026-12-13 06:06",
+   "fetchedAt": "2026-12-13 09:24",
    "ageDays": 408
   },
   {
@@ -63,17 +63,17 @@
    "indexUrl": "https://www.people.com.cn",
    "indexLabel": "people.com.cn",
    "from": "commentary",
-   "href": "http://paper.ce.cn/pc/content/202612/12/content_343371.html",
+   "href": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328412.shtml",
    "latest": {
-    "title": "以战略全局眼光把握经济工作重大问题",
-    "url": "http://paper.ce.cn/pc/content/202612/12/content_343371.html",
-    "date": "2026-12-12",
+    "title": "经济日报评论员：推动经济持续向新向优向好发展——论学习贯彻中央经济工作会议精神",
+    "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328412.shtml",
+    "date": "2026-12-13",
     "source": "经济日报"
    },
    "stale": false,
-   "total": 224,
-   "fetchedAt": "2026-12-13 06:06",
-   "ageDays": 1
+   "total": 225,
+   "fetchedAt": "2026-12-13 09:24",
+   "ageDays": 0
   }
  ],
  "stale": false,
