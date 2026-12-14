@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-14 05:25",
+ "generatedAt": "2026-12-14 09:15",
  "month": 12,
  "hotPeriod": "12月",
- "candidateCount": 353,
+ "candidateCount": 354,
  "nodes": {
   "1-2月": {
    "status": "pass",
@@ -386,6 +386,14 @@
    "status": "hot",
    "docs": [
     {
+     "label": "2026-12-14 · 在实践中总结经验、把握规律（人民日报）",
+     "title": "在实践中总结经验、把握规律",
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/14/content_30196154.html",
+     "date": "2026-12-14",
+     "source": "人民日报",
+     "noise": false
+    },
+    {
      "label": "2026-12-13 · 经济日报评论员：推动经济持续向新向优向好发展——论学习贯彻中央经济工作会议精神（经济日报）",
      "title": "经济日报评论员：推动经济持续向新向优向好发展——论学习贯彻中央经济工作会议精神",
      "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328412.shtml",
@@ -423,14 +431,6 @@
      "url": "https://www.csrc.gov.cn/csrc/c100028/c7676746/content.shtml",
      "date": "2026-12-11",
      "source": "证监会最新动态",
-     "noise": false
-    },
-    {
-     "label": "2026-12-11 · 国家统计局关于2026年粮食产量数据的公告（国家统计局最新数据发布）",
-     "title": "国家统计局关于2026年粮食产量数据的公告",
-     "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261211_1966059.html",
-     "date": "2026-12-11",
-     "source": "国家统计局最新数据发布",
      "noise": false
     }
    ],
