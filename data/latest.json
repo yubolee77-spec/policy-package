@@ -1,8 +1,62 @@
 {
-  "lastUpdated": "2026-12-14",
-  "fetchedAt": "2026-12-14 14:44",
+  "lastUpdated": "2026-12-15",
+  "fetchedAt": "2026-12-15 05:29",
   "monthLabel": "2026年12月",
   "timeline": [
+    {
+      "title": "中央财办有关负责同志详解2026年中央经济工作会议精神",
+      "desc": "证监会最新动态",
+      "url": "https://www.csrc.gov.cn/csrc/c100028/c7677394/content.shtml",
+      "date": "2026-12-14",
+      "summary": "",
+      "tier": "dept",
+      "keywords": [
+        {
+          "type": "ding",
+          "text": "加强"
+        },
+        {
+          "type": "deg",
+          "text": "持续"
+        },
+        {
+          "type": "deg",
+          "text": "深入"
+        },
+        {
+          "type": "verb",
+          "text": "推动"
+        }
+      ],
+      "keySentence": "基础研究持续加强，科技创新成果不断涌现，人工智能赋能千行百业。"
+    },
+    {
+      "title": "中国证监会党委传达学习贯彻中央经济工作会议精神",
+      "desc": "证监会最新动态",
+      "url": "https://www.csrc.gov.cn/csrc/c100028/c7677230/content.shtml",
+      "date": "2026-12-14",
+      "summary": "",
+      "tier": "dept",
+      "keywords": [
+        {
+          "type": "deg",
+          "text": "进一步"
+        },
+        {
+          "type": "deg",
+          "text": "深入"
+        },
+        {
+          "type": "verb",
+          "text": "推动"
+        },
+        {
+          "type": "verb",
+          "text": "落实"
+        }
+      ],
+      "keySentence": "证监会系统要认真学习领会，切实把思想和行动统一到党中央对形势的科学判断和决策部署上来，进一步增强做好各项工作的责任感使命感。"
+    },
     {
       "title": "2026年12月上旬流通领域重要生产资料市场价格变动情况",
       "desc": "国家统计局最新数据发布",
@@ -319,52 +373,6 @@
       "tier": "dept",
       "keywords": [],
       "keySentence": "表2中国制造业PMI其他相关指标情况（经季节调整）。"
-    },
-    {
-      "title": "中国证监会传达学习贯彻国务院常务会议精神",
-      "desc": "证监会最新动态",
-      "url": "https://www.csrc.gov.cn/csrc/c100028/c7673674/content.shtml",
-      "date": "2026-11-27",
-      "summary": "",
-      "tier": "dept",
-      "keywords": [
-        {
-          "type": "ding",
-          "text": "加力"
-        },
-        {
-          "type": "ding",
-          "text": "全力"
-        },
-        {
-          "type": "deg",
-          "text": "持续"
-        },
-        {
-          "type": "deg",
-          "text": "进一步"
-        }
-      ],
-      "keySentence": "国常会强调，加力发挥“国家队”稳市作用，进一步优化中央汇金公司的类“平准基金”功能，提供充足流动性保障。"
-    },
-    {
-      "title": "中国证监会严肃查处两起编造传播证券市场误导性信息案件",
-      "desc": "证监会最新动态",
-      "url": "https://www.csrc.gov.cn/csrc/c100028/c7673660/content.shtml",
-      "date": "2026-11-27",
-      "summary": "",
-      "tier": "dept",
-      "keywords": [
-        {
-          "type": "ding",
-          "text": "加强"
-        },
-        {
-          "type": "restrict",
-          "text": "查处"
-        }
-      ],
-      "keySentence": "中国证监会对资本市场造谣传谣零容忍，严惩编造、传播、散布虚假、误导性信息的行为，也提醒投资者加强信息辨别，不造谣不传谣不信谣。"
     },
     {
       "title": "三部门关于印发《新一代通信网建设实施方案》的通知",
@@ -3055,6 +3063,23 @@
         }
       ],
       "keySentence": "以治党之“严”促治国之“效”，把握和运用规律是着力点，增强的是工作科学性，掌握的是发展主动权。",
+      "tier": ""
+    },
+    {
+      "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261214_3330191.shtml",
+      "title": "人民日报评论员：推进百年变局下高水平对外开放——论学习贯彻中央经济工作会议精神",
+      "author": "评论员",
+      "byline": "评论员",
+      "date": "2026-12-14",
+      "media": "经济日报",
+      "summary": "",
+      "keywords": [
+        {
+          "type": "verb",
+          "text": "推进"
+        }
+      ],
+      "keySentence": "",
       "tier": ""
     },
     {
@@ -9199,6 +9224,60 @@
     ],
     "证监会最新动态": [
       {
+        "title": "中央财办有关负责同志详解2026年中央经济工作会议精神",
+        "desc": "证监会最新动态",
+        "url": "https://www.csrc.gov.cn/csrc/c100028/c7677394/content.shtml",
+        "date": "2026-12-14",
+        "summary": "",
+        "tier": "dept",
+        "keywords": [
+          {
+            "type": "ding",
+            "text": "加强"
+          },
+          {
+            "type": "deg",
+            "text": "持续"
+          },
+          {
+            "type": "deg",
+            "text": "深入"
+          },
+          {
+            "type": "verb",
+            "text": "推动"
+          }
+        ],
+        "keySentence": "基础研究持续加强，科技创新成果不断涌现，人工智能赋能千行百业。"
+      },
+      {
+        "title": "中国证监会党委传达学习贯彻中央经济工作会议精神",
+        "desc": "证监会最新动态",
+        "url": "https://www.csrc.gov.cn/csrc/c100028/c7677230/content.shtml",
+        "date": "2026-12-14",
+        "summary": "",
+        "tier": "dept",
+        "keywords": [
+          {
+            "type": "deg",
+            "text": "进一步"
+          },
+          {
+            "type": "deg",
+            "text": "深入"
+          },
+          {
+            "type": "verb",
+            "text": "推动"
+          },
+          {
+            "type": "verb",
+            "text": "落实"
+          }
+        ],
+        "keySentence": "证监会系统要认真学习领会，切实把思想和行动统一到党中央对形势的科学判断和决策部署上来，进一步增强做好各项工作的责任感使命感。"
+      },
+      {
         "title": "中国证监会严肃查处晶华微财务造假案件",
         "desc": "证监会最新动态",
         "url": "https://www.csrc.gov.cn/csrc/c100028/c7676746/content.shtml",
@@ -9332,52 +9411,6 @@
           }
         ],
         "keySentence": "中国证监会就《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》公开征求意见。"
-      },
-      {
-        "title": "中国证监会传达学习贯彻国务院常务会议精神",
-        "desc": "证监会最新动态",
-        "url": "https://www.csrc.gov.cn/csrc/c100028/c7673674/content.shtml",
-        "date": "2026-11-27",
-        "summary": "",
-        "tier": "dept",
-        "keywords": [
-          {
-            "type": "ding",
-            "text": "加力"
-          },
-          {
-            "type": "ding",
-            "text": "全力"
-          },
-          {
-            "type": "deg",
-            "text": "持续"
-          },
-          {
-            "type": "deg",
-            "text": "进一步"
-          }
-        ],
-        "keySentence": "国常会强调，加力发挥“国家队”稳市作用，进一步优化中央汇金公司的类“平准基金”功能，提供充足流动性保障。"
-      },
-      {
-        "title": "中国证监会严肃查处两起编造传播证券市场误导性信息案件",
-        "desc": "证监会最新动态",
-        "url": "https://www.csrc.gov.cn/csrc/c100028/c7673660/content.shtml",
-        "date": "2026-11-27",
-        "summary": "",
-        "tier": "dept",
-        "keywords": [
-          {
-            "type": "ding",
-            "text": "加强"
-          },
-          {
-            "type": "restrict",
-            "text": "查处"
-          }
-        ],
-        "keySentence": "中国证监会对资本市场造谣传谣零容忍，严惩编造、传播、散布虚假、误导性信息的行为，也提醒投资者加强信息辨别，不造谣不传谣不信谣。"
       },
       {
         "title": "2024年4月12日新闻发布会",
