@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-14 10:15",
- "mediaFetchedAt": "2026-12-14 10:15",
+ "generatedAt": "2026-12-14 14:44",
+ "mediaFetchedAt": "2026-12-14 14:44",
  "mediaStale": false,
  "mediaChannels": {
-  "eastmoney": 22,
+  "eastmoney": 21,
   "papers": 0
  },
  "kpi": {
@@ -14,7 +14,7 @@
   "reitsApproved30d": 2,
   "ipoApproved30d": 2,
   "mediaTotal": 120,
-  "mediaStrong": 89,
+  "mediaStrong": 90,
   "activeTotal": 206,
   "successTotal": 150,
   "cycleRecentAvg": 233,
@@ -4088,6 +4088,17 @@
   },
   {
    "date": "2026-12-14",
+   "media": "央广财经",
+   "title": "深市REITs行丨首单清洁能源REITs如何穿越电价周期",
+   "url": "https://stock.eastmoney.com/a/202612143954634587.html",
+   "keyword": "首单",
+   "topics": [
+    "REITs"
+   ],
+   "strong": true
+  },
+  {
+   "date": "2026-12-14",
    "media": "人民日报",
    "title": "首批36项重要水利遗产名单公布",
    "url": "http://paper.people.com.cn/rmrb/pc/content/202612/14/content_30196160.html",
@@ -4095,6 +4106,15 @@
    "topics": [],
    "strong": false,
    "src": "党媒数字报直扫"
+  },
+  {
+   "date": "2026-12-14",
+   "media": "上海证券报·中国证券网",
+   "title": "港股异动 | 泡泡玛特盘中涨超5% 美国首家全球旗舰店即将开业",
+   "url": "https://finance.eastmoney.com/a/202612143954600181.html",
+   "keyword": "首家",
+   "topics": [],
+   "strong": false
   },
   {
    "date": "2026-12-13",
@@ -5200,24 +5220,6 @@
    "title": "港股迎2026年首家餐饮IPO，袁记食品上市首日高开超3.19%",
    "url": "https://finance.eastmoney.com/a/202612073948717479.html",
    "keyword": "首家",
-   "topics": [],
-   "strong": false
-  },
-  {
-   "date": "2026-12-07",
-   "media": "财联社",
-   "title": "袁记食品成功挂牌 港股2026年首家餐饮上市公司",
-   "url": "https://finance.eastmoney.com/a/202612073948704810.html",
-   "keyword": "首家",
-   "topics": [],
-   "strong": false
-  },
-  {
-   "date": "2026-12-07",
-   "media": "证券时报",
-   "title": "折溢价维持在合理区间，做市商定价有效！首批主动ETF上市两周来交投活跃",
-   "url": "https://stock.eastmoney.com/a/202612073949241441.html",
-   "keyword": "首批",
    "topics": [],
    "strong": false
   }
