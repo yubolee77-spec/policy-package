@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14 09:15",
+ "generatedAt": "2026-12-14 10:20",
  "month": 12,
  "hotPeriod": "12月",
  "candidateCount": 354,
@@ -386,6 +386,14 @@
    "status": "hot",
    "docs": [
     {
+     "label": "2026-12-14 · 2026年12月上旬流通领域重要生产资料市场价格变动情况（国家统计局最新数据发布）",
+     "title": "2026年12月上旬流通领域重要生产资料市场价格变动情况",
+     "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261214_1966062.html",
+     "date": "2026-12-14",
+     "source": "国家统计局最新数据发布",
+     "noise": false
+    },
+    {
      "label": "2026-12-14 · 在实践中总结经验、把握规律（人民日报）",
      "title": "在实践中总结经验、把握规律",
      "url": "http://paper.people.com.cn/rmrb/pc/content/202612/14/content_30196154.html",
@@ -423,14 +431,6 @@
      "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261212_3327981.shtml",
      "date": "2026-12-12",
      "source": "经济日报",
-     "noise": false
-    },
-    {
-     "label": "2026-12-11 · 中国证监会严肃查处晶华微财务造假案件（证监会最新动态）",
-     "title": "中国证监会严肃查处晶华微财务造假案件",
-     "url": "https://www.csrc.gov.cn/csrc/c100028/c7676746/content.shtml",
-     "date": "2026-12-11",
-     "source": "证监会最新动态",
      "noise": false
     }
    ],
