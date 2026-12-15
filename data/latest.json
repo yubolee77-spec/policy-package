@@ -1,6 +1,6 @@
 {
   "lastUpdated": "2026-12-15",
-  "fetchedAt": "2026-12-15 05:29",
+  "fetchedAt": "2026-12-15 09:21",
   "monthLabel": "2026年12月",
   "timeline": [
     {
@@ -3080,7 +3080,8 @@
         }
       ],
       "keySentence": "",
-      "tier": ""
+      "tier": "",
+      "summaryTried": 1
     },
     {
       "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328412.shtml",
