@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15 09:26",
+ "generatedAt": "2026-12-15 14:57",
  "cards": [
   {
    "key": "policy",
@@ -16,7 +16,7 @@
    },
    "stale": false,
    "total": 94,
-   "fetchedAt": "2026-12-15 09:26",
+   "fetchedAt": "2026-12-15 14:57",
    "ageDays": 15
   },
   {
@@ -35,7 +35,7 @@
    },
    "stale": false,
    "total": 12,
-   "fetchedAt": "2026-12-15 09:26",
+   "fetchedAt": "2026-12-15 14:57",
    "ageDays": 147
   },
   {
@@ -54,7 +54,7 @@
    },
    "stale": false,
    "total": 21,
-   "fetchedAt": "2026-12-15 09:26",
+   "fetchedAt": "2026-12-15 14:57",
    "ageDays": 410
   },
   {
@@ -63,17 +63,17 @@
    "indexUrl": "https://www.people.com.cn",
    "indexLabel": "people.com.cn",
    "from": "commentary",
-   "href": "http://paper.people.com.cn/rmrb/pc/content/202612/14/content_30196154.html",
+   "href": "https://www.qstheory.cn/20261215/7c78d7e226134040b9d18559dc0aa74c/c.html",
    "latest": {
-    "title": "在实践中总结经验、把握规律",
-    "url": "http://paper.people.com.cn/rmrb/pc/content/202612/14/content_30196154.html",
-    "date": "2026-12-14",
-    "source": "人民日报"
+    "title": "以奋发有为的精神状态做好明年经济工作",
+    "url": "https://www.qstheory.cn/20261215/7c78d7e226134040b9d18559dc0aa74c/c.html",
+    "date": "2026-12-15",
+    "source": "求是网"
    },
    "stale": false,
-   "total": 228,
-   "fetchedAt": "2026-12-15 09:26",
-   "ageDays": 1
+   "total": 229,
+   "fetchedAt": "2026-12-15 14:57",
+   "ageDays": 0
   }
  ],
  "stale": false,

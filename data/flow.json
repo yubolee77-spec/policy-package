@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-15 09:26",
+  "generatedAt": "2026-12-15 14:57",
   "asOf": "2026-12",
   "asOfLabel": "2026年12月",
-  "archiveTotal": 295,
-  "archiveAdded": 0,
+  "archiveTotal": 296,
+  "archiveAdded": 1,
   "channels": [
     {
       "key": "special_fund",
@@ -1241,14 +1241,14 @@
           "cur": {
             "key": "2026-12",
             "label": "2026年12月",
-            "n": 9,
+            "n": 10,
             "amountYi": 0.0,
             "amountCount": 0,
             "industries": {
+              "其他审核": 2,
               "首发上市（IPO）": 2,
               "REITs 注册": 2,
               "机构资格": 1,
-              "其他审核": 1,
               "再融资": 3
             }
           },
@@ -1266,21 +1266,21 @@
               "REITs 注册": 5
             }
           },
-          "deltaPct": -65.4,
+          "deltaPct": -61.5,
           "deltaAmountPct": null
         },
         "quarter": {
           "cur": {
             "key": "2026Q4",
             "label": "2026年第4季度",
-            "n": 70,
+            "n": 71,
             "amountYi": 0.0,
             "amountCount": 0,
             "industries": {
+              "其他审核": 19,
               "首发上市（IPO）": 7,
               "REITs 注册": 7,
               "机构资格": 18,
-              "其他审核": 18,
               "再融资": 20
             }
           },
@@ -1299,21 +1299,21 @@
               "并购重组": 2
             }
           },
-          "deltaPct": -24.7,
+          "deltaPct": -23.7,
           "deltaAmountPct": null
         },
         "year": {
           "cur": {
             "key": "2026",
             "label": "2026年",
-            "n": 180,
+            "n": 181,
             "amountYi": 0.0,
             "amountCount": 0,
             "industries": {
+              "其他审核": 55,
               "首发上市（IPO）": 19,
               "REITs 注册": 21,
               "机构资格": 49,
-              "其他审核": 54,
               "再融资": 32,
               "并购重组": 5
             }
@@ -1331,7 +1331,7 @@
               "并购重组": 3
             }
           },
-          "deltaPct": 480.6,
+          "deltaPct": 483.9,
           "deltaAmountPct": null
         }
       },
@@ -1406,7 +1406,7 @@
           {
             "key": "2026-12",
             "label": "2026年12月",
-            "n": 9,
+            "n": 10,
             "amountYi": 0.0
           }
         ],
@@ -1432,7 +1432,7 @@
           {
             "key": "2026Q4",
             "label": "2026年第4季度",
-            "n": 70,
+            "n": 71,
             "amountYi": 0.0
           }
         ],
@@ -1446,7 +1446,7 @@
           {
             "key": "2026",
             "label": "2026年",
-            "n": 180,
+            "n": 181,
             "amountYi": 0.0
           }
         ]
@@ -1512,6 +1512,31 @@
             "totalItems": 2
           },
           {
+            "name": "其他审核",
+            "cur": 2,
+            "prev": 7,
+            "deltaPct": -71.4,
+            "items": [
+              {
+                "title": "国家外汇管理局关于进一步优化跨境投融资便利化政策有关事宜的通知",
+                "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7088945.htm",
+                "date": "2026-12-15",
+                "org": "国家外汇管理局",
+                "amountYi": null,
+                "src": "gov.cn 政策库"
+              },
+              {
+                "title": "关于同意芜湖三联锻造股份有限公司向不特定对象发行可转换公司债券注册的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c106386/c7676735/content.shtml",
+                "date": "2026-12-04",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              }
+            ],
+            "totalItems": 2
+          },
+          {
             "name": "首发上市（IPO）",
             "cur": 2,
             "prev": 2,
@@ -1535,23 +1560,6 @@
               }
             ],
             "totalItems": 2
-          },
-          {
-            "name": "其他审核",
-            "cur": 1,
-            "prev": 7,
-            "deltaPct": -85.7,
-            "items": [
-              {
-                "title": "关于同意芜湖三联锻造股份有限公司向不特定对象发行可转换公司债券注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c106386/c7676735/content.shtml",
-                "date": "2026-12-04",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              }
-            ],
-            "totalItems": 1
           },
           {
             "name": "机构资格",
@@ -1631,10 +1639,18 @@
           },
           {
             "name": "其他审核",
-            "cur": 18,
+            "cur": 19,
             "prev": 22,
-            "deltaPct": -18.2,
+            "deltaPct": -13.6,
             "items": [
+              {
+                "title": "国家外汇管理局关于进一步优化跨境投融资便利化政策有关事宜的通知",
+                "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7088945.htm",
+                "date": "2026-12-15",
+                "org": "国家外汇管理局",
+                "amountYi": null,
+                "src": "gov.cn 政策库"
+              },
               {
                 "title": "关于同意芜湖三联锻造股份有限公司向不特定对象发行可转换公司债券注册的批复",
                 "url": "https://www.csrc.gov.cn/csrc/c106386/c7676735/content.shtml",
@@ -1674,17 +1690,9 @@
                 "org": "证监会",
                 "amountYi": null,
                 "src": "L1 政策速览"
-              },
-              {
-                "title": "基金会管理条例",
-                "url": "https://www.gov.cn/zhengce/zhengceku/202611/content_7085662.htm",
-                "date": "2026-11-10",
-                "org": "国务院",
-                "amountYi": null,
-                "src": "gov.cn 政策库"
               }
             ],
-            "totalItems": 18
+            "totalItems": 19
           },
           {
             "name": "机构资格",
@@ -1869,10 +1877,18 @@
         "year": [
           {
             "name": "其他审核",
-            "cur": 54,
+            "cur": 55,
             "prev": 23,
-            "deltaPct": 134.8,
+            "deltaPct": 139.1,
             "items": [
+              {
+                "title": "国家外汇管理局关于进一步优化跨境投融资便利化政策有关事宜的通知",
+                "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7088945.htm",
+                "date": "2026-12-15",
+                "org": "国家外汇管理局",
+                "amountYi": null,
+                "src": "gov.cn 政策库"
+              },
               {
                 "title": "关于同意芜湖三联锻造股份有限公司向不特定对象发行可转换公司债券注册的批复",
                 "url": "https://www.csrc.gov.cn/csrc/c106386/c7676735/content.shtml",
@@ -1912,17 +1928,9 @@
                 "org": "证监会",
                 "amountYi": null,
                 "src": "L1 政策速览"
-              },
-              {
-                "title": "基金会管理条例",
-                "url": "https://www.gov.cn/zhengce/zhengceku/202611/content_7085662.htm",
-                "date": "2026-11-10",
-                "org": "国务院",
-                "amountYi": null,
-                "src": "gov.cn 政策库"
               }
             ],
-            "totalItems": 54
+            "totalItems": 55
           },
           {
             "name": "机构资格",
@@ -2319,7 +2327,7 @@
           "url": "https://jkw.mof.gov.cn/zhengcefabu/202609/t20260901_3996425.htm"
         },
         {
-          "name": "城市更新与住房",
+          "name": "新兴产业",
           "cur": 0,
           "prev": 2,
           "delta": -2,
@@ -2327,7 +2335,7 @@
           "url": ""
         },
         {
-          "name": "新兴产业",
+          "name": "城市更新与住房",
           "cur": 0,
           "prev": 2,
           "delta": -2,
@@ -2364,6 +2372,16 @@
     }
   },
   "recent": [
+    {
+      "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7088945.htm",
+      "title": "国家外汇管理局关于进一步优化跨境投融资便利化政策有关事宜的通知",
+      "date": "2026-12-15",
+      "org": "国家外汇管理局",
+      "channel": "capital",
+      "industry": "其他审核",
+      "amountYi": null,
+      "src": "gov.cn 政策库"
+    },
     {
       "url": "https://www.csrc.gov.cn/csrc/c106385/c7676867/content.shtml",
       "title": "关于同意广东龙行天下科技股份有限公司首次公开发行股票注册的批复",
@@ -3547,16 +3565,6 @@
     {
       "url": "https://www.csrc.gov.cn/csrc/c105917/c7655054/content.shtml",
       "title": "关于同意粤芯半导体技术股份有限公司首次公开发行股票注册的批复",
-      "date": "2026-08-28",
-      "org": "证监会",
-      "channel": "capital",
-      "industry": "首发上市（IPO）",
-      "amountYi": null,
-      "src": "证监会审核台账"
-    },
-    {
-      "url": "https://www.csrc.gov.cn/csrc/c105917/c7655050/content.shtml",
-      "title": "关于同意重庆宇隆光电科技股份有限公司首次公开发行股票注册的批复",
       "date": "2026-08-28",
       "org": "证监会",
       "channel": "capital",
