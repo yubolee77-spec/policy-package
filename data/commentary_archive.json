@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "items": [
     {
       "url": "https://www.qstheory.cn/20261215/7c78d7e226134040b9d18559dc0aa74c/c.html",
@@ -29,6 +29,31 @@
         }
       ],
       "keySentence": "这次会议在科学研判形势基础上对明年经济工作作出的系统部署，彰显了党中央有效应对国内外困难挑战、坚定不移推动高质量发展的决心和信心。",
+      "tier": ""
+    },
+    {
+      "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261215_3331492.shtml",
+      "title": "人民日报评论员：加强民生保障，促进共同富裕——论学习贯彻中央经济工作会议精神",
+      "author": "评论员",
+      "byline": "评论员",
+      "date": "2026-12-15",
+      "media": "经济日报",
+      "summary": "",
+      "keywords": [
+        {
+          "type": "ding",
+          "text": "加强"
+        },
+        {
+          "type": "verb",
+          "text": "促进"
+        },
+        {
+          "type": "verb",
+          "text": "保障"
+        }
+      ],
+      "keySentence": "",
       "tier": ""
     },
     {
