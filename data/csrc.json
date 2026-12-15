@@ -1,27 +1,47 @@
 {
- "generatedAt": "2026-12-15 14:52",
- "mediaFetchedAt": "2026-12-15 14:52",
+ "generatedAt": "2026-12-15 16:07",
+ "mediaFetchedAt": "2026-12-15 16:07",
  "mediaStale": false,
  "mediaChannels": {
   "eastmoney": 24,
   "papers": 0
  },
  "kpi": {
-  "penaltyTotal": 229,
-  "penaltyMonth": 107,
+  "penaltyTotal": 230,
+  "penaltyMonth": 109,
   "approvalTotal": 174,
   "approvalMonth": 18,
   "reitsApproved30d": 2,
   "ipoApproved30d": 2,
   "mediaTotal": 120,
-  "mediaStrong": 89,
-  "activeTotal": 211,
+  "mediaStrong": 91,
+  "activeTotal": 212,
   "successTotal": 150,
   "cycleRecentAvg": 233,
   "cyclePrevAvg": 242,
   "cycleVerdict": "基本持平"
  },
  "penalty": [
+  {
+   "date": "2026-12-15",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "警示函",
+   "title": "关于对天津广正源通投资控股有限公司及刘弘采取出具警示函措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/tianjin/c103610/c7677514/content.shtml"
+  },
+  {
+   "date": "2026-12-15",
+   "channel": "通知公告",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "贵州证监局行政许可申请、受理及审核情况公示表（截至2026年12月11日）",
+   "docNo": "",
+   "party": "截至2026年12月11日",
+   "url": "https://www.csrc.gov.cn/guizhou/c104856/c7677518/content.shtml"
+  },
   {
    "date": "2026-12-14",
    "channel": "行政监管措施",
@@ -177,6 +197,16 @@
    "channel": "行政监管措施",
    "column": "监管措施",
    "tag": "警示函",
+   "title": "关于对杨兴海采取出具警示函措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/guizhou/c104852/c7677523/content.shtml"
+  },
+  {
+   "date": "2026-12-14",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "警示函",
    "title": "关于对科润智能控制股份有限公司及相关人员采取出具警示函措施的决定",
    "docNo": "",
    "party": "",
@@ -251,6 +281,16 @@
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/shenzhen/c104320/c7676791/content.shtml"
+  },
+  {
+   "date": "2026-12-11",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "警示函",
+   "title": "湖北证监局关于对华锦祥云资产管理有限公司、刘宇翔、王莹雅采取出具警示函行政监管措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/hubei/c104408/c7677531/content.shtml"
   },
   {
    "date": "2026-12-11",
@@ -834,26 +874,6 @@
   },
   {
    "date": "2026-12-07",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "警示函",
-   "title": "关于对海顺证券投资咨询有限公司浙江分公司采取出具警示函措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/zhejiang/c103952/c7675686/content.shtml"
-  },
-  {
-   "date": "2026-12-07",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "警示函",
-   "title": "江苏证监局关于对无锡国经投资管理有限公司采取出具警示函措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/jiangsu/c103894/c7676151/content.shtml"
-  },
-  {
-   "date": "2026-12-07",
    "channel": "监管工作",
    "column": "辖区监管动态",
    "tag": "监管措施",
@@ -1101,16 +1121,6 @@
    "docNo": "",
    "party": "11月",
    "url": "https://www.csrc.gov.cn/jilin/c103782/c7673934/content.shtml"
-  },
-  {
-   "date": "2026-11-30",
-   "channel": "监管工作",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "吉林辖区证券经营机构名录 （11月）",
-   "docNo": "",
-   "party": "11月",
-   "url": "https://www.csrc.gov.cn/jilin/c103775/c7673930/content.shtml"
   },
   {
    "date": "2026-10-23",
@@ -4089,6 +4099,24 @@
   },
   {
    "date": "2026-12-15",
+   "media": "证券日报",
+   "title": "阳光保险快速响应甘肃会宁5.8级地震 特事特办快速完成首单理赔",
+   "url": "https://insurance.eastmoney.com/a/202612153955725917.html",
+   "keyword": "首单",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-15",
+   "media": "财联社",
+   "title": "诺华获得美国FDA批准Khondaya（伊纳鲁单抗），这是首个针对干燥综合征的靶向治疗药物",
+   "url": "https://finance.eastmoney.com/a/202612153955749424.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-15",
    "media": "上海证券报·中国证券网",
    "title": "上海银行首批参与上海清算所外汇中央对手货币对拓展业务",
    "url": "https://bank.eastmoney.com/a/202612153955611125.html",
@@ -5187,31 +5215,13 @@
    "keyword": "首批",
    "topics": [],
    "strong": false
-  },
-  {
-   "date": "2026-12-08",
-   "media": "证券时报",
-   "title": "折溢价维持在合理区间 做市商定价有效！首批主动ETF上市两周来交投活跃",
-   "url": "https://stock.eastmoney.com/a/202612073949241441.html",
-   "keyword": "首批",
-   "topics": [],
-   "strong": false
-  },
-  {
-   "date": "2026-12-08",
-   "media": "21世纪经济报道",
-   "title": "这家消费级NAS龙头发布本地AI中枢HomeAgent， P8充电宝为新国标3C首批获证产品丨机构调研",
-   "url": "https://finance.eastmoney.com/a/202612083949829710.html",
-   "keyword": "首批",
-   "topics": [],
-   "strong": false
   }
  ],
  "review": {
   "asOf": "2026-12-14",
   "total": 4407,
   "pipelineTotal": 810,
-  "activeTotal": 211,
+  "activeTotal": 212,
   "successTotal": 150,
   "failTotal": 194,
   "stages": [
@@ -5222,7 +5232,7 @@
    },
    {
     "name": "已问询",
-    "count": 172,
+    "count": 173,
     "kind": "active"
    },
    {
