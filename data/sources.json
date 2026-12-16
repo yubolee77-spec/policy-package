@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16 08:46",
+ "generatedAt": "2026-12-16 10:18",
  "cards": [
   {
    "key": "policy",
@@ -16,7 +16,7 @@
    },
    "stale": false,
    "total": 94,
-   "fetchedAt": "2026-12-16 08:46",
+   "fetchedAt": "2026-12-16 10:18",
    "ageDays": 1
   },
   {
@@ -35,7 +35,7 @@
    },
    "stale": false,
    "total": 13,
-   "fetchedAt": "2026-12-16 08:46",
+   "fetchedAt": "2026-12-16 10:18",
    "ageDays": 1
   },
   {
@@ -54,7 +54,7 @@
    },
    "stale": false,
    "total": 21,
-   "fetchedAt": "2026-12-16 08:46",
+   "fetchedAt": "2026-12-16 10:18",
    "ageDays": 411
   },
   {
@@ -63,17 +63,17 @@
    "indexUrl": "https://www.people.com.cn",
    "indexLabel": "people.com.cn",
    "from": "commentary",
-   "href": "https://www.qstheory.cn/20261215/7c78d7e226134040b9d18559dc0aa74c/c.html",
+   "href": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261216_3332076.shtml",
    "latest": {
-    "title": "以奋发有为的精神状态做好明年经济工作",
-    "url": "https://www.qstheory.cn/20261215/7c78d7e226134040b9d18559dc0aa74c/c.html",
-    "date": "2026-12-15",
-    "source": "求是网"
+    "title": "新华社评论员：高举开放合作旗帜，扩大高水平自主开放——论学习贯彻中央经济工作会议精神",
+    "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261216_3332076.shtml",
+    "date": "2026-12-16",
+    "source": "经济日报"
    },
    "stale": false,
-   "total": 231,
-   "fetchedAt": "2026-12-16 08:46",
-   "ageDays": 1
+   "total": 232,
+   "fetchedAt": "2026-12-16 10:18",
+   "ageDays": 0
   }
  ],
  "stale": false,
