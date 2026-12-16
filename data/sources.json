@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16 00:24",
+ "generatedAt": "2026-12-16 08:46",
  "cards": [
   {
    "key": "policy",
@@ -16,7 +16,7 @@
    },
    "stale": false,
    "total": 94,
-   "fetchedAt": "2026-12-16 00:24",
+   "fetchedAt": "2026-12-16 08:46",
    "ageDays": 1
   },
   {
@@ -35,7 +35,7 @@
    },
    "stale": false,
    "total": 13,
-   "fetchedAt": "2026-12-16 00:24",
+   "fetchedAt": "2026-12-16 08:46",
    "ageDays": 1
   },
   {
@@ -54,7 +54,7 @@
    },
    "stale": false,
    "total": 21,
-   "fetchedAt": "2026-12-16 00:24",
+   "fetchedAt": "2026-12-16 08:46",
    "ageDays": 411
   },
   {
@@ -71,8 +71,8 @@
     "source": "求是网"
    },
    "stale": false,
-   "total": 230,
-   "fetchedAt": "2026-12-16 00:24",
+   "total": 231,
+   "fetchedAt": "2026-12-16 08:46",
    "ageDays": 1
   }
  ],

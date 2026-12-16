@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-16 00:18",
- "mediaFetchedAt": "2026-12-16 00:18",
+ "generatedAt": "2026-12-16 08:41",
+ "mediaFetchedAt": "2026-12-16 08:41",
  "mediaStale": false,
  "mediaChannels": {
   "eastmoney": 23,
@@ -14,7 +14,7 @@
   "reitsApproved30d": 2,
   "ipoApproved30d": 2,
   "mediaTotal": 120,
-  "mediaStrong": 91,
+  "mediaStrong": 88,
   "activeTotal": 214,
   "successTotal": 151,
   "cycleRecentAvg": 228,
@@ -4097,6 +4097,42 @@
  ],
  "media": [
   {
+   "date": "2026-12-16",
+   "media": "第一财经",
+   "title": "德国首个极右翼州政府提出紧缩财政与收紧移民政策",
+   "url": "https://finance.eastmoney.com/a/202612163956211380.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-16",
+   "media": "新华财经",
+   "title": "首批18只主动ETF透视：成立以来平均回报0.81%",
+   "url": "https://finance.eastmoney.com/a/202612163956407312.html",
+   "keyword": "首批",
+   "topics": [],
+   "strong": false
+  },
+  {
+   "date": "2026-12-16",
+   "media": "财联社",
+   "title": "OpenAI版“贾维斯”首批体验出炉：有人惊呼太强大 也有吐槽用不起",
+   "url": "https://finance.eastmoney.com/a/202612163956180734.html",
+   "keyword": "首批",
+   "topics": [],
+   "strong": false
+  },
+  {
+   "date": "2026-12-16",
+   "media": "每日经济新闻",
+   "title": "爱诗科技发布视频生成模型PixVerse V7；东方甄选首家生活店预计下月在北京开业｜未来商业早参",
+   "url": "https://finance.eastmoney.com/a/202612163956218458.html",
+   "keyword": "首家",
+   "topics": [],
+   "strong": false
+  },
+  {
    "date": "2026-12-15",
    "media": "财联社",
    "title": "据报道 SK海力士计划建设其首家日本芯片工厂",
@@ -5198,46 +5234,6 @@
    "url": "https://finance.eastmoney.com/a/202612083949949562.html",
    "keyword": "首个",
    "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-08",
-   "media": "21世纪经济报道",
-   "title": "全球首个千公里级空芯光纤双向传输验证完成，天弘通信设备基金覆盖光模块、CPO等产业链环节",
-   "url": "https://fund.eastmoney.com/a/202612083949940336.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-08",
-   "media": "21世纪经济报道",
-   "title": "从“收得回”到“可复用”：首个复用运载火箭标准体系发布",
-   "url": "https://stock.eastmoney.com/a/202612083949850646.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-08",
-   "media": "21世纪经济报道",
-   "title": "全国首批昇腾950DT落地大湾区，创业板算力ETF华夏（158041）上市以来净流入率稳居同指数第一",
-   "url": "https://stock.eastmoney.com/a/202612083949893157.html",
-   "keyword": "首批",
-   "topics": [
-    "算力/AI"
-   ],
-   "strong": true
-  },
-  {
-   "date": "2026-12-08",
-   "media": "每日经济新闻",
-   "title": "全国首批昇腾950DT落地大湾区，国产高端算力商业化进程加速，创业板算力ETF华夏（158041）流动性领先",
-   "url": "https://stock.eastmoney.com/a/202612083949876996.html",
-   "keyword": "首批",
-   "topics": [
-    "算力/AI"
-   ],
    "strong": true
   }
  ],
