@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-17 04:06",
- "mediaFetchedAt": "2026-12-17 04:06",
+ "generatedAt": "2026-12-17 09:49",
+ "mediaFetchedAt": "2026-12-17 09:49",
  "mediaStale": false,
  "mediaChannels": {
   "eastmoney": 18,
@@ -14,7 +14,7 @@
   "reitsApproved30d": 2,
   "ipoApproved30d": 2,
   "mediaTotal": 120,
-  "mediaStrong": 87,
+  "mediaStrong": 86,
   "activeTotal": 217,
   "successTotal": 151,
   "cycleRecentAvg": 228,
@@ -22,6 +22,16 @@
   "cycleVerdict": "加快 6%"
  },
  "penalty": [
+  {
+   "date": "2026-12-17",
+   "channel": "监管工作",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "陕西证监局召开辖区新闻媒体座谈会",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/shaanxi/c101303/c7677993/content.shtml"
+  },
   {
    "date": "2026-12-16",
    "channel": "行政监管措施",
@@ -1141,16 +1151,6 @@
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/gansu/c101379/c7674384/content.shtml"
-  },
-  {
-   "date": "2026-12-02",
-   "channel": "监管工作",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "甘肃证监局做实精准投教用心护航“老、少、新”",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/gansu/c101379/c7674381/content.shtml"
   },
   {
    "date": "2026-10-23",
@@ -4097,6 +4097,44 @@
  ],
  "media": [
   {
+   "date": "2026-12-17",
+   "media": "界面新闻",
+   "title": "基石药业：CS5006完成澳大利亚首例患者入组并获中国IND批准",
+   "url": "https://finance.eastmoney.com/a/202612173957498333.html",
+   "keyword": "首例",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-17",
+   "media": "界面新闻",
+   "title": "能源早报｜宁德时代拿下墨西哥首个GWh级储能大单；中创新航动力电池装车量创新高达10.9GWh",
+   "url": "https://finance.eastmoney.com/a/202612173957389460.html",
+   "keyword": "首个",
+   "topics": [
+    "新能源"
+   ],
+   "strong": true
+  },
+  {
+   "date": "2026-12-17",
+   "media": "中国证券报",
+   "title": "首批养老理财试点陆续“交卷” 千亿赛道等待新军",
+   "url": "https://bank.eastmoney.com/a/202612173957482282.html",
+   "keyword": "首批",
+   "topics": [],
+   "strong": false
+  },
+  {
+   "date": "2026-12-17",
+   "media": "每日经济新闻",
+   "title": "停牌20个月，“安徽首家港股IPO上市房企”被强制除牌，业内：多家涉房港股公司仍存退市风险",
+   "url": "https://finance.eastmoney.com/a/202612173957267852.html",
+   "keyword": "首家",
+   "topics": [],
+   "strong": false
+  },
+  {
    "date": "2026-12-16",
    "media": "第一财经",
    "title": "德国首个极右翼州政府提出紧缩财政与收紧移民政策",
@@ -5190,46 +5228,6 @@
     "新能源"
    ],
    "strong": true
-  },
-  {
-   "date": "2026-12-09",
-   "media": "21世纪经济报道",
-   "title": "工信部召开新一代通信网建设推进会；国内首个智驾险落地丨盘前情报",
-   "url": "https://finance.eastmoney.com/a/202612093950727785.html",
-   "keyword": "首个",
-   "topics": [
-    "新能源"
-   ],
-   "strong": true
-  },
-  {
-   "date": "2026-12-09",
-   "media": "财联社",
-   "title": "【早报】华尔街投行，唱多中国AI股；英伟达连跌5日；国内首个智驾险落地，首批覆盖八家车企",
-   "url": "https://insurance.eastmoney.com/a/202612093950498184.html",
-   "keyword": "首批",
-   "topics": [
-    "集成电路"
-   ],
-   "strong": true
-  },
-  {
-   "date": "2026-12-09",
-   "media": "财联社",
-   "title": "谷歌量子计算机走出自家园区 首单落户MIT或创史上最贵纪录",
-   "url": "https://finance.eastmoney.com/a/202612093951352886.html",
-   "keyword": "首单",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-09",
-   "media": "新华社",
-   "title": "欧盟将两美企列为首批云计算服务“守门人”企业",
-   "url": "https://finance.eastmoney.com/a/202612093951025050.html",
-   "keyword": "首批",
-   "topics": [],
-   "strong": false
   }
  ],
  "review": {

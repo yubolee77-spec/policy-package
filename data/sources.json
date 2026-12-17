@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17 04:11",
+ "generatedAt": "2026-12-17 09:55",
  "cards": [
   {
    "key": "policy",
@@ -16,7 +16,7 @@
    },
    "stale": false,
    "total": 94,
-   "fetchedAt": "2026-12-17 04:11",
+   "fetchedAt": "2026-12-17 09:55",
    "ageDays": 2
   },
   {
@@ -35,7 +35,7 @@
    },
    "stale": false,
    "total": 14,
-   "fetchedAt": "2026-12-17 04:11",
+   "fetchedAt": "2026-12-17 09:55",
    "ageDays": 2
   },
   {
@@ -54,7 +54,7 @@
    },
    "stale": false,
    "total": 21,
-   "fetchedAt": "2026-12-17 04:11",
+   "fetchedAt": "2026-12-17 09:55",
    "ageDays": 412
   },
   {
@@ -63,17 +63,17 @@
    "indexUrl": "https://www.people.com.cn",
    "indexLabel": "people.com.cn",
    "from": "commentary",
-   "href": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261216_3332076.shtml",
+   "href": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261217_3333237.shtml",
    "latest": {
-    "title": "新华社评论员：高举开放合作旗帜，扩大高水平自主开放——论学习贯彻中央经济工作会议精神",
-    "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261216_3332076.shtml",
-    "date": "2026-12-16",
+    "title": "新华社评论员：加强民生保障，促进共同富裕——论学习贯彻中央经济工作会议精神",
+    "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261217_3333237.shtml",
+    "date": "2026-12-17",
     "source": "经济日报"
    },
    "stale": false,
-   "total": 232,
-   "fetchedAt": "2026-12-17 04:11",
-   "ageDays": 1
+   "total": 233,
+   "fetchedAt": "2026-12-17 09:55",
+   "ageDays": 0
   }
  ],
  "stale": false,
