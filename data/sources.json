@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18 15:08",
+ "generatedAt": "2026-12-18 23:57",
  "cards": [
   {
    "key": "policy",
@@ -16,7 +16,7 @@
    },
    "stale": false,
    "total": 94,
-   "fetchedAt": "2026-12-18 15:08",
+   "fetchedAt": "2026-12-18 23:57",
    "ageDays": 3
   },
   {
@@ -35,7 +35,7 @@
    },
    "stale": false,
    "total": 12,
-   "fetchedAt": "2026-12-18 15:08",
+   "fetchedAt": "2026-12-18 23:57",
    "ageDays": 150
   },
   {
@@ -54,7 +54,7 @@
    },
    "stale": false,
    "total": 21,
-   "fetchedAt": "2026-12-18 15:08",
+   "fetchedAt": "2026-12-18 23:57",
    "ageDays": 413
   },
   {
@@ -71,8 +71,8 @@
     "source": "人民日报"
    },
    "stale": false,
-   "total": 234,
-   "fetchedAt": "2026-12-18 15:08",
+   "total": 235,
+   "fetchedAt": "2026-12-18 23:57",
    "ageDays": 0
   }
  ],

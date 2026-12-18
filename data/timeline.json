@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-18 15:08",
+ "generatedAt": "2026-12-18 23:57",
  "month": 12,
  "hotPeriod": "12月",
- "candidateCount": 361,
+ "candidateCount": 362,
  "nodes": {
   "1-2月": {
    "status": "pass",
@@ -386,11 +386,35 @@
    "status": "hot",
    "docs": [
     {
+     "label": "2026-12-18 · 工业和信息化部等九部门关于印发《国家人形机器人产业标准体系建设指南（2026版）》的通知（工信部最新政策文件）",
+     "title": "工业和信息化部等九部门关于印发《国家人形机器人产业标准体系建设指南（2026版）》的通知",
+     "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7089315.htm",
+     "date": "2026-12-18",
+     "source": "工信部最新政策文件",
+     "noise": false
+    },
+    {
+     "label": "2026-12-18 · 中国证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件（证监会最新动态）",
+     "title": "中国证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
+     "url": "https://www.csrc.gov.cn/csrc/c100028/c7678394/content.shtml",
+     "date": "2026-12-18",
+     "source": "证监会最新动态",
+     "noise": false
+    },
+    {
      "label": "2026-12-18 · 做好投资工作的“加减乘除”（人民日报）",
      "title": "做好投资工作的“加减乘除”",
      "url": "http://paper.people.com.cn/rmrb/pc/content/202612/18/content_30197481.html",
      "date": "2026-12-18",
      "source": "人民日报",
+     "noise": false
+    },
+    {
+     "label": "2026-12-18 · 钟声：继续把稳中美关系这艘大船的航向（经济日报）",
+     "title": "钟声：继续把稳中美关系这艘大船的航向",
+     "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261218_3334958.shtml",
+     "date": "2026-12-18",
+     "source": "经济日报",
      "noise": false
     },
     {
@@ -407,30 +431,6 @@
      "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261216_3332076.shtml",
      "date": "2026-12-16",
      "source": "经济日报",
-     "noise": false
-    },
-    {
-     "label": "2026-12-15 · 国务院关于《国家重要江河（太湖）流域防洪规划》的批复（国务院最新政策文件）",
-     "title": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
-     "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7089019.htm",
-     "date": "2026-12-15",
-     "source": "国务院最新政策文件",
-     "noise": false
-    },
-    {
-     "label": "2026-12-15 · 生产安全事故隐患排查治理条例（国务院最新政策文件）",
-     "title": "生产安全事故隐患排查治理条例",
-     "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7088990.htm",
-     "date": "2026-12-15",
-     "source": "国务院最新政策文件",
-     "noise": false
-    },
-    {
-     "label": "2026-12-15 · 11月份经济运行总体平稳 向新向优态势明显（国家统计局最新数据发布）",
-     "title": "11月份经济运行总体平稳 向新向优态势明显",
-     "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966084.html",
-     "date": "2026-12-15",
-     "source": "国家统计局最新数据发布",
      "noise": false
     }
    ],

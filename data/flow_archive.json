@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-18 15:08",
+  "updated": "2026-12-18 23:58",
   "items": [
+    {
+      "url": "https://www.csrc.gov.cn/csrc/c105906/c7678545/content.shtml",
+      "title": "关于同意江苏神州半导体科技股份有限公司首次公开发行股票注册的批复",
+      "date": "2026-12-18",
+      "org": "证监会",
+      "channel": "capital",
+      "industry": "首发上市（IPO）",
+      "amountYi": null,
+      "src": "证监会审核台账"
+    },
+    {
+      "url": "https://www.csrc.gov.cn/csrc/c101881/c7678622/content.shtml",
+      "title": "关于核准联博基金管理有限公司变更实际控制人的批复",
+      "date": "2026-12-16",
+      "org": "证监会",
+      "channel": "capital",
+      "industry": "机构资格",
+      "amountYi": null,
+      "src": "证监会审核台账"
+    },
     {
       "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7088945.htm",
       "title": "国家外汇管理局关于进一步优化跨境投融资便利化政策有关事宜的通知",
@@ -120,6 +140,16 @@
       "industry": "其他审核",
       "amountYi": null,
       "src": "L1 政策速览"
+    },
+    {
+      "url": "https://www.csrc.gov.cn/csrc/c101830/c7678685/content.shtml",
+      "title": "关于同意江苏原力数字科技股份有限公司向不特定合格投资者公开发行股票注册的批复",
+      "date": "2026-11-24",
+      "org": "证监会",
+      "channel": "capital",
+      "industry": "其他审核",
+      "amountYi": null,
+      "src": "证监会审核台账"
     },
     {
       "url": "https://www.gov.cn/zhengce/zhengceku/202611/content_7086964.htm",

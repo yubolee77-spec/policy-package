@@ -1,8 +1,81 @@
 {
   "lastUpdated": "2026-12-18",
-  "fetchedAt": "2026-12-18 15:05",
+  "fetchedAt": "2026-12-18 23:51",
   "monthLabel": "2026年12月",
   "timeline": [
+    {
+      "title": "工业和信息化部等九部门关于印发《国家人形机器人产业标准体系建设指南（2026版）》的通知",
+      "desc": "工信部最新政策文件",
+      "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7089315.htm",
+      "date": "2026-12-18",
+      "summary": "为充分发挥标准对人形机器人产业发展的引领和支撑作用，统筹推进标准化工作，我们组织编制了《国家人形机器人产业标准体系建设指南（2026版）》。现印发给你们，请结合实际抓好落实。",
+      "tier": "dept",
+      "keywords": [
+        {
+          "type": "deg",
+          "text": "统筹"
+        },
+        {
+          "type": "verb",
+          "text": "推进"
+        },
+        {
+          "type": "verb",
+          "text": "落实"
+        }
+      ],
+      "keySentence": ""
+    },
+    {
+      "title": "中国证监会贯彻中央经济工作会议精神 召开专家企业家座谈会",
+      "desc": "证监会最新动态",
+      "url": "https://www.csrc.gov.cn/csrc/c100028/c7678684/content.shtml",
+      "date": "2026-12-18",
+      "summary": "",
+      "tier": "dept",
+      "keywords": [
+        {
+          "type": "ding",
+          "text": "加大"
+        },
+        {
+          "type": "ding",
+          "text": "加强"
+        },
+        {
+          "type": "deg",
+          "text": "持续"
+        },
+        {
+          "type": "deg",
+          "text": "深入"
+        }
+      ],
+      "keySentence": "鼓励引导上市公司加大分红回购增持力度。"
+    },
+    {
+      "title": "中国证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
+      "desc": "证监会最新动态",
+      "url": "https://www.csrc.gov.cn/csrc/c100028/c7678394/content.shtml",
+      "date": "2026-12-18",
+      "summary": "",
+      "tier": "dept",
+      "keywords": [
+        {
+          "type": "verb",
+          "text": "支持"
+        },
+        {
+          "type": "restrict",
+          "text": "查处"
+        },
+        {
+          "type": "restrict",
+          "text": "限制"
+        }
+      ],
+      "keySentence": "对于因违法行为承受损失的适格投资者，中证中小投资者服务中心将积极发挥专业作用，综合运用支持诉讼等多种方式帮助投资者维权。"
+    },
     {
       "title": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
       "desc": "国务院最新政策文件",
@@ -295,60 +368,6 @@
         }
       ],
       "keySentence": "深刻把握资本市场工作的政治性、人民性，深入学习习近平党建思想，全面贯彻党的二十届五中全会精神，自觉锤炼党性，坚决走好践行“两个维护”第一方阵。"
-    },
-    {
-      "title": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
-      "desc": "证监会最新动态",
-      "url": "https://www.csrc.gov.cn/csrc/c100028/c7675085/content.shtml",
-      "date": "2026-12-04",
-      "summary": "",
-      "tier": "dept",
-      "keywords": [
-        {
-          "type": "ding",
-          "text": "加强"
-        },
-        {
-          "type": "ding",
-          "text": "有力"
-        },
-        {
-          "type": "deg",
-          "text": "深入"
-        },
-        {
-          "type": "deg",
-          "text": "精准"
-        }
-      ],
-      "keySentence": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见。"
-    },
-    {
-      "title": "中国证监会就《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
-      "desc": "证监会最新动态",
-      "url": "https://www.csrc.gov.cn/csrc/c100028/c7675034/content.shtml",
-      "date": "2026-12-04",
-      "summary": "",
-      "tier": "dept",
-      "keywords": [
-        {
-          "type": "ding",
-          "text": "加强"
-        },
-        {
-          "type": "deg",
-          "text": "深入"
-        },
-        {
-          "type": "deg",
-          "text": "系统"
-        },
-        {
-          "type": "verb",
-          "text": "推动"
-        }
-      ],
-      "keySentence": "中国证监会就《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》公开征求意见。"
     },
     {
       "title": "工业和信息化部办公厅关于开展“智赋万企”人工智能赋能中小企业全国行活动的通知",
@@ -944,25 +963,6 @@
         }
       ],
       "keySentence": "统筹做好2026年度第二批重点事项清单实施工作。"
-    },
-    {
-      "title": "三部门关于印发《轻工纺织产业发展“十五五”规划》的通知",
-      "desc": "工信部最新政策文件",
-      "url": "https://www.gov.cn/zhengce/zhengceku/202609/content_7081805.htm",
-      "date": "2026-09-22",
-      "summary": "现将《轻工纺织产业发展“十五五”规划》印发给你们，请结合实际，认真贯彻实施。轻工纺织产业发展“十五五”规划",
-      "tier": "dept",
-      "keywords": [
-        {
-          "type": "verb",
-          "text": "实施"
-        },
-        {
-          "type": "verb",
-          "text": "建设"
-        }
-      ],
-      "keySentence": "现将《轻工纺织产业发展“十五五”规划》印发给你们，请结合实际，认真贯彻实施。"
     },
     {
       "title": "国务院办公厅转发文化和旅游部等部门《关于促进房车消费的若干措施》的通知",
@@ -3058,6 +3058,18 @@
         }
       ],
       "keySentence": "“重要原因在于老旧热力管网更新改造力度明显加大。",
+      "tier": ""
+    },
+    {
+      "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261218_3334958.shtml",
+      "title": "钟声：继续把稳中美关系这艘大船的航向",
+      "author": "钟声",
+      "byline": "钟声",
+      "date": "2026-12-18",
+      "media": "经济日报",
+      "summary": "",
+      "keywords": [],
+      "keySentence": "",
       "tier": ""
     },
     {
@@ -9379,6 +9391,56 @@
     ],
     "证监会最新动态": [
       {
+        "title": "中国证监会贯彻中央经济工作会议精神 召开专家企业家座谈会",
+        "desc": "证监会最新动态",
+        "url": "https://www.csrc.gov.cn/csrc/c100028/c7678684/content.shtml",
+        "date": "2026-12-18",
+        "summary": "",
+        "tier": "dept",
+        "keywords": [
+          {
+            "type": "ding",
+            "text": "加大"
+          },
+          {
+            "type": "ding",
+            "text": "加强"
+          },
+          {
+            "type": "deg",
+            "text": "持续"
+          },
+          {
+            "type": "deg",
+            "text": "深入"
+          }
+        ],
+        "keySentence": "鼓励引导上市公司加大分红回购增持力度。"
+      },
+      {
+        "title": "中国证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
+        "desc": "证监会最新动态",
+        "url": "https://www.csrc.gov.cn/csrc/c100028/c7678394/content.shtml",
+        "date": "2026-12-18",
+        "summary": "",
+        "tier": "dept",
+        "keywords": [
+          {
+            "type": "verb",
+            "text": "支持"
+          },
+          {
+            "type": "restrict",
+            "text": "查处"
+          },
+          {
+            "type": "restrict",
+            "text": "限制"
+          }
+        ],
+        "keySentence": "对于因违法行为承受损失的适格投资者，中证中小投资者服务中心将积极发挥专业作用，综合运用支持诉讼等多种方式帮助投资者维权。"
+      },
+      {
         "title": "中央财办有关负责同志详解2026年中央经济工作会议精神",
         "desc": "证监会最新动态",
         "url": "https://www.csrc.gov.cn/csrc/c100028/c7677394/content.shtml",
@@ -9514,60 +9576,6 @@
         "keySentence": "深刻把握资本市场工作的政治性、人民性，深入学习习近平党建思想，全面贯彻党的二十届五中全会精神，自觉锤炼党性，坚决走好践行“两个维护”第一方阵。"
       },
       {
-        "title": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
-        "desc": "证监会最新动态",
-        "url": "https://www.csrc.gov.cn/csrc/c100028/c7675085/content.shtml",
-        "date": "2026-12-04",
-        "summary": "",
-        "tier": "dept",
-        "keywords": [
-          {
-            "type": "ding",
-            "text": "加强"
-          },
-          {
-            "type": "ding",
-            "text": "有力"
-          },
-          {
-            "type": "deg",
-            "text": "深入"
-          },
-          {
-            "type": "deg",
-            "text": "精准"
-          }
-        ],
-        "keySentence": "中国证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见。"
-      },
-      {
-        "title": "中国证监会就《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
-        "desc": "证监会最新动态",
-        "url": "https://www.csrc.gov.cn/csrc/c100028/c7675034/content.shtml",
-        "date": "2026-12-04",
-        "summary": "",
-        "tier": "dept",
-        "keywords": [
-          {
-            "type": "ding",
-            "text": "加强"
-          },
-          {
-            "type": "deg",
-            "text": "深入"
-          },
-          {
-            "type": "deg",
-            "text": "系统"
-          },
-          {
-            "type": "verb",
-            "text": "推动"
-          }
-        ],
-        "keySentence": "中国证监会就《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》公开征求意见。"
-      },
-      {
         "title": "2024年4月12日新闻发布会",
         "desc": "证监会最新动态",
         "url": "https://www.csrc.gov.cn/csrc/c100029/c7473708/content.shtml",
@@ -9596,6 +9604,29 @@
       }
     ],
     "工信部最新政策文件": [
+      {
+        "title": "工业和信息化部等九部门关于印发《国家人形机器人产业标准体系建设指南（2026版）》的通知",
+        "desc": "工信部最新政策文件",
+        "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7089315.htm",
+        "date": "2026-12-18",
+        "summary": "为充分发挥标准对人形机器人产业发展的引领和支撑作用，统筹推进标准化工作，我们组织编制了《国家人形机器人产业标准体系建设指南（2026版）》。现印发给你们，请结合实际抓好落实。",
+        "tier": "dept",
+        "keywords": [
+          {
+            "type": "deg",
+            "text": "统筹"
+          },
+          {
+            "type": "verb",
+            "text": "推进"
+          },
+          {
+            "type": "verb",
+            "text": "落实"
+          }
+        ],
+        "keySentence": ""
+      },
       {
         "title": "工业和信息化部等五部门关于印发《乳制品产业提质升级指导意见》的通知",
         "desc": "工信部最新政策文件",
@@ -9740,25 +9771,6 @@
           }
         ],
         "keySentence": ""
-      },
-      {
-        "title": "三部门关于印发《轻工纺织产业发展“十五五”规划》的通知",
-        "desc": "工信部最新政策文件",
-        "url": "https://www.gov.cn/zhengce/zhengceku/202609/content_7081805.htm",
-        "date": "2026-09-22",
-        "summary": "现将《轻工纺织产业发展“十五五”规划》印发给你们，请结合实际，认真贯彻实施。轻工纺织产业发展“十五五”规划",
-        "tier": "dept",
-        "keywords": [
-          {
-            "type": "verb",
-            "text": "实施"
-          },
-          {
-            "type": "verb",
-            "text": "建设"
-          }
-        ],
-        "keySentence": "现将《轻工纺织产业发展“十五五”规划》印发给你们，请结合实际，认真贯彻实施。"
       }
     ],
     "国家统计局最新数据发布": [
