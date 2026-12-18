@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18 01:11",
+ "generatedAt": "2026-12-18 08:46",
  "cards": [
   {
    "key": "policy",
@@ -16,7 +16,7 @@
    },
    "stale": false,
    "total": 94,
-   "fetchedAt": "2026-12-18 01:11",
+   "fetchedAt": "2026-12-18 08:46",
    "ageDays": 3
   },
   {
@@ -35,7 +35,7 @@
    },
    "stale": false,
    "total": 12,
-   "fetchedAt": "2026-12-18 01:11",
+   "fetchedAt": "2026-12-18 08:46",
    "ageDays": 150
   },
   {
@@ -54,7 +54,7 @@
    },
    "stale": false,
    "total": 21,
-   "fetchedAt": "2026-12-18 01:11",
+   "fetchedAt": "2026-12-18 08:46",
    "ageDays": 413
   },
   {
@@ -63,17 +63,17 @@
    "indexUrl": "https://www.people.com.cn",
    "indexLabel": "people.com.cn",
    "from": "commentary",
-   "href": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261217_3333237.shtml",
+   "href": "http://paper.people.com.cn/rmrb/pc/content/202612/18/content_30197481.html",
    "latest": {
-    "title": "新华社评论员：加强民生保障，促进共同富裕——论学习贯彻中央经济工作会议精神",
-    "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261217_3333237.shtml",
-    "date": "2026-12-17",
-    "source": "经济日报"
+    "title": "做好投资工作的“加减乘除”",
+    "url": "http://paper.people.com.cn/rmrb/pc/content/202612/18/content_30197481.html",
+    "date": "2026-12-18",
+    "source": "人民日报"
    },
    "stale": false,
-   "total": 233,
-   "fetchedAt": "2026-12-18 01:11",
-   "ageDays": 1
+   "total": 234,
+   "fetchedAt": "2026-12-18 08:46",
+   "ageDays": 0
   }
  ],
  "stale": false,

@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-18 01:00",
- "mediaFetchedAt": "2026-12-18 01:00",
+ "generatedAt": "2026-12-18 08:43",
+ "mediaFetchedAt": "2026-12-18 08:43",
  "mediaStale": false,
  "mediaChannels": {
-  "eastmoney": 18,
+  "eastmoney": 20,
   "papers": 0
  },
  "kpi": {
@@ -14,9 +14,9 @@
   "reitsApproved30d": 2,
   "ipoApproved30d": 2,
   "mediaTotal": 120,
-  "mediaStrong": 83,
+  "mediaStrong": 82,
   "activeTotal": 224,
-  "successTotal": 151,
+  "successTotal": 150,
   "cycleRecentAvg": 228,
   "cyclePrevAvg": 242,
   "cycleVerdict": "加快 6%"
@@ -4117,6 +4117,55 @@
  ],
  "media": [
   {
+   "date": "2026-12-18",
+   "media": "每日经济新闻",
+   "title": "恒瑞医药SHR-4461注射液获临床批准；百利天恒HER2-ADC全球多中心III期完成首例给药｜医药早参",
+   "url": "https://finance.eastmoney.com/a/202612183958363375.html",
+   "keyword": "首例",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-18",
+   "media": "证券时报",
+   "title": "首单落地！中国金融债券面向全球投资者直投发行",
+   "url": "https://bond.eastmoney.com/a/202612183958329462.html",
+   "keyword": "首单",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-18",
+   "media": "每日经济新闻",
+   "title": "宁德时代拿下墨西哥首个GWh级储能大单；崔东树：全国乘用车行业11月末库存353万辆丨汽车早参",
+   "url": "https://finance.eastmoney.com/a/202612183958363281.html",
+   "keyword": "首个",
+   "topics": [
+    "新能源"
+   ],
+   "strong": true
+  },
+  {
+   "date": "2026-12-18",
+   "media": "证券日报",
+   "title": "国家发展改革委召开支持民营企业参与场景建设对接会 发布首批支持民营企业参与的标志性重大应用场景项目",
+   "url": "https://finance.eastmoney.com/a/202612183958313210.html",
+   "keyword": "首批",
+   "topics": [
+    "新能源"
+   ],
+   "strong": true
+  },
+  {
+   "date": "2026-12-18",
+   "media": "每日经济新闻",
+   "title": "首批追踪香港交易所科技100指数的杠杆及反向产品上市；新疆新鑫矿业终止建议发行A股｜港交所早参",
+   "url": "https://finance.eastmoney.com/a/202612183958364045.html",
+   "keyword": "首批",
+   "topics": [],
+   "strong": false
+  },
+  {
    "date": "2026-12-17",
    "media": "界面新闻",
    "title": "基石药业：CS5006完成澳大利亚首例患者入组并获中国IND批准",
@@ -5189,63 +5238,14 @@
     "新能源"
    ],
    "strong": true
-  },
-  {
-   "date": "2026-12-10",
-   "media": "每日经济新闻",
-   "title": "元宇宙首个强制性国标立项，数字人产业发展迎政策催化",
-   "url": "https://stock.eastmoney.com/a/202612103952131998.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-10",
-   "media": "新华财经",
-   "title": "世界首个新型“电力心脏”落地广州",
-   "url": "https://finance.eastmoney.com/a/202612103952130921.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-10",
-   "media": "中国证券报·中证网",
-   "title": "友发集团：全国布局已经成型 子公司海乾威签约首个亿美元级别海外订单",
-   "url": "https://finance.eastmoney.com/a/202612103952116864.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-10",
-   "media": "每日经济新闻",
-   "title": "小米首个自研Loop模型发布，罗福莉带队",
-   "url": "https://finance.eastmoney.com/a/202612103952085455.html",
-   "keyword": "首个",
-   "topics": [
-    "算力/AI"
-   ],
-   "strong": true
-  },
-  {
-   "date": "2026-12-10",
-   "media": "上海证券报·中国证券网",
-   "title": "福田广青汽车印尼首个新能源重卡工厂竣工投产",
-   "url": "https://finance.eastmoney.com/a/202612103952081947.html",
-   "keyword": "首个",
-   "topics": [
-    "新能源"
-   ],
-   "strong": true
   }
  ],
  "review": {
   "asOf": "2026-12-17",
   "total": 4409,
-  "pipelineTotal": 813,
+  "pipelineTotal": 812,
   "activeTotal": 224,
-  "successTotal": 151,
+  "successTotal": 150,
   "failTotal": 195,
   "stages": [
    {
@@ -5270,7 +5270,7 @@
    },
    {
     "name": "注册生效",
-    "count": 151,
+    "count": 150,
     "kind": "success"
    },
    {
@@ -5294,7 +5294,7 @@
    },
    {
     "name": "沪主板",
-    "count": 71
+    "count": 70
    },
    {
     "name": "深主板",
@@ -5304,7 +5304,7 @@
   "industries": [
    {
     "name": "计算机、通信和其他电子设备制造业",
-    "count": 145
+    "count": 144
    },
    {
     "name": "专用设备制造业",
