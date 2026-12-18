@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18 23:57",
+ "generatedAt": "2026-12-19 00:37",
  "cards": [
   {
    "key": "policy",
@@ -16,8 +16,8 @@
    },
    "stale": false,
    "total": 94,
-   "fetchedAt": "2026-12-18 23:57",
-   "ageDays": 3
+   "fetchedAt": "2026-12-19 00:37",
+   "ageDays": 4
   },
   {
    "key": "bond",
@@ -35,8 +35,8 @@
    },
    "stale": false,
    "total": 12,
-   "fetchedAt": "2026-12-18 23:57",
-   "ageDays": 150
+   "fetchedAt": "2026-12-19 00:37",
+   "ageDays": 151
   },
   {
    "key": "localbond",
@@ -53,9 +53,9 @@
     "source": "gov.cn 文件库"
    },
    "stale": false,
-   "total": 21,
-   "fetchedAt": "2026-12-18 23:57",
-   "ageDays": 413
+   "total": 11,
+   "fetchedAt": "2026-12-19 00:37",
+   "ageDays": 414
   },
   {
    "key": "media",
@@ -72,8 +72,8 @@
    },
    "stale": false,
    "total": 235,
-   "fetchedAt": "2026-12-18 23:57",
-   "ageDays": 0
+   "fetchedAt": "2026-12-19 00:37",
+   "ageDays": 1
   }
  ],
  "stale": false,
