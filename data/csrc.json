@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-18 08:43",
- "mediaFetchedAt": "2026-12-18 08:43",
+ "generatedAt": "2026-12-18 15:05",
+ "mediaFetchedAt": "2026-12-18 15:05",
  "mediaStale": false,
  "mediaChannels": {
-  "eastmoney": 20,
+  "eastmoney": 26,
   "papers": 0
  },
  "kpi": {
-  "penaltyTotal": 235,
-  "penaltyMonth": 115,
-  "approvalTotal": 174,
-  "approvalMonth": 18,
+  "penaltyTotal": 232,
+  "penaltyMonth": 112,
+  "approvalTotal": 169,
+  "approvalMonth": 13,
   "reitsApproved30d": 2,
   "ipoApproved30d": 2,
   "mediaTotal": 120,
-  "mediaStrong": 82,
+  "mediaStrong": 87,
   "activeTotal": 224,
   "successTotal": 150,
   "cycleRecentAvg": 228,
@@ -22,6 +22,36 @@
   "cycleVerdict": "加快 6%"
  },
  "penalty": [
+  {
+   "date": "2026-12-18",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "警示函",
+   "title": "关于对延边白山国际旅行社股份有限公司及赵万春、许洁采取出具警示函措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/jilin/c103788/c7678383/content.shtml"
+  },
+  {
+   "date": "2026-12-18",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "警示函",
+   "title": "关于对吉林省融悦股权投资基金管理有限公司采取出具警示函措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/jilin/c103788/c7678379/content.shtml"
+  },
+  {
+   "date": "2026-12-18",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "警示函",
+   "title": "关于对吉林省榕槿私募基金管理有限公司采取出具警示函措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/jilin/c103788/c7678374/content.shtml"
+  },
   {
    "date": "2026-12-17",
    "channel": "行政监管措施",
@@ -331,6 +361,16 @@
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/zhejiang/c103952/c7678039/content.shtml"
+  },
+  {
+   "date": "2026-12-17",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "警示函",
+   "title": "江苏证监局关于对江苏中企华中天资产评估有限公司及相关人员采取出具警示函措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/jiangsu/c103901/c7678365/content.shtml"
   },
   {
    "date": "2026-12-17",
@@ -671,46 +711,6 @@
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/sichuan/c104902/c7677197/content.shtml"
-  },
-  {
-   "date": "2026-12-14",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "责令改正",
-   "title": "关于对中天期货有限责任公司四川分公司采取责令改正措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/sichuan/c104902/c7677195/content.shtml"
-  },
-  {
-   "date": "2026-12-14",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "警示函",
-   "title": "关于对陈宁军采取出具警示函措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/ningbo/c104130/c7677188/content.shtml"
-  },
-  {
-   "date": "2026-12-14",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "警示函",
-   "title": "关于对甬兴证券有限公司宁波四明中路证券营业部采取出具警示函措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/ningbo/c104130/c7677182/content.shtml"
-  },
-  {
-   "date": "2026-12-14",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "警示函",
-   "title": "关于对杨兴海采取出具警示函措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/guizhou/c104852/c7677523/content.shtml"
   },
   {
    "date": "2026-12-14",
@@ -1141,36 +1141,6 @@
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/xiamen/c104096/c7674952/content.shtml"
-  },
-  {
-   "date": "2026-12-04",
-   "channel": "监管工作",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "厦门辖区并购重组政策解读暨产业交流会成功举办",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/xiamen/c101757/c7674951/content.shtml"
-  },
-  {
-   "date": "2026-12-03",
-   "channel": "监管工作",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "云南局在德宏州举办“防范化解地方金融风险 企业上司培育暨政府投资基金政策宣介专题培训班”",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/yunnan/c101227/c7674708/content.shtml"
-  },
-  {
-   "date": "2026-12-03",
-   "channel": "监管工作",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "四川局党委专题学习贯彻党的二十届五中全会精神",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/sichuan/c101113/c7674680/content.shtml"
   },
   {
    "date": "2026-10-23",
@@ -2375,6 +2345,16 @@
  ],
  "approval": [
   {
+   "date": "2026-12-18",
+   "channel": "许可审核进度",
+   "column": "许可审核进度",
+   "tag": "审核进度公示",
+   "title": "【行政许可事项】创业板提交再融资注册申请企业基本情况",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/csrc/c105919/c1514590/content.shtml"
+  },
+  {
    "date": "2026-12-11",
    "channel": "结果公示",
    "column": "结果公示",
@@ -2433,66 +2413,6 @@
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/csrc/c106392/c7608152/content.shtml"
-  },
-  {
-   "date": "2026-12-11",
-   "channel": "许可审核进度",
-   "column": "许可审核进度",
-   "tag": "审核进度公示",
-   "title": "【行政许可事项】创业板提交再融资注册申请企业基本情况",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/csrc/c105919/c1514590/content.shtml"
-  },
-  {
-   "date": "2026-12-11",
-   "channel": "许可审核进度",
-   "column": "许可审核进度",
-   "tag": "审核进度公示",
-   "title": "【行政许可事项】创业板提交注册申请企业基本情况",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/csrc/c105914/c1514593/content.shtml"
-  },
-  {
-   "date": "2026-12-11",
-   "channel": "许可审核进度",
-   "column": "许可审核进度",
-   "tag": "审核进度公示",
-   "title": "【行政许可事项】科创板提交注册申请企业基本情况",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/csrc/c105903/c1489522/content.shtml"
-  },
-  {
-   "date": "2026-12-11",
-   "channel": "许可审核进度",
-   "column": "许可审核进度",
-   "tag": "审核进度公示",
-   "title": "【行政许可事项】主板提交再融资注册申请企业基本情况",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/csrc/c106382/c7314794/content.shtml"
-  },
-  {
-   "date": "2026-12-11",
-   "channel": "许可审核进度",
-   "column": "许可审核进度",
-   "tag": "审核进度公示",
-   "title": "【行政许可事项】科创板提交再融资注册申请企业基本情况",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/csrc/c105908/c1489525/content.shtml"
-  },
-  {
-   "date": "2026-12-11",
-   "channel": "许可审核进度",
-   "column": "许可审核进度",
-   "tag": "审核进度公示",
-   "title": "【行政许可事项】主板提交注册申请企业基本情况",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/csrc/c106381/c7322612/content.shtml"
   },
   {
    "date": "2026-12-08",
@@ -4158,9 +4078,136 @@
   },
   {
    "date": "2026-12-18",
+   "media": "中国证券报",
+   "title": "百利天恒“T-Bren”首个全球多中心III期临床试验完成首例受试者给药",
+   "url": "https://finance.eastmoney.com/a/202612183958907921.html",
+   "keyword": "首例",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-18",
+   "media": "界面新闻",
+   "title": "中国金融债券面向全球投资者直投发行首单落地，30年国债ETF博时(511130)盘中成交额超20亿元",
+   "url": "https://stock.eastmoney.com/a/202612183958957511.html",
+   "keyword": "首单",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-18",
+   "media": "上海证券报·中国证券网",
+   "title": "农发行落地市场首单面向全球投资者直投发行金融债券 外资合计认购规模占发行总量的20%以上",
+   "url": "https://bank.eastmoney.com/a/202612183958914889.html",
+   "keyword": "首单",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-18",
+   "media": "财联社",
+   "title": "德马科技获浙江首单制造业Token贷款 专项用于算力采购等",
+   "url": "https://finance.eastmoney.com/a/202612183958764569.html",
+   "keyword": "首单",
+   "topics": [
+    "算力/AI"
+   ],
+   "strong": true
+  },
+  {
+   "date": "2026-12-18",
+   "media": "财联社",
+   "title": "泡泡玛特进驻纽约第五大道，首个美国旗舰店周五开业",
+   "url": "https://finance.eastmoney.com/a/202612183958959694.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-18",
+   "media": "界面新闻",
+   "title": "时代飞鹏与阿曼国家天然气管道运营方共建的首个无人机站启用",
+   "url": "https://finance.eastmoney.com/a/202612183958955676.html",
+   "keyword": "首个",
+   "topics": [
+    "低空经济"
+   ],
+   "strong": true
+  },
+  {
+   "date": "2026-12-18",
+   "media": "证券时报网",
+   "title": "深兰科学院发布国内首个跨物种AI平台和智能体",
+   "url": "https://finance.eastmoney.com/a/202612183958915344.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-18",
+   "media": "界面新闻",
+   "title": "四川盆地首个亿吨级页岩油田诞生",
+   "url": "https://finance.eastmoney.com/a/202612183958889519.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-18",
+   "media": "财联社",
+   "title": "青海首个绿色Token工厂建成投用 已形成2122P算力",
+   "url": "https://finance.eastmoney.com/a/202612183958869894.html",
+   "keyword": "首个",
+   "topics": [
+    "算力/AI"
+   ],
+   "strong": true
+  },
+  {
+   "date": "2026-12-18",
+   "media": "第一财经",
+   "title": "“向阳红01”入关 我国首个科考船专用口岸落地启用",
+   "url": "https://finance.eastmoney.com/a/202612183958837745.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-18",
+   "media": "中国证券报·中证网",
+   "title": "首批支持民企参与的标志性重大应用场景项目发布",
+   "url": "https://finance.eastmoney.com/a/202612183958935896.html",
+   "keyword": "首批",
+   "topics": [
+    "新能源"
+   ],
+   "strong": true
+  },
+  {
+   "date": "2026-12-18",
+   "media": "界面新闻",
+   "title": "科创半导体设备ETF鹏华(589020)标的指数上涨1.1%，美光预计爱达荷州ID1工厂将在明年年中产出首批晶圆",
+   "url": "https://stock.eastmoney.com/a/202612183958873878.html",
+   "keyword": "首批",
+   "topics": [
+    "集成电路"
+   ],
+   "strong": true
+  },
+  {
+   "date": "2026-12-18",
    "media": "每日经济新闻",
    "title": "首批追踪香港交易所科技100指数的杠杆及反向产品上市；新疆新鑫矿业终止建议发行A股｜港交所早参",
    "url": "https://finance.eastmoney.com/a/202612183958364045.html",
+   "keyword": "首批",
+   "topics": [],
+   "strong": false
+  },
+  {
+   "date": "2026-12-18",
+   "media": "财联社",
+   "title": "发改委召开支持民营企业参与场景建设对接会，发布首批标志性重大应用场景项目，加大政府与国企场景开放力度，南方基金司南投顾关注民营经济的政策落地",
+   "url": "https://finance.eastmoney.com/a/202612183958941952.html",
    "keyword": "首批",
    "topics": [],
    "strong": false
@@ -5111,133 +5158,6 @@
    "keyword": "首批",
    "topics": [],
    "strong": false
-  },
-  {
-   "date": "2026-12-11",
-   "media": "证券时报网",
-   "title": "OpenAI在华首家实体公司落地上海",
-   "url": "https://finance.eastmoney.com/a/202612113953400216.html",
-   "keyword": "首家",
-   "topics": [],
-   "strong": false
-  },
-  {
-   "date": "2026-12-11",
-   "media": "界面新闻",
-   "title": "Meta首批英伟达Vera Rubin NVL72机架投入生产",
-   "url": "https://finance.eastmoney.com/a/202612113953789929.html",
-   "keyword": "首批",
-   "topics": [],
-   "strong": false
-  },
-  {
-   "date": "2026-12-11",
-   "media": "中国证券报·中证金牛座",
-   "title": "跨境支付通（内地-澳门）将于12月14日上线 首批参与机构出炉",
-   "url": "https://forex.eastmoney.com/a/202612113953792578.html",
-   "keyword": "首批",
-   "topics": [],
-   "strong": false
-  },
-  {
-   "date": "2026-12-11",
-   "media": "上海证券报",
-   "title": "OpenAI在华首家实体公司已注册",
-   "url": "https://finance.eastmoney.com/a/202612113953915082.html",
-   "keyword": "首家",
-   "topics": [],
-   "strong": false
-  },
-  {
-   "date": "2026-12-11",
-   "media": "证券日报",
-   "title": "霸王茶姬全球首家茶小象IP主题店落地北京",
-   "url": "https://finance.eastmoney.com/a/202612113953691977.html",
-   "keyword": "首家",
-   "topics": [],
-   "strong": false
-  },
-  {
-   "date": "2026-12-11",
-   "media": "中国新闻网",
-   "title": "霸王茶姬全球首家茶小象IP主题店落地北京环球城市大道 以东方茶连接世界游客",
-   "url": "https://finance.eastmoney.com/a/202612113953591886.html",
-   "keyword": "首家",
-   "topics": [],
-   "strong": false
-  },
-  {
-   "date": "2026-12-10",
-   "media": "证券日报",
-   "title": "首单同省跨市券商整合进入实施阶段 东吴证券并购东海证券获证监会批复",
-   "url": "https://finance.eastmoney.com/a/202612103951550956.html",
-   "keyword": "首单",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-10",
-   "media": "每日经济新闻",
-   "title": "重庆2027年新能源机制电价竞价结果公示；鹏程无限宜宾储能电芯基地首批电芯下线｜新能源早参",
-   "url": "https://finance.eastmoney.com/a/202612103951636777.html",
-   "keyword": "首批",
-   "topics": [
-    "新能源"
-   ],
-   "strong": true
-  },
-  {
-   "date": "2026-12-10",
-   "media": "界面新闻",
-   "title": "国网巴电CPFL公司中标巴西首个储能项目",
-   "url": "https://finance.eastmoney.com/a/202612103951864955.html",
-   "keyword": "首个",
-   "topics": [
-    "新能源"
-   ],
-   "strong": true
-  },
-  {
-   "date": "2026-12-10",
-   "media": "界面新闻",
-   "title": "丽珠医药1类新药H001 III期临床完成首例患者给药",
-   "url": "https://finance.eastmoney.com/a/202612103952186219.html",
-   "keyword": "首例",
-   "topics": [
-    "生物医药"
-   ],
-   "strong": true
-  },
-  {
-   "date": "2026-12-10",
-   "media": "第一财经",
-   "title": "世界首个350兆瓦压缩空气储能电站“能储一号”并网发电",
-   "url": "https://finance.eastmoney.com/a/202612103952238598.html",
-   "keyword": "首个",
-   "topics": [
-    "新能源"
-   ],
-   "strong": true
-  },
-  {
-   "date": "2026-12-10",
-   "media": "中国证券报·中证网",
-   "title": "渤海首个千亿方气田二期开发项目完成全部平台安装",
-   "url": "https://finance.eastmoney.com/a/202612103952237655.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-10",
-   "media": "界面新闻",
-   "title": "全国首个园区级储能电池碳足迹认证在沧州发布",
-   "url": "https://finance.eastmoney.com/a/202612103952132561.html",
-   "keyword": "首个",
-   "topics": [
-    "新能源"
-   ],
-   "strong": true
   }
  ],
  "review": {
