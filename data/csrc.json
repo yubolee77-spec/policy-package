@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-19 08:39",
- "mediaFetchedAt": "2026-12-19 08:39",
+ "generatedAt": "2026-12-19 18:17",
+ "mediaFetchedAt": "2026-12-19 18:17",
  "mediaStale": false,
  "mediaChannels": {
   "eastmoney": 26,
@@ -14,7 +14,7 @@
   "reitsApproved30d": 2,
   "ipoApproved30d": 4,
   "mediaTotal": 120,
-  "mediaStrong": 85,
+  "mediaStrong": 83,
   "activeTotal": 227,
   "successTotal": 150,
   "cycleRecentAvg": 228,
@@ -4127,6 +4127,35 @@
   },
   {
    "date": "2026-12-19",
+   "media": "每日经济新闻",
+   "title": "全国首个气象灾害防御跨省四市协同立法 2027年起施行",
+   "url": "https://finance.eastmoney.com/a/202612193959752383.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-19",
+   "media": "21世纪经济报道",
+   "title": "广东专家团队成功研发首个新就业群体“三车两员”数学模型",
+   "url": "https://finance.eastmoney.com/a/202612193959745369.html",
+   "keyword": "首个",
+   "topics": [
+    "算力/AI"
+   ],
+   "strong": true
+  },
+  {
+   "date": "2026-12-19",
+   "media": "证券日报",
+   "title": "绿源集团控股发布行业首个开源鸿蒙原生车载智能体 两轮车跨入“独立车机时代”",
+   "url": "https://finance.eastmoney.com/a/202612193959722764.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-19",
    "media": "上海证券报",
    "title": "首批主动ETF上市近一月 部分基金持仓结构变动快",
    "url": "https://finance.eastmoney.com/a/202612193959473388.html",
@@ -4139,6 +4168,24 @@
    "media": "界面新闻",
    "title": "泡泡玛特美国首家旗舰店在纽约揭幕",
    "url": "https://finance.eastmoney.com/a/202612193959689986.html",
+   "keyword": "首家",
+   "topics": [],
+   "strong": false
+  },
+  {
+   "date": "2026-12-19",
+   "media": "科创板日报",
+   "title": "段永平现身泡泡玛特美国首家旗舰店开业仪式",
+   "url": "https://finance.eastmoney.com/a/202612193959730082.html",
+   "keyword": "首家",
+   "topics": [],
+   "strong": false
+  },
+  {
+   "date": "2026-12-19",
+   "media": "新华财经",
+   "title": "【环球财经】泡泡玛特美国首家旗舰店在纽约第五大道开业",
+   "url": "https://finance.eastmoney.com/a/202612193959696955.html",
    "keyword": "首家",
    "topics": [],
    "strong": false
@@ -5170,51 +5217,6 @@
    "title": "首个网友共创的IP被官方认领 “千问大小姐”入驻千问APP",
    "url": "https://finance.eastmoney.com/a/202612113953290045.html",
    "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-11",
-   "media": "界面新闻",
-   "title": "我国首个饮用水水源地水质国标发布",
-   "url": "https://finance.eastmoney.com/a/202612113952802332.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-11",
-   "media": "财联社",
-   "title": "生物制造产业迎来资本市场“晴雨表” 全国首个生物制造产业发展指数正式发布",
-   "url": "https://stock.eastmoney.com/a/202612113953315247.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-11",
-   "media": "界面新闻",
-   "title": "先声药业STAT6降解剂SIM0712完成Ⅰ期临床试验首例给药",
-   "url": "https://finance.eastmoney.com/a/202612113953400736.html",
-   "keyword": "首例",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-11",
-   "media": "上海证券报·中国证券网",
-   "title": "全国首单依托分担工具“央地协同”担保的民企科创债落地济南",
-   "url": "https://forex.eastmoney.com/a/202612113953382594.html",
-   "keyword": "首单",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-11",
-   "media": "上海证券报·中国证券网",
-   "title": "天津落地首单浮动利率“三农”专项金融债券",
-   "url": "https://bank.eastmoney.com/a/202612113953367670.html",
-   "keyword": "首单",
    "topics": [],
    "strong": true
   }
