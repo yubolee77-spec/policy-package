@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-19",
-  "fetchedAt": "2026-12-19 18:15",
+  "lastUpdated": "2026-12-20",
+  "fetchedAt": "2026-12-20 07:54",
   "monthLabel": "2026年12月",
   "timeline": [
     {
@@ -3031,6 +3031,60 @@
     }
   ],
   "commentary": [
+    {
+      "url": "http://paper.ce.cn/pc/content/202612/20/content_343731.html",
+      "title": "坚守实体经济不动摇 坚持传统产业不能丢",
+      "author": "□ 金观平",
+      "date": "2026-12-20",
+      "media": "经济日报",
+      "byline": "金观平",
+      "summary": "推动经济转型发展，是做好明年经济工作必须把握的六个重大问题之一。一段时间以来，一些地方对转型发展存在模糊认识，似乎转型就应当推倒旧盘，升级就要与传统割裂。对此一定要明确：产业转型升级是大势所趋，无论如何转，都要始终坚守实体经济不动摇、坚持传统产业不能丢。",
+      "keywords": [
+        {
+          "type": "deg",
+          "text": "不断"
+        },
+        {
+          "type": "verb",
+          "text": "推动"
+        },
+        {
+          "type": "verb",
+          "text": "保障"
+        }
+      ],
+      "keySentence": "回望这些年，世界经济周期性波动加剧，地缘政治扰动、供应链重构、金融市场起伏不断，但凡是实体经济根基扎实的国家和地区，抗压韧性就强、就业底盘就稳、发展回旋余地就大。",
+      "tier": ""
+    },
+    {
+      "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261220_3335573.shtml",
+      "title": "金观平：坚守实体经济不动摇 坚持传统产业不能丢",
+      "author": "金观平",
+      "byline": "金观平",
+      "date": "2026-12-20",
+      "media": "经济日报",
+      "summary": "",
+      "keywords": [],
+      "keySentence": "",
+      "tier": ""
+    },
+    {
+      "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261220_3335571.shtml",
+      "title": "经济日报评论员：统筹近中远期，积小胜为大胜——论学习贯彻中央经济工作会议精神",
+      "author": "评论员",
+      "byline": "评论员",
+      "date": "2026-12-20",
+      "media": "经济日报",
+      "summary": "",
+      "keywords": [
+        {
+          "type": "deg",
+          "text": "统筹"
+        }
+      ],
+      "keySentence": "",
+      "tier": ""
+    },
     {
       "url": "http://paper.people.com.cn/rmrb/pc/content/202612/18/content_30197481.html",
       "title": "做好投资工作的“加减乘除”",

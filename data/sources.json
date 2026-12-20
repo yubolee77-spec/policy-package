@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19 18:21",
+ "generatedAt": "2026-12-20 07:59",
  "cards": [
   {
    "key": "policy",
@@ -16,8 +16,8 @@
    },
    "stale": false,
    "total": 94,
-   "fetchedAt": "2026-12-19 18:21",
-   "ageDays": 4
+   "fetchedAt": "2026-12-20 07:59",
+   "ageDays": 5
   },
   {
    "key": "bond",
@@ -35,8 +35,8 @@
    },
    "stale": false,
    "total": 12,
-   "fetchedAt": "2026-12-19 18:21",
-   "ageDays": 151
+   "fetchedAt": "2026-12-20 07:59",
+   "ageDays": 152
   },
   {
    "key": "localbond",
@@ -53,9 +53,9 @@
     "source": "gov.cn 文件库"
    },
    "stale": false,
-   "total": 21,
-   "fetchedAt": "2026-12-19 18:21",
-   "ageDays": 414
+   "total": 11,
+   "fetchedAt": "2026-12-20 07:59",
+   "ageDays": 415
   },
   {
    "key": "media",
@@ -63,17 +63,17 @@
    "indexUrl": "https://www.people.com.cn",
    "indexLabel": "people.com.cn",
    "from": "commentary",
-   "href": "http://paper.people.com.cn/rmrb/pc/content/202612/18/content_30197481.html",
+   "href": "http://paper.ce.cn/pc/content/202612/20/content_343731.html",
    "latest": {
-    "title": "做好投资工作的“加减乘除”",
-    "url": "http://paper.people.com.cn/rmrb/pc/content/202612/18/content_30197481.html",
-    "date": "2026-12-18",
-    "source": "人民日报"
+    "title": "坚守实体经济不动摇 坚持传统产业不能丢",
+    "url": "http://paper.ce.cn/pc/content/202612/20/content_343731.html",
+    "date": "2026-12-20",
+    "source": "经济日报"
    },
    "stale": false,
-   "total": 235,
-   "fetchedAt": "2026-12-19 18:21",
-   "ageDays": 1
+   "total": 238,
+   "fetchedAt": "2026-12-20 07:59",
+   "ageDays": 0
   }
  ],
  "stale": false,
