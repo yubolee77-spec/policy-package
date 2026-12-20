@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-20 15:41",
- "mediaFetchedAt": "2026-12-20 15:41",
+ "generatedAt": "2026-12-20 23:21",
+ "mediaFetchedAt": "2026-12-20 23:21",
  "mediaStale": false,
  "mediaChannels": {
-  "eastmoney": 31,
+  "eastmoney": 32,
   "papers": 1
  },
  "kpi": {
@@ -14,7 +14,7 @@
   "reitsApproved30d": 2,
   "ipoApproved30d": 4,
   "mediaTotal": 120,
-  "mediaStrong": 77,
+  "mediaStrong": 78,
   "activeTotal": 227,
   "successTotal": 147,
   "cycleRecentAvg": 228,
@@ -4098,6 +4098,39 @@
  "media": [
   {
    "date": "2026-12-20",
+   "media": "第一财经",
+   "title": "AI进化速递丨北京首个人工智能安全产业园开园",
+   "url": "https://finance.eastmoney.com/a/202612203959901774.html",
+   "keyword": "首个",
+   "topics": [
+    "算力/AI"
+   ],
+   "strong": true
+  },
+  {
+   "date": "2026-12-20",
+   "media": "中国证券报·中证网",
+   "title": "北京首个人工智能安全产业园开园 360向入园企业开放多项技术能力",
+   "url": "https://finance.eastmoney.com/a/202612203959893033.html",
+   "keyword": "首个",
+   "topics": [
+    "算力/AI"
+   ],
+   "strong": true
+  },
+  {
+   "date": "2026-12-20",
+   "media": "证券日报",
+   "title": "北京首个人工智能安全产业园开园 360集团向入园企业开放多项技术能力",
+   "url": "https://finance.eastmoney.com/a/202612203959877195.html",
+   "keyword": "首个",
+   "topics": [
+    "算力/AI"
+   ],
+   "strong": true
+  },
+  {
+   "date": "2026-12-20",
    "media": "中国新闻网",
    "title": "中企承建2000米级巴西超深水海洋装备完成首批交付",
    "url": "https://finance.eastmoney.com/a/202612203959816388.html",
@@ -4120,6 +4153,24 @@
    "title": "AI周报|苹果智能首批功能在国内推出；谷歌一周发布五款模型",
    "url": "https://finance.eastmoney.com/a/202612203959802813.html",
    "keyword": "首批",
+   "topics": [],
+   "strong": false
+  },
+  {
+   "date": "2026-12-20",
+   "media": "中国新闻网",
+   "title": "全球首条搭载无FMM（ViP）技术第8.6代AMOLED生产线点亮",
+   "url": "https://finance.eastmoney.com/a/202612203959904447.html",
+   "keyword": "首条",
+   "topics": [],
+   "strong": false
+  },
+  {
+   "date": "2026-12-20",
+   "media": "上海证券报·中国证券网",
+   "title": "维信诺：全球首条搭载无FMM技术第8.6代AMOLED生产线点亮",
+   "url": "https://finance.eastmoney.com/a/202612203959892349.html",
+   "keyword": "首条",
    "topics": [],
    "strong": false
   },
@@ -5166,55 +5217,6 @@
    "url": "https://finance.eastmoney.com/a/202612133954354042.html",
    "keyword": "首个",
    "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-13",
-   "media": "界面新闻",
-   "title": "泡泡玛特美国首家全球旗舰店将于12月18日开业",
-   "url": "https://finance.eastmoney.com/a/202612133954279937.html",
-   "keyword": "首家",
-   "topics": [],
-   "strong": false
-  },
-  {
-   "date": "2026-12-13",
-   "media": "中国证券报·中证网",
-   "title": "太阳纸业：子公司获瓦楞原纸期货首批交割厂库资质",
-   "url": "https://finance.eastmoney.com/a/202612133954384337.html",
-   "keyword": "首批",
-   "topics": [],
-   "strong": false
-  },
-  {
-   "date": "2026-12-13",
-   "media": "财联社",
-   "title": "太阳纸业：子公司成为瓦楞原纸期货首批交割厂库",
-   "url": "https://finance.eastmoney.com/a/202612133954327383.html",
-   "keyword": "首批",
-   "topics": [],
-   "strong": false
-  },
-  {
-   "date": "2026-12-12",
-   "media": "证券日报",
-   "title": "北京试点智能网联新能源汽车商业保险 首批共15家险企及8家车企参与",
-   "url": "https://insurance.eastmoney.com/a/202612123953937589.html",
-   "keyword": "首批",
-   "topics": [
-    "新能源"
-   ],
-   "strong": true
-  },
-  {
-   "date": "2026-12-12",
-   "media": "财联社",
-   "title": "GPT-6.3亮相！首个原生理解音视频的前沿模型 可自主工作一整天",
-   "url": "https://finance.eastmoney.com/a/202612123953951670.html",
-   "keyword": "首个",
-   "topics": [
-    "算力/AI"
-   ],
    "strong": true
   }
  ],
