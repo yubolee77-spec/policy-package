@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-21 19:27",
- "mediaFetchedAt": "2026-12-21 19:27",
+ "generatedAt": "2026-12-22 03:15",
+ "mediaFetchedAt": "2026-12-22 03:15",
  "mediaStale": false,
  "mediaChannels": {
-  "eastmoney": 24,
-  "papers": 1
+  "eastmoney": 21,
+  "papers": 0
  },
  "kpi": {
   "penaltyTotal": 233,
@@ -14,12 +14,12 @@
   "reitsApproved30d": 2,
   "ipoApproved30d": 4,
   "mediaTotal": 120,
-  "mediaStrong": 80,
-  "activeTotal": 228,
-  "successTotal": 147,
-  "cycleRecentAvg": 229,
+  "mediaStrong": 79,
+  "activeTotal": 229,
+  "successTotal": 148,
+  "cycleRecentAvg": 222,
   "cyclePrevAvg": 246,
-  "cycleVerdict": "加快 7%"
+  "cycleVerdict": "加快 10%"
  },
  "penalty": [
   {
@@ -4097,6 +4097,15 @@
  ],
  "media": [
   {
+   "date": "2026-12-22",
+   "media": "每日经济新闻",
+   "title": "福田推出商用车首个全场景NOA 2700万辆存量市场开启智驾新博弈",
+   "url": "https://finance.eastmoney.com/a/202612223960583082.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
    "date": "2026-12-21",
    "media": "中国证券报·中证网",
    "title": "全国首单央地协同担保民营科技企业科创债落地济南",
@@ -4164,6 +4173,53 @@
   },
   {
    "date": "2026-12-21",
+   "media": "中国新闻网",
+   "title": "大连地区首单保税转口柴油业务落地",
+   "url": "https://finance.eastmoney.com/a/202612213960535089.html",
+   "keyword": "首单",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-21",
+   "media": "上海证券报·中国证券网",
+   "title": "遇见小面“红碗公益”首个产业助农项目落地",
+   "url": "https://finance.eastmoney.com/a/202612213960523280.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-21",
+   "media": "澎湃新闻",
+   "title": "大众交通、锦江在线涨停！上海出租汽车新规后首个工作日，影响有多大",
+   "url": "https://finance.eastmoney.com/a/202612213960507525.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-21",
+   "media": "财联社",
+   "title": "亚马逊网络服务在越南河内推出首个本地区域",
+   "url": "https://finance.eastmoney.com/a/202612213960436864.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-21",
+   "media": "中国新闻网",
+   "title": "上海电气参建世界首个350兆瓦压缩空气储能电站“能储一号”首次并网",
+   "url": "https://finance.eastmoney.com/a/202612213960365166.html",
+   "keyword": "首个",
+   "topics": [
+    "新能源"
+   ],
+   "strong": true
+  },
+  {
+   "date": "2026-12-21",
    "media": "每日经济新闻",
    "title": "泡泡玛特乐园首张年卡正式开售 售价928元 限量发售1万张",
    "url": "https://finance.eastmoney.com/a/202612213960144350.html",
@@ -4176,6 +4232,15 @@
    "media": "界面新闻",
    "title": "中国汽研获批首批汽车领域国家标准实施监测点",
    "url": "https://finance.eastmoney.com/a/202612213960350787.html",
+   "keyword": "首批",
+   "topics": [],
+   "strong": false
+  },
+  {
+   "date": "2026-12-21",
+   "media": "界面新闻",
+   "title": "我国首批智能气象站投入业务运行",
+   "url": "https://finance.eastmoney.com/a/202612213960397612.html",
    "keyword": "首批",
    "topics": [],
    "strong": false
@@ -5153,89 +5218,24 @@
     "新能源"
    ],
    "strong": true
-  },
-  {
-   "date": "2026-12-14",
-   "media": "人民日报",
-   "title": "openEuler与巴基斯坦高等教育委员会 联合发布首个基于openEuler的海外本土化操作系统HECOS 1.0",
-   "url": "https://finance.eastmoney.com/a/202612143954437574.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-14",
-   "media": "央广财经",
-   "title": "深市REITs行丨首单清洁能源REITs如何穿越电价周期",
-   "url": "https://stock.eastmoney.com/a/202612143954634587.html",
-   "keyword": "首单",
-   "topics": [
-    "REITs"
-   ],
-   "strong": true
-  },
-  {
-   "date": "2026-12-14",
-   "media": "上海证券报·中国证券网",
-   "title": "安科生物一长效生长激素产品Ⅲ期临床完成首例受试者入组",
-   "url": "https://finance.eastmoney.com/a/202612143954815371.html",
-   "keyword": "首例",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-14",
-   "media": "证券时报网",
-   "title": "翰宇药业：HY3003注射液I期临床试验首例受试者入组及给药",
-   "url": "https://finance.eastmoney.com/a/202612143954736165.html",
-   "keyword": "首例",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-14",
-   "media": "财联社",
-   "title": "翰宇药业：HY3003注射液I期临床试验完成首例受试者入组给药",
-   "url": "https://finance.eastmoney.com/a/202612143954717818.html",
-   "keyword": "首例",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-14",
-   "media": "央视新闻",
-   "title": "首个国家级低温心脑血管健康风险提示发布",
-   "url": "https://finance.eastmoney.com/a/202612143954924482.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-14",
-   "media": "21世纪经济报道",
-   "title": "香港特首李家超：以首个五年规划对接国家“十五五”战略",
-   "url": "https://finance.eastmoney.com/a/202612143954796424.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
   }
  ],
  "review": {
   "asOf": "2026-12-21",
-  "total": 4410,
-  "pipelineTotal": 807,
-  "activeTotal": 228,
-  "successTotal": 147,
+  "total": 4411,
+  "pipelineTotal": 808,
+  "activeTotal": 229,
+  "successTotal": 148,
   "failTotal": 196,
   "stages": [
    {
     "name": "已受理",
-    "count": 8,
+    "count": 9,
     "kind": "active"
    },
    {
     "name": "已问询",
-    "count": 183,
+    "count": 184,
     "kind": "active"
    },
    {
@@ -5245,12 +5245,12 @@
    },
    {
     "name": "提交注册",
-    "count": 24,
+    "count": 23,
     "kind": "active"
    },
    {
     "name": "注册生效",
-    "count": 147,
+    "count": 148,
     "kind": "success"
    },
    {
@@ -5266,7 +5266,7 @@
    },
    {
     "name": "创业板",
-    "count": 168
+    "count": 169
    },
    {
     "name": "科创板",
@@ -5284,7 +5284,7 @@
   "industries": [
    {
     "name": "计算机、通信和其他电子设备制造业",
-    "count": 142
+    "count": 143
    },
    {
     "name": "专用设备制造业",
@@ -5324,12 +5324,12 @@
    }
   ],
   "cycle": {
-   "recentAvg": 229,
-   "recentN": 7,
+   "recentAvg": 222,
+   "recentN": 8,
    "prevAvg": 246,
    "prevN": 21,
-   "deltaPct": -7,
-   "verdict": "加快 7%",
+   "deltaPct": -10,
+   "verdict": "加快 10%",
    "byMonth": [
     {
      "month": "26-01",
@@ -5388,8 +5388,8 @@
     },
     {
      "month": "26-12",
-     "avg": 213,
-     "n": 2
+     "avg": 200,
+     "n": 3
     }
    ],
    "fastest": [
@@ -5406,6 +5406,12 @@
      "market": "创业板"
     },
     {
+     "company": "江苏神州半导体科技股份有限公司",
+     "days": 174,
+     "date": "2026-12-21",
+     "market": "科创板"
+    },
+    {
      "company": "苏州朗高电机科技股份有限公司",
      "days": 175,
      "date": "2026-10-16",
@@ -5416,16 +5422,17 @@
      "days": 180,
      "date": "2026-11-09",
      "market": "沪主板"
-    },
-    {
-     "company": "广东龙行天下科技股份有限公司",
-     "days": 206,
-     "date": "2026-12-21",
-     "market": "沪主板"
     }
    ]
   },
   "recentApproved": [
+   {
+    "date": "2026-12-21",
+    "company": "江苏神州半导体科技股份有限公司",
+    "market": "科创板",
+    "industry": "专用设备制造业",
+    "days": 174
+   },
    {
     "date": "2026-12-21",
     "company": "广东龙行天下科技股份有限公司",
@@ -5593,13 +5600,6 @@
     "market": "科创板",
     "industry": "通用设备制造业",
     "days": 108
-   },
-   {
-    "date": "2026-07-03",
-    "company": "广东中塑新材料股份有限公司",
-    "market": "创业板",
-    "industry": "橡胶和塑料制品业",
-    "days": 280
    }
   ],
   "recentActive": [
@@ -5611,6 +5611,16 @@
     "industry": "电气机械和器材制造业",
     "state": "已问询",
     "region": "上海市 松江区",
+    "sponsor": "国泰海通证券股份有限公司"
+   },
+   {
+    "date": "2026-12-21",
+    "acceptDate": "2026-12-21",
+    "company": "深圳市博恩新材料股份有限公司",
+    "market": "创业板",
+    "industry": "计算机、通信和其他电子设备制造业",
+    "state": "已受理",
+    "region": "广东",
     "sponsor": "国泰海通证券股份有限公司"
    },
    {
@@ -5992,16 +6002,6 @@
     "state": "已问询",
     "region": "河北省 沧州市",
     "sponsor": "招商证券股份有限公司"
-   },
-   {
-    "date": "2026-12-01",
-    "acceptDate": "2026-06-26",
-    "company": "上海文依电气股份有限公司",
-    "market": "北交所",
-    "industry": "电气机械和器材制造业",
-    "state": "已问询",
-    "region": "上海市 浦东新区",
-    "sponsor": "东方证券股份有限公司"
    }
   ]
  }
