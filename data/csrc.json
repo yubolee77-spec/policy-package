@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-21 08:30",
- "mediaFetchedAt": "2026-12-21 08:30",
+ "generatedAt": "2026-12-21 15:04",
+ "mediaFetchedAt": "2026-12-21 15:04",
  "mediaStale": false,
  "mediaChannels": {
-  "eastmoney": 28,
+  "eastmoney": 25,
   "papers": 1
  },
  "kpi": {
@@ -14,7 +14,7 @@
   "reitsApproved30d": 2,
   "ipoApproved30d": 4,
   "mediaTotal": 120,
-  "mediaStrong": 77,
+  "mediaStrong": 79,
   "activeTotal": 227,
   "successTotal": 147,
   "cycleRecentAvg": 228,
@@ -23,64 +23,54 @@
  },
  "penalty": [
   {
-   "date": "2026-12-18",
-   "channel": "监管工作",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "浙江证监局组织召开辖区资本市场新闻宣传工作座谈会",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/zhejiang/c100657/c7678582/content.shtml"
-  },
-  {
-   "date": "2026-12-18",
-   "channel": "通知公告",
-   "column": "辖区监管动态",
+   "date": "2026-12-21",
+   "channel": "行政监管措施",
+   "column": "监管措施",
    "tag": "警示函",
-   "title": "关于对刘晓春采取出具警示函措施的决定",
+   "title": "关于对中东融金股权投资管理有限公司采取出具警示函措施的决定",
    "docNo": "",
    "party": "",
-   "url": "https://www.csrc.gov.cn/shaanxi/c104628/c7678552/content.shtml"
+   "url": "https://www.csrc.gov.cn/xinjiang/c104370/c7678846/content.shtml"
   },
   {
-   "date": "2026-12-18",
-   "channel": "通知公告",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "厦门证监局证券期货经营机构行政许可事项审核过程公示表2026-12-18",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/xiamen/c104096/c7678455/content.shtml"
-  },
-  {
-   "date": "2026-12-18",
-   "channel": "监管工作",
-   "column": "辖区监管动态",
+   "date": "2026-12-21",
+   "channel": "行政监管措施",
+   "column": "监管措施",
    "tag": "警示函",
-   "title": "关于对延边白山国际旅行社股份有限公司及赵万春、许洁采取出具警示函措施的决定",
+   "title": "关于对张弛采取出具警示函措施的决定",
    "docNo": "",
    "party": "",
-   "url": "https://www.csrc.gov.cn/jilin/c103788/c7678383/content.shtml"
+   "url": "https://www.csrc.gov.cn/xinjiang/c104370/c7678844/content.shtml"
   },
   {
-   "date": "2026-12-18",
-   "channel": "监管工作",
-   "column": "辖区监管动态",
+   "date": "2026-12-21",
+   "channel": "行政监管措施",
+   "column": "监管措施",
    "tag": "警示函",
-   "title": "关于对吉林省融悦股权投资基金管理有限公司采取出具警示函措施的决定",
+   "title": "关于对刘航溥采取出具警示函措施的决定",
    "docNo": "",
    "party": "",
-   "url": "https://www.csrc.gov.cn/jilin/c103788/c7678379/content.shtml"
+   "url": "https://www.csrc.gov.cn/xinjiang/c104370/c7678842/content.shtml"
   },
   {
-   "date": "2026-12-18",
-   "channel": "监管工作",
-   "column": "辖区监管动态",
+   "date": "2026-12-21",
+   "channel": "行政监管措施",
+   "column": "监管措施",
    "tag": "警示函",
-   "title": "关于对吉林省榕槿私募基金管理有限公司采取出具警示函措施的决定",
+   "title": "关于对新疆新旅资本私募基金管理有限公司采取出具警示函措施的决定",
    "docNo": "",
    "party": "",
-   "url": "https://www.csrc.gov.cn/jilin/c103788/c7678374/content.shtml"
+   "url": "https://www.csrc.gov.cn/xinjiang/c104370/c7678840/content.shtml"
+  },
+  {
+   "date": "2026-12-21",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "警示函",
+   "title": "关于对新疆甘泉私募基金管理有限公司采取出具警示函措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/xinjiang/c104370/c7678838/content.shtml"
   },
   {
    "date": "2026-12-18",
@@ -151,6 +141,16 @@
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/shandong/c104218/c7678555/content.shtml"
+  },
+  {
+   "date": "2026-12-18",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "警示函",
+   "title": "关于对刘晓春采取出具警示函措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/shaanxi/c104628/c7678552/content.shtml"
   },
   {
    "date": "2026-12-18",
@@ -263,54 +263,54 @@
    "url": "https://www.csrc.gov.cn/qingdao/c104028/c7678458/content.shtml"
   },
   {
-   "date": "2026-12-17",
-   "channel": "监管工作",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "山东辖区举办期货经营机构2026年“护航计划”专题培训",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/shandong/c100809/c7678170/content.shtml"
-  },
-  {
-   "date": "2026-12-17",
-   "channel": "监管工作",
-   "column": "辖区监管动态",
+   "date": "2026-12-18",
+   "channel": "行政监管措施",
+   "column": "监管措施",
    "tag": "警示函",
-   "title": "关于对吉林日昇投资管理有限公司采取出具警示函措施的决定",
+   "title": "关于对延边白山国际旅行社股份有限公司及赵万春、许洁采取出具警示函措施的决定",
    "docNo": "",
    "party": "",
-   "url": "https://www.csrc.gov.cn/jilin/c103788/c7678083/content.shtml"
+   "url": "https://www.csrc.gov.cn/jilin/c103788/c7678383/content.shtml"
   },
   {
-   "date": "2026-12-17",
-   "channel": "监管工作",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "宁夏证监局组织专题培训 切实提升辖区证券期货机构反洗钱工作水平",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/ningxia/c101455/c7678078/content.shtml"
-  },
-  {
-   "date": "2026-12-17",
-   "channel": "监管工作",
-   "column": "辖区监管动态",
+   "date": "2026-12-18",
+   "channel": "行政监管措施",
+   "column": "监管措施",
    "tag": "警示函",
-   "title": "关于对吉林省创投基金管理有限公司采取出具警示函监督管理措施的决定",
+   "title": "关于对吉林省融悦股权投资基金管理有限公司采取出具警示函措施的决定",
    "docNo": "",
    "party": "",
-   "url": "https://www.csrc.gov.cn/jilin/c103788/c7678073/content.shtml"
+   "url": "https://www.csrc.gov.cn/jilin/c103788/c7678379/content.shtml"
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "警示函",
+   "title": "关于对吉林省榕槿私募基金管理有限公司采取出具警示函措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/jilin/c103788/c7678374/content.shtml"
+  },
+  {
+   "date": "2026-12-18",
    "channel": "监管工作",
    "column": "辖区监管动态",
    "tag": "监管措施",
-   "title": "陕西证监局召开辖区新闻媒体座谈会",
+   "title": "浙江证监局组织召开辖区资本市场新闻宣传工作座谈会",
    "docNo": "",
    "party": "",
-   "url": "https://www.csrc.gov.cn/shaanxi/c101303/c7677993/content.shtml"
+   "url": "https://www.csrc.gov.cn/zhejiang/c100657/c7678582/content.shtml"
+  },
+  {
+   "date": "2026-12-18",
+   "channel": "通知公告",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "厦门证监局证券期货经营机构行政许可事项审核过程公示表2026-12-18",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/xiamen/c104096/c7678455/content.shtml"
   },
   {
    "date": "2026-12-17",
@@ -546,6 +546,16 @@
    "date": "2026-12-17",
    "channel": "行政监管措施",
    "column": "监管措施",
+   "tag": "警示函",
+   "title": "关于对吉林日昇投资管理有限公司采取出具警示函措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/jilin/c103788/c7678083/content.shtml"
+  },
+  {
+   "date": "2026-12-17",
+   "channel": "行政监管措施",
+   "column": "监管措施",
    "tag": "监管措施",
    "title": "中国证券监督管理委员会广西监管局行政监管措施决定书〔2026〕16号",
    "docNo": "",
@@ -561,6 +571,16 @@
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/henan/c104282/c7678077/content.shtml"
+  },
+  {
+   "date": "2026-12-17",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "警示函",
+   "title": "关于对吉林省创投基金管理有限公司采取出具警示函监督管理措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/jilin/c103788/c7678073/content.shtml"
   },
   {
    "date": "2026-12-17",
@@ -613,6 +633,46 @@
    "url": "https://www.csrc.gov.cn/jiangsu/c103901/c7678365/content.shtml"
   },
   {
+   "date": "2026-12-17",
+   "channel": "监管工作",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "山东辖区举办期货经营机构2026年“护航计划”专题培训",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/shandong/c100809/c7678170/content.shtml"
+  },
+  {
+   "date": "2026-12-17",
+   "channel": "监管工作",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "宁夏证监局组织专题培训 切实提升辖区证券期货机构反洗钱工作水平",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/ningxia/c101455/c7678078/content.shtml"
+  },
+  {
+   "date": "2026-12-17",
+   "channel": "监管工作",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "陕西证监局召开辖区新闻媒体座谈会",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/shaanxi/c101303/c7677993/content.shtml"
+  },
+  {
+   "date": "2026-12-16",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "警示函",
+   "title": "关于对冯壮志采取出具警示函措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/shandong/c104218/c7677892/content.shtml"
+  },
+  {
    "date": "2026-12-16",
    "channel": "监管工作",
    "column": "辖区监管动态",
@@ -651,66 +711,6 @@
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/xiamen/c101757/c7677753/content.shtml"
-  },
-  {
-   "date": "2026-12-16",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "警示函",
-   "title": "关于对冯壮志采取出具警示函措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/shandong/c104218/c7677892/content.shtml"
-  },
-  {
-   "date": "2026-12-16",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "责令改正",
-   "title": "关于对烟台源创投资管理有限公司采取责令改正措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/shandong/c104218/c7677890/content.shtml"
-  },
-  {
-   "date": "2026-12-16",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "责令改正",
-   "title": "关于对福建金杨科技股份有限公司采取责令改正措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/fujian/c104066/c7678618/content.shtml"
-  },
-  {
-   "date": "2026-12-16",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "警示函",
-   "title": "关于对吴光焕采取出具警示函措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/fujian/c104066/c7678602/content.shtml"
-  },
-  {
-   "date": "2026-12-16",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "警示函",
-   "title": "关于对柳依玲采取出具警示函措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/fujian/c104066/c7678600/content.shtml"
-  },
-  {
-   "date": "2026-12-16",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "警示函",
-   "title": "关于对文治军采取出具警示函措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/sichuan/c104902/c7677795/content.shtml"
   },
   {
    "date": "2026-12-15",
@@ -4097,6 +4097,51 @@
  ],
  "media": [
   {
+   "date": "2026-12-21",
+   "media": "中国证券报·中证网",
+   "title": "全国首单央地协同担保民营科技企业科创债落地济南",
+   "url": "https://forex.eastmoney.com/a/202612213960077817.html",
+   "keyword": "首单",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-21",
+   "media": "澎湃新闻",
+   "title": "打车难不难？新规后首个早高峰四路记者实测",
+   "url": "https://finance.eastmoney.com/a/202612213960171854.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-21",
+   "media": "第一财经",
+   "title": "灵心巧手推出行业首个“灵巧操作技能开发平台Linker Studio”",
+   "url": "https://finance.eastmoney.com/a/202612213960170222.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-21",
+   "media": "21世纪经济报道",
+   "title": "遇见小面“红碗公益”首个产业助农项目落地重庆石柱",
+   "url": "https://finance.eastmoney.com/a/202612213960123067.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-21",
+   "media": "每日经济新闻",
+   "title": "泡泡玛特乐园首张年卡正式开售 售价928元 限量发售1万张",
+   "url": "https://finance.eastmoney.com/a/202612213960144350.html",
+   "keyword": "首张",
+   "topics": [],
+   "strong": false
+  },
+  {
    "date": "2026-12-20",
    "media": "第一财经",
    "title": "AI进化速递丨北京首个人工智能安全产业园开园",
@@ -5173,51 +5218,6 @@
    "keyword": "首家",
    "topics": [],
    "strong": false
-  },
-  {
-   "date": "2026-12-14",
-   "media": "每日经济新闻",
-   "title": "智动力股价较大波动背后：跨界AI液冷落地，宣布签约韩国热管理企业MHS，首批订单预计达6万套",
-   "url": "https://finance.eastmoney.com/a/202612143954951769.html",
-   "keyword": "首批",
-   "topics": [],
-   "strong": false
-  },
-  {
-   "date": "2026-12-14",
-   "media": "第一财经",
-   "title": "首批生活急需物资已发车 京东紧急驰援甘肃会宁地震灾区",
-   "url": "https://finance.eastmoney.com/a/202612143954959669.html",
-   "keyword": "首批",
-   "topics": [],
-   "strong": false
-  },
-  {
-   "date": "2026-12-14",
-   "media": "第一财经",
-   "title": "阿里巴巴首批救灾物资已发往甘肃会宁灾区",
-   "url": "https://finance.eastmoney.com/a/202612143954959785.html",
-   "keyword": "首批",
-   "topics": [],
-   "strong": false
-  },
-  {
-   "date": "2026-12-13",
-   "media": "每日经济新闻",
-   "title": "全国首个！广东前11个月外贸规模超10万亿元创新高",
-   "url": "https://finance.eastmoney.com/a/202612133954272749.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-13",
-   "media": "界面新闻",
-   "title": "我国首个国家级陆相页岩油示范区累计产油突破700万吨",
-   "url": "https://finance.eastmoney.com/a/202612133954271242.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
   }
  ],
  "review": {
