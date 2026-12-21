@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-21 15:04",
- "mediaFetchedAt": "2026-12-21 15:04",
+ "generatedAt": "2026-12-21 19:27",
+ "mediaFetchedAt": "2026-12-21 19:27",
  "mediaStale": false,
  "mediaChannels": {
-  "eastmoney": 25,
+  "eastmoney": 24,
   "papers": 1
  },
  "kpi": {
@@ -14,14 +14,44 @@
   "reitsApproved30d": 2,
   "ipoApproved30d": 4,
   "mediaTotal": 120,
-  "mediaStrong": 79,
-  "activeTotal": 227,
+  "mediaStrong": 80,
+  "activeTotal": 228,
   "successTotal": 147,
-  "cycleRecentAvg": 228,
+  "cycleRecentAvg": 229,
   "cyclePrevAvg": 246,
   "cycleVerdict": "加快 7%"
  },
  "penalty": [
+  {
+   "date": "2026-12-21",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "责令改正",
+   "title": "关于对邵学彬、刘厶维采取责令改正措施的决定〔2026〕233号",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/guangdong/c104560/c7678949/content.shtml"
+  },
+  {
+   "date": "2026-12-21",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "责令改正",
+   "title": "关于对安徽志道投资有限公司采取责令改正措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/anhui/c103990/c7678943/content.shtml"
+  },
+  {
+   "date": "2026-12-21",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "警示函",
+   "title": "关于对赵靓采取出具警示函措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/anhui/c103990/c7678939/content.shtml"
+  },
   {
    "date": "2026-12-21",
    "channel": "行政监管措施",
@@ -71,6 +101,36 @@
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/xinjiang/c104370/c7678838/content.shtml"
+  },
+  {
+   "date": "2026-12-21",
+   "channel": "监管工作",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "深入实施金融惠企政策支持广西经济高质量发展新闻发布会实录",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/guangxi/c100999/c7678962/content.shtml"
+  },
+  {
+   "date": "2026-12-21",
+   "channel": "监管工作",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "重庆局、四川局、成渝金融法院召开2026年度三方联席会议",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/sichuan/c101113/c7678954/content.shtml"
+  },
+  {
+   "date": "2026-12-21",
+   "channel": "监管工作",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "青海证券业协会联合华龙证券西宁西大街证券营业部走进西宁市中小学生社会实践教育中心开展财商启蒙教育活动",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/qinghai/c101417/c7678940/content.shtml"
   },
   {
    "date": "2026-12-18",
@@ -614,26 +674,6 @@
   },
   {
    "date": "2026-12-17",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "警示函",
-   "title": "关于对汪宇璐采取出具警示函措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/zhejiang/c103952/c7678039/content.shtml"
-  },
-  {
-   "date": "2026-12-17",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "警示函",
-   "title": "江苏证监局关于对江苏中企华中天资产评估有限公司及相关人员采取出具警示函措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/jiangsu/c103901/c7678365/content.shtml"
-  },
-  {
-   "date": "2026-12-17",
    "channel": "监管工作",
    "column": "辖区监管动态",
    "tag": "监管措施",
@@ -661,16 +701,6 @@
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/shaanxi/c101303/c7677993/content.shtml"
-  },
-  {
-   "date": "2026-12-16",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "警示函",
-   "title": "关于对冯壮志采取出具警示函措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/shandong/c104218/c7677892/content.shtml"
   },
   {
    "date": "2026-12-16",
@@ -1121,36 +1151,6 @@
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/shandong/c100809/c7675622/content.shtml"
-  },
-  {
-   "date": "2026-12-07",
-   "channel": "通知公告",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "关于大连辖区2026年律师事务所从事证券法律业务检查随机抽取结果的公告",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/dalian/c104229/c7675591/content.shtml"
-  },
-  {
-   "date": "2026-12-04",
-   "channel": "监管工作",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "北交所“走进海南省”交流培训活动在海口市成功举办",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/hainan/c101037/c7675144/content.shtml"
-  },
-  {
-   "date": "2026-12-04",
-   "channel": "监管工作",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "四川辖区证券公司作品获评省互联网辟谣优秀作品",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/sichuan/c101113/c7675131/content.shtml"
   },
   {
    "date": "2026-12-03",
@@ -4135,9 +4135,48 @@
   {
    "date": "2026-12-21",
    "media": "每日经济新闻",
+   "title": "全球首例 美国一黑猩猩安装心脏起搏器",
+   "url": "https://finance.eastmoney.com/a/202612213960235650.html",
+   "keyword": "首例",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-21",
+   "media": "证券日报",
+   "title": "兴业银行助力全市场首单源网荷储一体化算力机构间REITs落地",
+   "url": "https://bank.eastmoney.com/a/202612213960343384.html",
+   "keyword": "首单",
+   "topics": [
+    "REITs",
+    "算力/AI"
+   ],
+   "strong": true
+  },
+  {
+   "date": "2026-12-21",
+   "media": "科创板日报",
+   "title": "全球首个物理AI实体数据商店在北京亦庄启用",
+   "url": "https://finance.eastmoney.com/a/202612213960191221.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-21",
+   "media": "每日经济新闻",
    "title": "泡泡玛特乐园首张年卡正式开售 售价928元 限量发售1万张",
    "url": "https://finance.eastmoney.com/a/202612213960144350.html",
    "keyword": "首张",
+   "topics": [],
+   "strong": false
+  },
+  {
+   "date": "2026-12-21",
+   "media": "界面新闻",
+   "title": "中国汽研获批首批汽车领域国家标准实施监测点",
+   "url": "https://finance.eastmoney.com/a/202612213960350787.html",
+   "keyword": "首批",
    "topics": [],
    "strong": false
   },
@@ -5179,52 +5218,13 @@
    "keyword": "首个",
    "topics": [],
    "strong": true
-  },
-  {
-   "date": "2026-12-14",
-   "media": "证券日报",
-   "title": "飞沃装备首个混塔项目获业主及甲方联合赠旗",
-   "url": "https://finance.eastmoney.com/a/202612143954745456.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-14",
-   "media": "财联社",
-   "title": "LG电子成为首家获得全球物理AI安全认证的机器人制造商",
-   "url": "https://finance.eastmoney.com/a/202612143954640951.html",
-   "keyword": "首家",
-   "topics": [
-    "算力/AI"
-   ],
-   "strong": true
-  },
-  {
-   "date": "2026-12-14",
-   "media": "人民日报",
-   "title": "首批36项重要水利遗产名单公布",
-   "url": "http://paper.people.com.cn/rmrb/pc/content/202612/14/content_30196160.html",
-   "keyword": "首批",
-   "topics": [],
-   "strong": false,
-   "src": "党媒数字报直扫"
-  },
-  {
-   "date": "2026-12-14",
-   "media": "上海证券报·中国证券网",
-   "title": "港股异动 | 泡泡玛特盘中涨超5% 美国首家全球旗舰店即将开业",
-   "url": "https://finance.eastmoney.com/a/202612143954600181.html",
-   "keyword": "首家",
-   "topics": [],
-   "strong": false
   }
  ],
  "review": {
-  "asOf": "2026-12-20",
+  "asOf": "2026-12-21",
   "total": 4410,
   "pipelineTotal": 807,
-  "activeTotal": 227,
+  "activeTotal": 228,
   "successTotal": 147,
   "failTotal": 196,
   "stages": [
@@ -5235,7 +5235,7 @@
    },
    {
     "name": "已问询",
-    "count": 182,
+    "count": 183,
     "kind": "active"
    },
    {
@@ -5324,7 +5324,7 @@
    }
   ],
   "cycle": {
-   "recentAvg": 228,
+   "recentAvg": 229,
    "recentN": 7,
    "prevAvg": 246,
    "prevN": 21,
@@ -5388,7 +5388,7 @@
     },
     {
      "month": "26-12",
-     "avg": 210,
+     "avg": 213,
      "n": 2
     }
    ],
@@ -5419,19 +5419,19 @@
     },
     {
      "company": "广东龙行天下科技股份有限公司",
-     "days": 200,
-     "date": "2026-12-15",
+     "days": 206,
+     "date": "2026-12-21",
      "market": "沪主板"
     }
    ]
   },
   "recentApproved": [
    {
-    "date": "2026-12-15",
+    "date": "2026-12-21",
     "company": "广东龙行天下科技股份有限公司",
     "market": "沪主板",
     "industry": "皮革、毛皮、羽毛及其制品和制鞋业",
-    "days": 200
+    "days": 206
    },
    {
     "date": "2026-12-04",
@@ -5603,6 +5603,16 @@
    }
   ],
   "recentActive": [
+   {
+    "date": "2026-12-21",
+    "acceptDate": "2026-06-30",
+    "company": "上海鹰峰电子科技股份有限公司",
+    "market": "北交所",
+    "industry": "电气机械和器材制造业",
+    "state": "已问询",
+    "region": "上海市 松江区",
+    "sponsor": "国泰海通证券股份有限公司"
+   },
    {
     "date": "2026-12-20",
     "acceptDate": "2026-06-12",
@@ -5992,16 +6002,6 @@
     "state": "已问询",
     "region": "上海市 浦东新区",
     "sponsor": "东方证券股份有限公司"
-   },
-   {
-    "date": "2026-11-27",
-    "acceptDate": "2026-06-30",
-    "company": "上海维安电子股份有限公司",
-    "market": "沪主板",
-    "industry": "计算机、通信和其他电子设备制造业",
-    "state": "已问询",
-    "region": "上海",
-    "sponsor": "中信证券股份有限公司"
    }
   ]
  }
