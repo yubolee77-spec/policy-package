@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20 23:25",
+ "generatedAt": "2026-12-21 08:34",
  "month": 12,
  "hotPeriod": "12月",
- "candidateCount": 365,
+ "candidateCount": 366,
  "nodes": {
   "1-2月": {
    "status": "pass",
@@ -386,6 +386,14 @@
    "status": "hot",
    "docs": [
     {
+     "label": "2026-12-21 · 防止资本异化为创新“堵门人”（经济日报）",
+     "title": "防止资本异化为创新“堵门人”",
+     "url": "http://paper.ce.cn/pc/content/202612/21/content_343767.html",
+     "date": "2026-12-21",
+     "source": "经济日报",
+     "noise": false
+    },
+    {
      "label": "2026-12-20 · 坚守实体经济不动摇 坚持传统产业不能丢（经济日报）",
      "title": "坚守实体经济不动摇 坚持传统产业不能丢",
      "url": "http://paper.ce.cn/pc/content/202612/20/content_343731.html",
@@ -423,14 +431,6 @@
      "url": "https://www.csrc.gov.cn/csrc/c100028/c7678394/content.shtml",
      "date": "2026-12-18",
      "source": "证监会最新动态",
-     "noise": false
-    },
-    {
-     "label": "2026-12-18 · 做好投资工作的“加减乘除”（人民日报）",
-     "title": "做好投资工作的“加减乘除”",
-     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/18/content_30197481.html",
-     "date": "2026-12-18",
-     "source": "人民日报",
      "noise": false
     }
    ],
