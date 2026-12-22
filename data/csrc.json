@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-22 10:43",
- "mediaFetchedAt": "2026-12-22 10:43",
+ "generatedAt": "2026-12-22 15:04",
+ "mediaFetchedAt": "2026-12-22 15:04",
  "mediaStale": false,
  "mediaChannels": {
-  "eastmoney": 16,
+  "eastmoney": 22,
   "papers": 0
  },
  "kpi": {
@@ -14,7 +14,7 @@
   "reitsApproved30d": 2,
   "ipoApproved30d": 4,
   "mediaTotal": 120,
-  "mediaStrong": 80,
+  "mediaStrong": 79,
   "activeTotal": 229,
   "successTotal": 148,
   "cycleRecentAvg": 174,
@@ -4127,6 +4127,75 @@
   },
   {
    "date": "2026-12-22",
+   "media": "界面新闻",
+   "title": "先声药业自研卒中创新药SIM0811Ⅱ/Ⅲ期临床研究完成首例受试者给药",
+   "url": "https://finance.eastmoney.com/a/202612223961185146.html",
+   "keyword": "首例",
+   "topics": [
+    "生物医药"
+   ],
+   "strong": true
+  },
+  {
+   "date": "2026-12-22",
+   "media": "上海证券报",
+   "title": "并购重组经典回眸丨首单简易程序有哪些亮点",
+   "url": "https://finance.eastmoney.com/a/202612223961176429.html",
+   "keyword": "首单",
+   "topics": [
+    "绿色通道"
+   ],
+   "strong": true
+  },
+  {
+   "date": "2026-12-22",
+   "media": "每日经济新闻",
+   "title": "何小鹏宣布：小鹏Robotaxi，正式面向公众开放，微信下单即可打车！首单乘客是广州市政府副秘书长陈键华",
+   "url": "https://finance.eastmoney.com/a/202612223961160489.html",
+   "keyword": "首单",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-22",
+   "media": "上海证券报·中国证券网",
+   "title": "逾20亿美元 众生药业斩获创新药出海首单",
+   "url": "https://finance.eastmoney.com/a/202612223961148714.html",
+   "keyword": "首单",
+   "topics": [
+    "生物医药"
+   ],
+   "strong": true
+  },
+  {
+   "date": "2026-12-22",
+   "media": "第一财经",
+   "title": "大湾区首个变速抽蓄工程首批机组投产",
+   "url": "https://finance.eastmoney.com/a/202612223961187232.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-22",
+   "media": "澎湃新闻",
+   "title": "首个新闻出版业AI版权集体诉讼！《新闻周刊》要求OpenAI每件作品最高赔偿15万美元",
+   "url": "https://finance.eastmoney.com/a/202612223961185960.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-22",
+   "media": "21世纪经济报道",
+   "title": "港股物理AI概念集体走强，全球首个物理AI实体数据商店启用丨港股异动",
+   "url": "https://finance.eastmoney.com/a/202612223961145475.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-22",
    "media": "每日经济新闻",
    "title": "黄仁勋年终信：首批采用CPO技术的硅光产品已出货，通信ETF华夏（515050）近10日吸金5.34亿元",
    "url": "https://stock.eastmoney.com/a/202612223961113861.html",
@@ -4148,6 +4217,15 @@
    "media": "上海证券报",
    "title": "基金行业首家！头部机构在豆包工作上线MCP Apps，探索AI时代投资服务新模式",
    "url": "https://finance.eastmoney.com/a/202612223961024221.html",
+   "keyword": "首家",
+   "topics": [],
+   "strong": false
+  },
+  {
+   "date": "2026-12-22",
+   "media": "证券时报网",
+   "title": "首家！硅基流动通过中国信通院“零数据留存”权威认证",
+   "url": "https://finance.eastmoney.com/a/202612223961164288.html",
    "keyword": "首家",
    "topics": [],
    "strong": false
@@ -5143,80 +5221,6 @@
    "topics": [
     "算力/AI"
    ],
-   "strong": true
-  },
-  {
-   "date": "2026-12-15",
-   "media": "证券日报",
-   "title": "阳光保险快速响应甘肃会宁5.8级地震 特事特办快速完成首单理赔",
-   "url": "https://insurance.eastmoney.com/a/202612153955725917.html",
-   "keyword": "首单",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-15",
-   "media": "财联社",
-   "title": "诺华获得美国FDA批准Khondaya（伊纳鲁单抗），这是首个针对干燥综合征的靶向治疗药物",
-   "url": "https://finance.eastmoney.com/a/202612153955749424.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-15",
-   "media": "21世纪经济报道",
-   "title": "农批市场也能做REITs了，湖州首单如何跑通？",
-   "url": "https://bond.eastmoney.com/a/202612153955931064.html",
-   "keyword": "首单",
-   "topics": [
-    "REITs"
-   ],
-   "strong": true
-  },
-  {
-   "date": "2026-12-15",
-   "media": "上海证券报·中国证券网",
-   "title": "国内首个河口航道治理领域部级工程研究与技术创新中心揭牌成立",
-   "url": "https://finance.eastmoney.com/a/202612153956061821.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-15",
-   "media": "界面新闻",
-   "title": "洲际交易所推出全球首个中东硫磺期货合约",
-   "url": "https://finance.eastmoney.com/a/202612153956029247.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-15",
-   "media": "财联社",
-   "title": "全球首个中东硫磺期货在ICE开始交易 助力市场管理霍尔木兹海峡供应风险",
-   "url": "https://finance.eastmoney.com/a/202612153956019518.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-15",
-   "media": "中国新闻网",
-   "title": "全国首个空港口岸跨境物流综合指标发布",
-   "url": "https://finance.eastmoney.com/a/202612153956058846.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-15",
-   "media": "科创板日报",
-   "title": "国家超算互联网发布国内首个面向第五代科研范式的人机共研平台",
-   "url": "https://finance.eastmoney.com/a/202612153955997540.html",
-   "keyword": "首个",
-   "topics": [],
    "strong": true
   }
  ],
