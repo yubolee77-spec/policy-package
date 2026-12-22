@@ -1,6 +1,6 @@
 {
   "lastUpdated": "2026-12-23",
-  "fetchedAt": "2026-12-23 00:58",
+  "fetchedAt": "2026-12-23 01:45",
   "monthLabel": "2026年12月",
   "timeline": [
     {
@@ -3045,7 +3045,8 @@
       "summary": "",
       "keywords": [],
       "keySentence": "",
-      "tier": ""
+      "tier": "",
+      "summaryTried": 1
     },
     {
       "url": "http://paper.ce.cn/pc/content/202612/21/content_343767.html",

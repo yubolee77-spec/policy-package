@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23 01:05",
+ "generatedAt": "2026-12-23 01:51",
  "cards": [
   {
    "key": "policy",
@@ -16,7 +16,7 @@
    },
    "stale": false,
    "total": 94,
-   "fetchedAt": "2026-12-23 01:05",
+   "fetchedAt": "2026-12-23 01:51",
    "ageDays": 8
   },
   {
@@ -35,7 +35,7 @@
    },
    "stale": false,
    "total": 14,
-   "fetchedAt": "2026-12-23 01:05",
+   "fetchedAt": "2026-12-23 01:51",
    "ageDays": 1
   },
   {
@@ -53,8 +53,8 @@
     "source": "gov.cn 文件库"
    },
    "stale": false,
-   "total": 21,
-   "fetchedAt": "2026-12-23 01:05",
+   "total": 11,
+   "fetchedAt": "2026-12-23 01:51",
    "ageDays": 418
   },
   {
@@ -72,7 +72,7 @@
    },
    "stale": false,
    "total": 241,
-   "fetchedAt": "2026-12-23 01:05",
+   "fetchedAt": "2026-12-23 01:51",
    "ageDays": 1
   }
  ],
