@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-22 04:00",
- "mediaFetchedAt": "2026-12-22 04:00",
+ "generatedAt": "2026-12-22 10:43",
+ "mediaFetchedAt": "2026-12-22 10:43",
  "mediaStale": false,
  "mediaChannels": {
-  "eastmoney": 21,
+  "eastmoney": 16,
   "papers": 0
  },
  "kpi": {
@@ -14,14 +14,44 @@
   "reitsApproved30d": 2,
   "ipoApproved30d": 4,
   "mediaTotal": 120,
-  "mediaStrong": 79,
+  "mediaStrong": 80,
   "activeTotal": 229,
   "successTotal": 148,
-  "cycleRecentAvg": 222,
-  "cyclePrevAvg": 246,
-  "cycleVerdict": "加快 10%"
+  "cycleRecentAvg": 174,
+  "cyclePrevAvg": 260,
+  "cycleVerdict": "加快 33%"
  },
  "penalty": [
+  {
+   "date": "2026-12-22",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "监管措施",
+   "title": "行政监管措施决定书〔2026〕55号",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/hebei/c103648/c7679022/content.shtml"
+  },
+  {
+   "date": "2026-12-22",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "监管措施",
+   "title": "行政监管措施决定书〔2026〕54号",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/hebei/c103648/c7679021/content.shtml"
+  },
+  {
+   "date": "2026-12-22",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "监管措施",
+   "title": "行政监管措施决定书〔2026〕53号",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/hebei/c103648/c7679020/content.shtml"
+  },
   {
    "date": "2026-12-21",
    "channel": "行政监管措施",
@@ -641,36 +671,6 @@
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/jilin/c103788/c7678073/content.shtml"
-  },
-  {
-   "date": "2026-12-17",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "警示函",
-   "title": "关于对成都卡莱博尔信息技术股份有限公司、鲁方祥采取出具警示函措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/sichuan/c104902/c7678068/content.shtml"
-  },
-  {
-   "date": "2026-12-17",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "警示函",
-   "title": "关于对乐清市八达光电科技股份有限公司采取责令改正并对刘滨峰、杨顺云、刘云其采取出具警示函措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/zhejiang/c103952/c7678054/content.shtml"
-  },
-  {
-   "date": "2026-12-17",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "警示函",
-   "title": "关于对杭州萧山山信私募基金管理有限公司采取出具警示函措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/zhejiang/c103952/c7678041/content.shtml"
   },
   {
    "date": "2026-12-17",
@@ -4106,6 +4106,53 @@
    "strong": true
   },
   {
+   "date": "2026-12-22",
+   "media": "第一财经",
+   "title": "Kimi发布首个Flash模型",
+   "url": "https://finance.eastmoney.com/a/202612223961116720.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-22",
+   "media": "每日经济新闻",
+   "title": "魔法原子机器人年内两度换帅；全球首个物理AI实体数据商店在北京亦庄启用｜数智早参",
+   "url": "https://finance.eastmoney.com/a/202612223960626965.html",
+   "keyword": "首个",
+   "topics": [
+    "算力/AI"
+   ],
+   "strong": true
+  },
+  {
+   "date": "2026-12-22",
+   "media": "每日经济新闻",
+   "title": "黄仁勋年终信：首批采用CPO技术的硅光产品已出货，通信ETF华夏（515050）近10日吸金5.34亿元",
+   "url": "https://stock.eastmoney.com/a/202612223961113861.html",
+   "keyword": "首批",
+   "topics": [],
+   "strong": false
+  },
+  {
+   "date": "2026-12-22",
+   "media": "新华财经",
+   "title": "【环球财经】中银香港雅加达分行取得印度尼西亚与中国香港双边货币交易框架下 ACCD 资格并完成首批交易",
+   "url": "https://forex.eastmoney.com/a/202612223960710774.html",
+   "keyword": "首批",
+   "topics": [],
+   "strong": false
+  },
+  {
+   "date": "2026-12-22",
+   "media": "上海证券报",
+   "title": "基金行业首家！头部机构在豆包工作上线MCP Apps，探索AI时代投资服务新模式",
+   "url": "https://finance.eastmoney.com/a/202612223961024221.html",
+   "keyword": "首家",
+   "topics": [],
+   "strong": false
+  },
+  {
    "date": "2026-12-21",
    "media": "中国证券报·中证网",
    "title": "全国首单央地协同担保民营科技企业科创债落地济南",
@@ -5171,53 +5218,6 @@
    "keyword": "首个",
    "topics": [],
    "strong": true
-  },
-  {
-   "date": "2026-12-15",
-   "media": "上海证券报·中国证券网",
-   "title": "上海银行首批参与上海清算所外汇中央对手货币对拓展业务",
-   "url": "https://bank.eastmoney.com/a/202612153955611125.html",
-   "keyword": "首批",
-   "topics": [],
-   "strong": false
-  },
-  {
-   "date": "2026-12-15",
-   "media": "证券日报",
-   "title": "永辉超市紧急调拨首批应急物资驰援甘肃会宁",
-   "url": "https://finance.eastmoney.com/a/202612153955583827.html",
-   "keyword": "首批",
-   "topics": [],
-   "strong": false
-  },
-  {
-   "date": "2026-12-15",
-   "media": "中国新闻网",
-   "title": "天津发布首批制造业中试平台培育建设名单 29家载体集中亮相",
-   "url": "https://finance.eastmoney.com/a/202612153956050269.html",
-   "keyword": "首批",
-   "topics": [],
-   "strong": false
-  },
-  {
-   "date": "2026-12-15",
-   "media": "每日经济新闻",
-   "title": "驰援甘肃会宁，拼多多首批防寒安置物资已紧急发往灾区",
-   "url": "https://finance.eastmoney.com/a/202612153956111061.html",
-   "keyword": "首批",
-   "topics": [],
-   "strong": false
-  },
-  {
-   "date": "2026-12-14",
-   "media": "界面新闻",
-   "title": "能源早报｜中广核浙江三澳核电项目2号机组首次并网发电；国内首个抗台型海上风光同场光伏项目并网",
-   "url": "https://finance.eastmoney.com/a/202612143954441917.html",
-   "keyword": "首个",
-   "topics": [
-    "新能源"
-   ],
-   "strong": true
   }
  ],
  "review": {
@@ -5324,12 +5324,12 @@
    }
   ],
   "cycle": {
-   "recentAvg": 222,
-   "recentN": 8,
-   "prevAvg": 246,
-   "prevN": 21,
-   "deltaPct": -10,
-   "verdict": "加快 10%",
+   "recentAvg": 174,
+   "recentN": 7,
+   "prevAvg": 260,
+   "prevN": 22,
+   "deltaPct": -33,
+   "verdict": "加快 33%",
    "byMonth": [
     {
      "month": "26-01",
