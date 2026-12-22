@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22 15:06",
+ "generatedAt": "2026-12-23 01:05",
  "month": 12,
  "hotPeriod": "12月",
- "candidateCount": 367,
+ "candidateCount": 368,
  "nodes": {
   "1-2月": {
    "status": "pass",
@@ -256,18 +256,18 @@
      "noise": false
     },
     {
-     "label": "2026-08-28 · 关于印发《物流网建设实施方案》的通知（发改委最新政策文件）",
-     "title": "关于印发《物流网建设实施方案》的通知",
-     "url": "https://www.gov.cn/zhengce/zhengceku/202608/content_7079397.htm",
-     "date": "2026-08-28",
-     "source": "发改委最新政策文件",
-     "noise": false
-    },
-    {
      "label": "2026-08-27 · 跳出只看贷款增速的思维惯性（经济日报）",
      "title": "跳出只看贷款增速的思维惯性",
      "url": "http://paper.ce.cn/pc/content/202608/27/content_337890.html",
      "date": "2026-08-27",
+     "source": "经济日报",
+     "noise": false
+    },
+    {
+     "label": "2026-08-26 · 系统布局扩内需促消费（经济日报）",
+     "title": "系统布局扩内需促消费",
+     "url": "http://paper.ce.cn/pc/content/202608/26/content_337839.html",
+     "date": "2026-08-26",
      "source": "经济日报",
      "noise": false
     }
@@ -386,6 +386,30 @@
    "status": "hot",
    "docs": [
     {
+     "label": "2026-12-22 · 国家发展改革委等部门关于印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》的通知（发改委最新政策文件）",
+     "title": "国家发展改革委等部门关于印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》的通知",
+     "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7089521.htm",
+     "date": "2026-12-22",
+     "source": "发改委最新政策文件",
+     "noise": false
+    },
+    {
+     "label": "2026-12-22 · 国家发展改革委等部门关于印发《节水技术和装备指导目录》的通知（发改委最新政策文件）",
+     "title": "国家发展改革委等部门关于印发《节水技术和装备指导目录》的通知",
+     "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7089518.htm",
+     "date": "2026-12-22",
+     "source": "发改委最新政策文件",
+     "noise": false
+    },
+    {
+     "label": "2026-12-22 · 因地制宜，方得发展活水（评论员观察）（经济日报）",
+     "title": "因地制宜，方得发展活水（评论员观察）",
+     "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261222_3338698.shtml",
+     "date": "2026-12-22",
+     "source": "经济日报",
+     "noise": false
+    },
+    {
      "label": "2026-12-21 · 防止资本异化为创新“堵门人”（经济日报）",
      "title": "防止资本异化为创新“堵门人”",
      "url": "http://paper.ce.cn/pc/content/202612/21/content_343767.html",
@@ -407,30 +431,6 @@
      "url": "http://paper.ce.cn/pc/content/202612/20/content_343731.html",
      "date": "2026-12-20",
      "source": "经济日报",
-     "noise": false
-    },
-    {
-     "label": "2026-12-20 · 金观平：坚守实体经济不动摇 坚持传统产业不能丢（经济日报）",
-     "title": "金观平：坚守实体经济不动摇 坚持传统产业不能丢",
-     "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261220_3335573.shtml",
-     "date": "2026-12-20",
-     "source": "经济日报",
-     "noise": false
-    },
-    {
-     "label": "2026-12-20 · 经济日报评论员：统筹近中远期，积小胜为大胜——论学习贯彻中央经济工作会议精神（经济日报）",
-     "title": "经济日报评论员：统筹近中远期，积小胜为大胜——论学习贯彻中央经济工作会议精神",
-     "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261220_3335571.shtml",
-     "date": "2026-12-20",
-     "source": "经济日报",
-     "noise": false
-    },
-    {
-     "label": "2026-12-18 · 工业和信息化部等九部门关于印发《国家人形机器人产业标准体系建设指南（2026版）》的通知（工信部最新政策文件）",
-     "title": "工业和信息化部等九部门关于印发《国家人形机器人产业标准体系建设指南（2026版）》的通知",
-     "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7089315.htm",
-     "date": "2026-12-18",
-     "source": "工信部最新政策文件",
      "noise": false
     }
    ],
