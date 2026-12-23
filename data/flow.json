@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23 15:05",
+  "generatedAt": "2026-12-24 00:51",
   "asOf": "2026-12",
   "asOfLabel": "2026年12月",
-  "archiveTotal": 299,
-  "archiveAdded": 0,
+  "archiveTotal": 300,
+  "archiveAdded": 1,
   "channels": [
     {
       "key": "special_fund",
@@ -18,10 +18,12 @@
           "cur": {
             "key": "2026-12",
             "label": "2026年12月",
-            "n": 0,
+            "n": 1,
             "amountYi": 0.0,
             "amountCount": 0,
-            "industries": {}
+            "industries": {
+              "综合与其他": 1
+            }
           },
           "prev": {
             "key": "2026-11",
@@ -33,18 +35,18 @@
               "综合与其他": 1
             }
           },
-          "deltaPct": -100.0,
+          "deltaPct": 0.0,
           "deltaAmountPct": null
         },
         "quarter": {
           "cur": {
             "key": "2026Q4",
             "label": "2026年第4季度",
-            "n": 1,
+            "n": 2,
             "amountYi": 0.0,
             "amountCount": 0,
             "industries": {
-              "综合与其他": 1
+              "综合与其他": 2
             }
           },
           "prev": {
@@ -59,18 +61,18 @@
               "综合与其他": 1
             }
           },
-          "deltaPct": -66.7,
+          "deltaPct": -33.3,
           "deltaAmountPct": -100.0
         },
         "year": {
           "cur": {
             "key": "2026",
             "label": "2026年",
-            "n": 23,
+            "n": 24,
             "amountYi": 15100.0,
             "amountCount": 2,
             "industries": {
-              "综合与其他": 10,
+              "综合与其他": 11,
               "金融与资本": 1,
               "教科文卫": 1,
               "农业农村": 2,
@@ -98,7 +100,7 @@
               "新兴产业": 1
             }
           },
-          "deltaPct": -4.2,
+          "deltaPct": 0.0,
           "deltaAmountPct": 100.0
         }
       },
@@ -173,7 +175,7 @@
           {
             "key": "2026-12",
             "label": "2026年12月",
-            "n": 0,
+            "n": 1,
             "amountYi": 0.0
           }
         ],
@@ -199,7 +201,7 @@
           {
             "key": "2026Q4",
             "label": "2026年第4季度",
-            "n": 1,
+            "n": 2,
             "amountYi": 0.0
           }
         ],
@@ -213,7 +215,7 @@
           {
             "key": "2026",
             "label": "2026年",
-            "n": 23,
+            "n": 24,
             "amountYi": 15100.0
           }
         ]
@@ -222,20 +224,37 @@
         "month": [
           {
             "name": "综合与其他",
-            "cur": 0,
+            "cur": 1,
             "prev": 1,
-            "deltaPct": -100.0,
-            "items": [],
-            "totalItems": 0
+            "deltaPct": 0.0,
+            "items": [
+              {
+                "title": "关于印发《三峡后续工作专项资金使用管理办法》的通知",
+                "url": "https://nys.mof.gov.cn/czpjZhengCeFaBu_2_2/202612/t20261222_4007136.htm",
+                "date": "2026-12-22",
+                "org": "财政部",
+                "amountYi": null,
+                "src": "财政部官网栏目"
+              }
+            ],
+            "totalItems": 1
           }
         ],
         "quarter": [
           {
             "name": "综合与其他",
-            "cur": 1,
+            "cur": 2,
             "prev": 1,
-            "deltaPct": 0.0,
+            "deltaPct": 100.0,
             "items": [
+              {
+                "title": "关于印发《三峡后续工作专项资金使用管理办法》的通知",
+                "url": "https://nys.mof.gov.cn/czpjZhengCeFaBu_2_2/202612/t20261222_4007136.htm",
+                "date": "2026-12-22",
+                "org": "财政部",
+                "amountYi": null,
+                "src": "财政部官网栏目"
+              },
               {
                 "title": "《中央自然灾害救灾资金管理办法》修订印发",
                 "url": "https://zyhj.mof.gov.cn/zcfb/202611/t20261103_4003960.htm",
@@ -245,7 +264,7 @@
                 "src": "财政部官网栏目"
               }
             ],
-            "totalItems": 1
+            "totalItems": 2
           },
           {
             "name": "教科文卫",
@@ -267,10 +286,18 @@
         "year": [
           {
             "name": "综合与其他",
-            "cur": 10,
+            "cur": 11,
             "prev": 2,
-            "deltaPct": 400.0,
+            "deltaPct": 450.0,
             "items": [
+              {
+                "title": "关于印发《三峡后续工作专项资金使用管理办法》的通知",
+                "url": "https://nys.mof.gov.cn/czpjZhengCeFaBu_2_2/202612/t20261222_4007136.htm",
+                "date": "2026-12-22",
+                "org": "财政部",
+                "amountYi": null,
+                "src": "财政部官网栏目"
+              },
               {
                 "title": "《中央自然灾害救灾资金管理办法》修订印发",
                 "url": "https://zyhj.mof.gov.cn/zcfb/202611/t20261103_4003960.htm",
@@ -310,17 +337,9 @@
                 "org": "财政部",
                 "amountYi": null,
                 "src": "财政部官网栏目"
-              },
-              {
-                "title": "国家发改委：推动7550亿元中央预算内投资、1万亿元超长期特别国债于6月底前基本下达完毕",
-                "url": "https://www.gov.cn/zhengce/202604/content_7066128.htm",
-                "date": "2026-04-17",
-                "org": "gov.cn",
-                "amountYi": 7550.0,
-                "src": "gov.cn 政策库"
               }
             ],
-            "totalItems": 10
+            "totalItems": 11
           },
           {
             "name": "制造业升级",
@@ -2232,28 +2251,28 @@
   "movers": {
     "month": {
       "up": [],
-      "down": [
+      "down": [],
+      "flat": [
         {
           "name": "综合与其他",
-          "cur": 0,
+          "cur": 1,
           "prev": 1,
-          "delta": -1,
-          "deltaPct": -100.0,
-          "url": ""
+          "delta": 0,
+          "deltaPct": 0.0,
+          "url": "https://nys.mof.gov.cn/czpjZhengCeFaBu_2_2/202612/t20261222_4007136.htm"
         }
-      ],
-      "flat": []
+      ]
     },
     "quarter": {
       "up": [],
       "down": [
         {
-          "name": "综合与其他",
-          "cur": 1,
-          "prev": 2,
+          "name": "金融与资本",
+          "cur": 0,
+          "prev": 1,
           "delta": -1,
-          "deltaPct": -50.0,
-          "url": "https://zyhj.mof.gov.cn/zcfb/202611/t20261103_4003960.htm"
+          "deltaPct": -100.0,
+          "url": ""
         },
         {
           "name": "教科文卫",
@@ -2262,27 +2281,28 @@
           "delta": -1,
           "deltaPct": -100.0,
           "url": ""
-        },
-        {
-          "name": "金融与资本",
-          "cur": 0,
-          "prev": 1,
-          "delta": -1,
-          "deltaPct": -100.0,
-          "url": ""
         }
       ],
-      "flat": []
+      "flat": [
+        {
+          "name": "综合与其他",
+          "cur": 2,
+          "prev": 2,
+          "delta": 0,
+          "deltaPct": 0.0,
+          "url": "https://nys.mof.gov.cn/czpjZhengCeFaBu_2_2/202612/t20261222_4007136.htm"
+        }
+      ]
     },
     "year": {
       "up": [
         {
           "name": "综合与其他",
-          "cur": 15,
+          "cur": 16,
           "prev": 8,
-          "delta": 7,
-          "deltaPct": 87.5,
-          "url": "https://zyhj.mof.gov.cn/zcfb/202611/t20261103_4003960.htm"
+          "delta": 8,
+          "deltaPct": 100.0,
+          "url": "https://nys.mof.gov.cn/czpjZhengCeFaBu_2_2/202612/t20261222_4007136.htm"
         },
         {
           "name": "对外开放",
@@ -2369,25 +2389,35 @@
           "url": "https://www.gov.cn/zhengce/zhengceku/202601/content_7055567.htm"
         },
         {
-          "name": "金融与资本",
-          "cur": 1,
-          "prev": 1,
-          "delta": 0,
-          "deltaPct": 0.0,
-          "url": "https://jrs.mof.gov.cn/zhengcefabu/phjr/202609/t20260929_3998312.htm"
-        },
-        {
           "name": "交通基础设施",
           "cur": 1,
           "prev": 1,
           "delta": 0,
           "deltaPct": 0.0,
           "url": "https://www.gov.cn/zhengce/zhengceku/202601/content_7054151.htm"
+        },
+        {
+          "name": "金融与资本",
+          "cur": 1,
+          "prev": 1,
+          "delta": 0,
+          "deltaPct": 0.0,
+          "url": "https://jrs.mof.gov.cn/zhengcefabu/phjr/202609/t20260929_3998312.htm"
         }
       ]
     }
   },
   "recent": [
+    {
+      "url": "https://nys.mof.gov.cn/czpjZhengCeFaBu_2_2/202612/t20261222_4007136.htm",
+      "title": "关于印发《三峡后续工作专项资金使用管理办法》的通知",
+      "date": "2026-12-22",
+      "org": "财政部",
+      "channel": "special_fund",
+      "industry": "综合与其他",
+      "amountYi": null,
+      "src": "财政部官网栏目"
+    },
     {
       "url": "https://www.csrc.gov.cn/csrc/c105906/c7678545/content.shtml",
       "title": "关于同意江苏神州半导体科技股份有限公司首次公开发行股票注册的批复",
@@ -3577,16 +3607,6 @@
       "industry": "教科文卫",
       "amountYi": null,
       "src": "财政部官网栏目"
-    },
-    {
-      "url": "https://www.csrc.gov.cn/csrc/c101830/c7659089/content.shtml",
-      "title": "关于同意德阳天元重工股份有限公司向不特定合格投资者公开发行股票注册的批复",
-      "date": "2026-09-01",
-      "org": "证监会",
-      "channel": "capital",
-      "industry": "其他审核",
-      "amountYi": null,
-      "src": "证监会审核台账"
     }
   ],
   "note": "口径：以官方发布的资金类文件条数作为资金节奏指标（每项均附原文可核验）；标题或摘要中出现金额时抽取为亿元一并展示，未抽取到的不做估算。行业归类按国民经济行业分类门类归并。"
