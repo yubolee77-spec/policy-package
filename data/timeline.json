@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 01:51",
+ "generatedAt": "2026-12-23 09:32",
  "month": 12,
  "hotPeriod": "12月",
- "candidateCount": 368,
+ "candidateCount": 370,
  "nodes": {
   "1-2月": {
    "status": "pass",
@@ -386,6 +386,22 @@
    "status": "hot",
    "docs": [
     {
+     "label": "2026-12-23 · 用好综合优势 壮大发展胜势（经济日报）",
+     "title": "用好综合优势 壮大发展胜势",
+     "url": "http://paper.ce.cn/pc/content/202612/23/content_343866.html",
+     "date": "2026-12-23",
+     "source": "经济日报",
+     "noise": false
+    },
+    {
+     "label": "2026-12-23 · 光明网评论员：切实守护“舌尖上的安全”（经济日报）",
+     "title": "光明网评论员：切实守护“舌尖上的安全”",
+     "url": "http://www.ce.cn/xwzx/gnsz/gdxw/view/ent/202612/t20261223_3339182.shtml",
+     "date": "2026-12-23",
+     "source": "经济日报",
+     "noise": false
+    },
+    {
      "label": "2026-12-22 · 国家发展改革委等部门关于印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》的通知（发改委最新政策文件）",
      "title": "国家发展改革委等部门关于印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》的通知",
      "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7089521.htm",
@@ -414,22 +430,6 @@
      "title": "防止资本异化为创新“堵门人”",
      "url": "http://paper.ce.cn/pc/content/202612/21/content_343767.html",
      "date": "2026-12-21",
-     "source": "经济日报",
-     "noise": false
-    },
-    {
-     "label": "2026-12-21 · 冬灌与冬藏的启示（评论员观察）（经济日报）",
-     "title": "冬灌与冬藏的启示（评论员观察）",
-     "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261221_3336819.shtml",
-     "date": "2026-12-21",
-     "source": "经济日报",
-     "noise": false
-    },
-    {
-     "label": "2026-12-20 · 坚守实体经济不动摇 坚持传统产业不能丢（经济日报）",
-     "title": "坚守实体经济不动摇 坚持传统产业不能丢",
-     "url": "http://paper.ce.cn/pc/content/202612/20/content_343731.html",
-     "date": "2026-12-20",
      "source": "经济日报",
      "noise": false
     }

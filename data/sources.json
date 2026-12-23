@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23 01:51",
+ "generatedAt": "2026-12-23 09:32",
  "cards": [
   {
    "key": "policy",
@@ -16,7 +16,7 @@
    },
    "stale": false,
    "total": 94,
-   "fetchedAt": "2026-12-23 01:51",
+   "fetchedAt": "2026-12-23 09:32",
    "ageDays": 8
   },
   {
@@ -26,17 +26,17 @@
    "indexLabel": "财政部预算司·国债发行",
    "include": "国债",
    "exclude": "会见|会谈|座谈|巡视|招聘|任免|公示|考试|培训",
-   "href": "https://bgt.mof.gov.cn/zhuantilanmu/rdwyh/czyw/202612/t20261222_4007099.htm",
+   "href": "https://www.gov.cn/zhengce/202607/content_7076206.htm",
    "latest": {
-    "title": "关于2026年记账式贴现（八十四期）国债发行工作有关事宜的通知",
-    "url": "https://bgt.mof.gov.cn/zhuantilanmu/rdwyh/czyw/202612/t20261222_4007099.htm",
-    "date": "2026-12-22",
-    "source": "财政部"
+    "title": "220亿元超长期特别国债，支持老旧营运货车报废更新",
+    "url": "https://www.gov.cn/zhengce/202607/content_7076206.htm",
+    "date": "2026-07-21",
+    "source": "gov.cn 文件库"
    },
    "stale": false,
-   "total": 14,
-   "fetchedAt": "2026-12-23 01:51",
-   "ageDays": 1
+   "total": 12,
+   "fetchedAt": "2026-12-23 09:32",
+   "ageDays": 155
   },
   {
    "key": "localbond",
@@ -53,8 +53,8 @@
     "source": "gov.cn 文件库"
    },
    "stale": false,
-   "total": 11,
-   "fetchedAt": "2026-12-23 01:51",
+   "total": 21,
+   "fetchedAt": "2026-12-23 09:32",
    "ageDays": 418
   },
   {
@@ -63,17 +63,17 @@
    "indexUrl": "https://www.people.com.cn",
    "indexLabel": "people.com.cn",
    "from": "commentary",
-   "href": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261222_3338698.shtml",
+   "href": "http://paper.ce.cn/pc/content/202612/23/content_343866.html",
    "latest": {
-    "title": "因地制宜，方得发展活水（评论员观察）",
-    "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261222_3338698.shtml",
-    "date": "2026-12-22",
+    "title": "用好综合优势 壮大发展胜势",
+    "url": "http://paper.ce.cn/pc/content/202612/23/content_343866.html",
+    "date": "2026-12-23",
     "source": "经济日报"
    },
    "stale": false,
-   "total": 241,
-   "fetchedAt": "2026-12-23 01:51",
-   "ageDays": 1
+   "total": 243,
+   "fetchedAt": "2026-12-23 09:32",
+   "ageDays": 0
   }
  ],
  "stale": false,

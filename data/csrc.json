@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-23 01:46",
- "mediaFetchedAt": "2026-12-23 01:46",
+ "generatedAt": "2026-12-23 09:28",
+ "mediaFetchedAt": "2026-12-23 09:28",
  "mediaStale": false,
  "mediaChannels": {
-  "eastmoney": 17,
+  "eastmoney": 14,
   "papers": 0
  },
  "kpi": {
@@ -4117,6 +4117,24 @@
  ],
  "media": [
   {
+   "date": "2026-12-23",
+   "media": "21世纪经济报道",
+   "title": "首批主动ETF上市满月：超半数跑出超额 持仓调整分化",
+   "url": "https://finance.eastmoney.com/a/202612223961557217.html",
+   "keyword": "首批",
+   "topics": [],
+   "strong": false
+  },
+  {
+   "date": "2026-12-23",
+   "media": "证券日报",
+   "title": "首批主动ETF上市满月 半数产品实现超额收益 透明运作支撑价值成长",
+   "url": "https://finance.eastmoney.com/a/202612233961622258.html",
+   "keyword": "首批",
+   "topics": [],
+   "strong": false
+  },
+  {
    "date": "2026-12-22",
    "media": "每日经济新闻",
    "title": "福田推出商用车首个全场景NOA 2700万辆存量市场开启智驾新博弈",
@@ -5223,24 +5241,6 @@
    "media": "财联社",
    "title": "OpenAI版“贾维斯”首批体验出炉：有人惊呼太强大 也有吐槽用不起",
    "url": "https://finance.eastmoney.com/a/202612163956180734.html",
-   "keyword": "首批",
-   "topics": [],
-   "strong": false
-  },
-  {
-   "date": "2026-12-16",
-   "media": "每日经济新闻",
-   "title": "爱诗科技发布视频生成模型PixVerse V7；东方甄选首家生活店预计下月在北京开业｜未来商业早参",
-   "url": "https://finance.eastmoney.com/a/202612163956218458.html",
-   "keyword": "首家",
-   "topics": [],
-   "strong": false
-  },
-  {
-   "date": "2026-12-16",
-   "media": "上海证券报·中国证券网",
-   "title": "澳优首批捐赠物资运抵甘肃会宁地震灾区",
-   "url": "https://finance.eastmoney.com/a/202612163957136773.html",
    "keyword": "首批",
    "topics": [],
    "strong": false
