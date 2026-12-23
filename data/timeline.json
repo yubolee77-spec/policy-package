@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23 09:32",
+ "generatedAt": "2026-12-23 15:05",
  "month": 12,
  "hotPeriod": "12月",
- "candidateCount": 370,
+ "candidateCount": 371,
  "nodes": {
   "1-2月": {
    "status": "pass",
@@ -386,6 +386,14 @@
    "status": "hot",
    "docs": [
     {
+     "label": "2026-12-23 · 国家发展改革委 国家数据局关于开展数据赋能服务业扩能提质行动的通知（发改委最新政策文件）",
+     "title": "国家发展改革委 国家数据局关于开展数据赋能服务业扩能提质行动的通知",
+     "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7089558.htm",
+     "date": "2026-12-23",
+     "source": "发改委最新政策文件",
+     "noise": false
+    },
+    {
      "label": "2026-12-23 · 用好综合优势 壮大发展胜势（经济日报）",
      "title": "用好综合优势 壮大发展胜势",
      "url": "http://paper.ce.cn/pc/content/202612/23/content_343866.html",
@@ -397,6 +405,14 @@
      "label": "2026-12-23 · 光明网评论员：切实守护“舌尖上的安全”（经济日报）",
      "title": "光明网评论员：切实守护“舌尖上的安全”",
      "url": "http://www.ce.cn/xwzx/gnsz/gdxw/view/ent/202612/t20261223_3339182.shtml",
+     "date": "2026-12-23",
+     "source": "经济日报",
+     "noise": false
+    },
+    {
+     "label": "2026-12-23 · 勇于开拓“新戏路”（评论员观察）（经济日报）",
+     "title": "勇于开拓“新戏路”（评论员观察）",
+     "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261223_3339385.shtml",
      "date": "2026-12-23",
      "source": "经济日报",
      "noise": false
@@ -415,22 +431,6 @@
      "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7089518.htm",
      "date": "2026-12-22",
      "source": "发改委最新政策文件",
-     "noise": false
-    },
-    {
-     "label": "2026-12-22 · 因地制宜，方得发展活水（评论员观察）（经济日报）",
-     "title": "因地制宜，方得发展活水（评论员观察）",
-     "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261222_3338698.shtml",
-     "date": "2026-12-22",
-     "source": "经济日报",
-     "noise": false
-    },
-    {
-     "label": "2026-12-21 · 防止资本异化为创新“堵门人”（经济日报）",
-     "title": "防止资本异化为创新“堵门人”",
-     "url": "http://paper.ce.cn/pc/content/202612/21/content_343767.html",
-     "date": "2026-12-21",
-     "source": "经济日报",
      "noise": false
     }
    ],
