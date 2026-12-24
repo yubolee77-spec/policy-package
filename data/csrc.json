@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-25 00:40",
- "mediaFetchedAt": "2026-12-25 00:40",
+ "generatedAt": "2026-12-25 01:30",
+ "mediaFetchedAt": "2026-12-25 01:30",
  "mediaStale": false,
  "mediaChannels": {
-  "eastmoney": 24,
+  "eastmoney": 23,
   "papers": 0
  },
  "kpi": {
@@ -4157,6 +4157,17 @@
  ],
  "media": [
   {
+   "date": "2026-12-25",
+   "media": "每日经济新闻",
+   "title": "“个人医保云”首个全国化重要应用场景落地！国家医保局答每经：将打通跨渠道、跨机构、跨时段用药记录",
+   "url": "https://finance.eastmoney.com/a/202612253963699122.html",
+   "keyword": "首个",
+   "topics": [
+    "生物医药"
+   ],
+   "strong": true
+  },
+  {
    "date": "2026-12-24",
    "media": "财联社",
    "title": "Neuralink完成Link关键性研究首例手术",
@@ -5280,15 +5291,6 @@
    "media": "21世纪经济报道",
    "title": "深市首单！适用简易审核程序，华峰化学重组项目注册生效",
    "url": "https://finance.eastmoney.com/a/202612183959261067.html",
-   "keyword": "首单",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-18",
-   "media": "证券日报",
-   "title": "深市首单重组项目适用简易审核程序注册生效",
-   "url": "https://finance.eastmoney.com/a/202612183959247732.html",
    "keyword": "首单",
    "topics": [],
    "strong": true
