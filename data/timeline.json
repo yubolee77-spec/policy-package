@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24 01:44",
+ "generatedAt": "2026-12-24 09:37",
  "month": 12,
  "hotPeriod": "12月",
- "candidateCount": 371,
+ "candidateCount": 372,
  "nodes": {
   "1-2月": {
    "status": "pass",
@@ -386,6 +386,14 @@
    "status": "hot",
    "docs": [
     {
+     "label": "2026-12-24 · 稳住房地产市场的定盘星（经济日报）",
+     "title": "稳住房地产市场的定盘星",
+     "url": "http://paper.ce.cn/pc/content/202612/24/content_343920.html",
+     "date": "2026-12-24",
+     "source": "经济日报",
+     "noise": false
+    },
+    {
      "label": "2026-12-23 · 国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复（国务院最新政策文件）",
      "title": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
      "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7089569.htm",
@@ -402,6 +410,14 @@
      "noise": false
     },
     {
+     "label": "2026-12-23 · 2026年12月中旬流通领域重要生产资料市场价格变动情况（国家统计局最新数据发布）",
+     "title": "2026年12月中旬流通领域重要生产资料市场价格变动情况",
+     "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261223_1966146.html",
+     "date": "2026-12-23",
+     "source": "国家统计局最新数据发布",
+     "noise": false
+    },
+    {
      "label": "2026-12-23 · 用好综合优势 壮大发展胜势（经济日报）",
      "title": "用好综合优势 壮大发展胜势",
      "url": "http://paper.ce.cn/pc/content/202612/23/content_343866.html",
@@ -415,22 +431,6 @@
      "url": "http://www.ce.cn/xwzx/gnsz/gdxw/view/ent/202612/t20261223_3339182.shtml",
      "date": "2026-12-23",
      "source": "经济日报",
-     "noise": false
-    },
-    {
-     "label": "2026-12-23 · 勇于开拓“新戏路”（评论员观察）（经济日报）",
-     "title": "勇于开拓“新戏路”（评论员观察）",
-     "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261223_3339385.shtml",
-     "date": "2026-12-23",
-     "source": "经济日报",
-     "noise": false
-    },
-    {
-     "label": "2026-12-22 · 国家发展改革委等部门关于印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》的通知（发改委最新政策文件）",
-     "title": "国家发展改革委等部门关于印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》的通知",
-     "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7089521.htm",
-     "date": "2026-12-22",
-     "source": "发改委最新政策文件",
      "noise": false
     }
    ],

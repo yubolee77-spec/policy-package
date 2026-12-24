@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-24 01:40",
- "mediaFetchedAt": "2026-12-24 01:40",
+ "generatedAt": "2026-12-24 09:32",
+ "mediaFetchedAt": "2026-12-24 09:32",
  "mediaStale": false,
  "mediaChannels": {
-  "eastmoney": 20,
+  "eastmoney": 15,
   "papers": 0
  },
  "kpi": {
@@ -16,12 +16,52 @@
   "mediaTotal": 120,
   "mediaStrong": 86,
   "activeTotal": 236,
-  "successTotal": 148,
+  "successTotal": 146,
   "cycleRecentAvg": 175,
-  "cyclePrevAvg": 260,
+  "cyclePrevAvg": 262,
   "cycleVerdict": "加快 33%"
  },
  "penalty": [
+  {
+   "date": "2026-12-24",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "警示函",
+   "title": "关于对普邦园林、涂善忠、涂文哲采取出具警示函措施的决定〔2026〕234号",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/guangdong/c104560/c7679575/content.shtml"
+  },
+  {
+   "date": "2026-12-24",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "监管措施",
+   "title": "行政监管措施决定书〔2026〕57号",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/hebei/c103648/c7679574/content.shtml"
+  },
+  {
+   "date": "2026-12-24",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "监管措施",
+   "title": "行政监管措施决定书〔2026〕56号",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/hebei/c103648/c7679573/content.shtml"
+  },
+  {
+   "date": "2026-12-24",
+   "channel": "监管工作",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "关于谨防冒用中央汇金投资有限公司名义进行诈骗的通报",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/jilin/c106433/c7679571/content.shtml"
+  },
   {
    "date": "2026-12-23",
    "channel": "行政监管措施",
@@ -97,17 +137,7 @@
    "channel": "行政监管措施",
    "column": "监管措施",
    "tag": "警示函",
-   "title": "关于对普邦园林、涂善忠、涂文哲采取出具警示函措施的决定[2026]234号",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/guangdong/c104560/c7679412/content.shtml"
-  },
-  {
-   "date": "2026-12-23",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "警示函",
-   "title": "关于对中京电子、杨林等采取出具警示函措施的决定[2026]232号",
+   "title": "关于对中京电子、杨林等采取出具警示函措施的决定〔2026〕232号",
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/guangdong/c104560/c7679409/content.shtml"
@@ -117,7 +147,7 @@
    "channel": "行政监管措施",
    "column": "监管措施",
    "tag": "警示函",
-   "title": "关于对通宇通讯、吴中林、时桂清、黄华采取出具警示函措施的决定[2026]231号",
+   "title": "关于对通宇通讯、吴中林、时桂清、黄华采取出具警示函措施的决定〔2026〕231号",
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/guangdong/c104560/c7679407/content.shtml"
@@ -664,26 +694,6 @@
   },
   {
    "date": "2026-12-18",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "警示函",
-   "title": "关于对王杭采取出具警示函措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/zhejiang/c103952/c7678460/content.shtml"
-  },
-  {
-   "date": "2026-12-18",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "警示函",
-   "title": "关于对青岛星荣宸私募基金管理有限公司采取出具警示函措施的决定",
-   "docNo": "〔2026〕44号",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/qingdao/c104028/c7678458/content.shtml"
-  },
-  {
-   "date": "2026-12-18",
    "channel": "监管工作",
    "column": "辖区监管动态",
    "tag": "监管措施",
@@ -1191,16 +1201,6 @@
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/sichuan/c101113/c7675713/content.shtml"
-  },
-  {
-   "date": "2026-12-07",
-   "channel": "通知公告",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "青岛市地方金融管理局中国证券监督管理委员会青岛监管局关于公示辖内未在中国证券投资基金业协会登记或备案机构名单（第四批）的公告",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/qingdao/c104020/c7675699/content.shtml"
   },
   {
    "date": "2026-12-03",
@@ -4147,6 +4147,36 @@
  ],
  "media": [
   {
+   "date": "2026-12-24",
+   "media": "财联社",
+   "title": "Neuralink完成Link关键性研究首例手术",
+   "url": "https://finance.eastmoney.com/a/202612243962698668.html",
+   "keyword": "首例",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-24",
+   "media": "财联社",
+   "title": "无锡首个华为昇腾950DT算力集群上线 本土训练与推理需求有望爆发",
+   "url": "https://finance.eastmoney.com/a/202612243962938384.html",
+   "keyword": "首个",
+   "topics": [
+    "算力/AI",
+    "集成电路"
+   ],
+   "strong": true
+  },
+  {
+   "date": "2026-12-24",
+   "media": "经济日报",
+   "title": "民航首个“一网统管”平台试点落地海南—— 探索智慧机场建设新路径",
+   "url": "https://finance.eastmoney.com/a/202612243962701180.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
    "date": "2026-12-23",
    "media": "财联社",
    "title": "马斯克称Neuralink研发的视觉脑机接口已准备好进行首例人体植入",
@@ -5249,41 +5279,14 @@
    "keyword": "首个",
    "topics": [],
    "strong": true
-  },
-  {
-   "date": "2026-12-17",
-   "media": "界面新闻",
-   "title": "中国批准全球首个乙肝纤维化新药",
-   "url": "https://finance.eastmoney.com/a/202612173957950567.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-17",
-   "media": "上海证券报·中国证券网",
-   "title": "百利天恒：“T-Bren”III期临床试验完成首例受试者给药",
-   "url": "https://finance.eastmoney.com/a/202612173958085955.html",
-   "keyword": "首例",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-17",
-   "media": "证券时报网",
-   "title": "中国金融债券面向全球投资者直投发行首单顺利落地",
-   "url": "https://bond.eastmoney.com/a/202612173958119754.html",
-   "keyword": "首单",
-   "topics": [],
-   "strong": true
   }
  ],
  "review": {
   "asOf": "2026-12-23",
   "total": 4413,
-  "pipelineTotal": 810,
+  "pipelineTotal": 808,
   "activeTotal": 236,
-  "successTotal": 148,
+  "successTotal": 146,
   "failTotal": 196,
   "stages": [
    {
@@ -5308,7 +5311,7 @@
    },
    {
     "name": "注册生效",
-    "count": 148,
+    "count": 146,
     "kind": "success"
    },
    {
@@ -5328,7 +5331,7 @@
    },
    {
     "name": "科创板",
-    "count": 123
+    "count": 121
    },
    {
     "name": "沪主板",
@@ -5354,7 +5357,7 @@
    },
    {
     "name": "电气机械和器材制造业",
-    "count": 65
+    "count": 64
    },
    {
     "name": "通用设备制造业",
@@ -5384,8 +5387,8 @@
   "cycle": {
    "recentAvg": 175,
    "recentN": 7,
-   "prevAvg": 260,
-   "prevN": 22,
+   "prevAvg": 262,
+   "prevN": 21,
    "deltaPct": -33,
    "verdict": "加快 33%",
    "byMonth": [

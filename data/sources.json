@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24 01:44",
+ "generatedAt": "2026-12-24 09:37",
  "cards": [
   {
    "key": "policy",
@@ -16,7 +16,7 @@
    },
    "stale": false,
    "total": 94,
-   "fetchedAt": "2026-12-24 01:44",
+   "fetchedAt": "2026-12-24 09:37",
    "ageDays": 1
   },
   {
@@ -35,7 +35,7 @@
    },
    "stale": false,
    "total": 14,
-   "fetchedAt": "2026-12-24 01:44",
+   "fetchedAt": "2026-12-24 09:37",
    "ageDays": 2
   },
   {
@@ -54,7 +54,7 @@
    },
    "stale": false,
    "total": 21,
-   "fetchedAt": "2026-12-24 01:44",
+   "fetchedAt": "2026-12-24 09:37",
    "ageDays": 419
   },
   {
@@ -63,17 +63,17 @@
    "indexUrl": "https://www.people.com.cn",
    "indexLabel": "people.com.cn",
    "from": "commentary",
-   "href": "http://paper.ce.cn/pc/content/202612/23/content_343866.html",
+   "href": "http://paper.ce.cn/pc/content/202612/24/content_343920.html",
    "latest": {
-    "title": "用好综合优势 壮大发展胜势",
-    "url": "http://paper.ce.cn/pc/content/202612/23/content_343866.html",
-    "date": "2026-12-23",
+    "title": "稳住房地产市场的定盘星",
+    "url": "http://paper.ce.cn/pc/content/202612/24/content_343920.html",
+    "date": "2026-12-24",
     "source": "经济日报"
    },
    "stale": false,
-   "total": 244,
-   "fetchedAt": "2026-12-24 01:44",
-   "ageDays": 1
+   "total": 245,
+   "fetchedAt": "2026-12-24 09:37",
+   "ageDays": 0
   }
  ],
  "stale": false,
