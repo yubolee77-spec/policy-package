@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24 15:22",
+ "generatedAt": "2026-12-25 00:44",
  "month": 12,
  "hotPeriod": "12月",
  "candidateCount": 372,
@@ -386,6 +386,14 @@
    "status": "hot",
    "docs": [
     {
+     "label": "2026-12-24 · 关于深入贯彻民营经济促进法实施“法治护航民营经济”行动若干重点举措的通知（发改委最新政策文件）",
+     "title": "关于深入贯彻民营经济促进法实施“法治护航民营经济”行动若干重点举措的通知",
+     "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7089668.htm",
+     "date": "2026-12-24",
+     "source": "发改委最新政策文件",
+     "noise": false
+    },
+    {
      "label": "2026-12-24 · 稳住房地产市场的定盘星（经济日报）",
      "title": "稳住房地产市场的定盘星",
      "url": "http://paper.ce.cn/pc/content/202612/24/content_343920.html",
@@ -421,14 +429,6 @@
      "label": "2026-12-23 · 用好综合优势 壮大发展胜势（经济日报）",
      "title": "用好综合优势 壮大发展胜势",
      "url": "http://paper.ce.cn/pc/content/202612/23/content_343866.html",
-     "date": "2026-12-23",
-     "source": "经济日报",
-     "noise": false
-    },
-    {
-     "label": "2026-12-23 · 光明网评论员：切实守护“舌尖上的安全”（经济日报）",
-     "title": "光明网评论员：切实守护“舌尖上的安全”",
-     "url": "http://www.ce.cn/xwzx/gnsz/gdxw/view/ent/202612/t20261223_3339182.shtml",
      "date": "2026-12-23",
      "source": "经济日报",
      "noise": false
