@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-25 15:08",
+  "generatedAt": "2026-12-26 00:49",
   "asOf": "2026-12",
   "asOfLabel": "2026年12月",
-  "archiveTotal": 308,
-  "archiveAdded": 8,
+  "archiveTotal": 310,
+  "archiveAdded": 2,
   "channels": [
     {
       "key": "special_fund",
@@ -1260,13 +1260,13 @@
           "cur": {
             "key": "2026-12",
             "label": "2026年12月",
-            "n": 12,
+            "n": 14,
             "amountYi": 0.0,
             "amountCount": 0,
             "industries": {
-              "首发上市（IPO）": 3,
+              "首发上市（IPO）": 4,
               "机构资格": 2,
-              "其他审核": 2,
+              "其他审核": 3,
               "REITs 注册": 2,
               "再融资": 3
             }
@@ -1285,20 +1285,20 @@
               "REITs 注册": 5
             }
           },
-          "deltaPct": -65.7,
+          "deltaPct": -60.0,
           "deltaAmountPct": null
         },
         "quarter": {
           "cur": {
             "key": "2026Q4",
             "label": "2026年第4季度",
-            "n": 82,
+            "n": 84,
             "amountYi": 0.0,
             "amountCount": 0,
             "industries": {
-              "首发上市（IPO）": 8,
+              "首发上市（IPO）": 9,
               "机构资格": 27,
-              "其他审核": 20,
+              "其他审核": 21,
               "REITs 注册": 7,
               "再融资": 20
             }
@@ -1318,20 +1318,20 @@
               "并购重组": 2
             }
           },
-          "deltaPct": -11.8,
+          "deltaPct": -9.7,
           "deltaAmountPct": null
         },
         "year": {
           "cur": {
             "key": "2026",
             "label": "2026年",
-            "n": 192,
+            "n": 194,
             "amountYi": 0.0,
             "amountCount": 0,
             "industries": {
-              "首发上市（IPO）": 20,
+              "首发上市（IPO）": 21,
               "机构资格": 58,
-              "其他审核": 56,
+              "其他审核": 57,
               "REITs 注册": 21,
               "再融资": 32,
               "并购重组": 5
@@ -1350,7 +1350,7 @@
               "并购重组": 3
             }
           },
-          "deltaPct": 519.4,
+          "deltaPct": 525.8,
           "deltaAmountPct": null
         }
       },
@@ -1425,7 +1425,7 @@
           {
             "key": "2026-12",
             "label": "2026年12月",
-            "n": 12,
+            "n": 14,
             "amountYi": 0.0
           }
         ],
@@ -1451,7 +1451,7 @@
           {
             "key": "2026Q4",
             "label": "2026年第4季度",
-            "n": 82,
+            "n": 84,
             "amountYi": 0.0
           }
         ],
@@ -1465,13 +1465,87 @@
           {
             "key": "2026",
             "label": "2026年",
-            "n": 192,
+            "n": 194,
             "amountYi": 0.0
           }
         ]
       },
       "industries": {
         "month": [
+          {
+            "name": "首发上市（IPO）",
+            "cur": 4,
+            "prev": 2,
+            "deltaPct": 100.0,
+            "items": [
+              {
+                "title": "关于同意深圳市华普微电子股份有限公司首次公开发行股票注册的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c105917/c7680103/content.shtml",
+                "date": "2026-12-25",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              },
+              {
+                "title": "关于同意江苏神州半导体科技股份有限公司首次公开发行股票注册的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c105906/c7678545/content.shtml",
+                "date": "2026-12-18",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              },
+              {
+                "title": "关于同意广东龙行天下科技股份有限公司首次公开发行股票注册的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c106385/c7676867/content.shtml",
+                "date": "2026-12-11",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              },
+              {
+                "title": "关于同意广东微容电子科技股份有限公司首次公开发行股票注册的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c105917/c7675191/content.shtml",
+                "date": "2026-12-04",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              }
+            ],
+            "totalItems": 4
+          },
+          {
+            "name": "其他审核",
+            "cur": 3,
+            "prev": 8,
+            "deltaPct": -62.5,
+            "items": [
+              {
+                "title": "国家外汇管理局关于进一步优化跨境投融资便利化政策有关事宜的通知",
+                "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7088945.htm",
+                "date": "2026-12-15",
+                "org": "国家外汇管理局",
+                "amountYi": null,
+                "src": "gov.cn 政策库"
+              },
+              {
+                "title": "关于同意汉盛（上海）海洋装备技术股份有限公司向不特定合格投资者公开发行股票注册的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c101830/c7680204/content.shtml",
+                "date": "2026-12-15",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              },
+              {
+                "title": "关于同意芜湖三联锻造股份有限公司向不特定对象发行可转换公司债券注册的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c106386/c7676735/content.shtml",
+                "date": "2026-12-04",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              }
+            ],
+            "totalItems": 3
+          },
           {
             "name": "再融资",
             "cur": 3,
@@ -1506,39 +1580,6 @@
             "totalItems": 3
           },
           {
-            "name": "首发上市（IPO）",
-            "cur": 3,
-            "prev": 2,
-            "deltaPct": 50.0,
-            "items": [
-              {
-                "title": "关于同意江苏神州半导体科技股份有限公司首次公开发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c105906/c7678545/content.shtml",
-                "date": "2026-12-18",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意广东龙行天下科技股份有限公司首次公开发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c106385/c7676867/content.shtml",
-                "date": "2026-12-11",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意广东微容电子科技股份有限公司首次公开发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c105917/c7675191/content.shtml",
-                "date": "2026-12-04",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              }
-            ],
-            "totalItems": 3
-          },
-          {
             "name": "REITs 注册",
             "cur": 2,
             "prev": 5,
@@ -1556,31 +1597,6 @@
                 "title": "关于准予嘉实京东仓储物流封闭式基础设施证券投资基金变更注册的批复",
                 "url": "https://www.csrc.gov.cn/csrc/c101895/c7676841/content.shtml",
                 "date": "2026-12-11",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              }
-            ],
-            "totalItems": 2
-          },
-          {
-            "name": "其他审核",
-            "cur": 2,
-            "prev": 8,
-            "deltaPct": -75.0,
-            "items": [
-              {
-                "title": "国家外汇管理局关于进一步优化跨境投融资便利化政策有关事宜的通知",
-                "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7088945.htm",
-                "date": "2026-12-15",
-                "org": "国家外汇管理局",
-                "amountYi": null,
-                "src": "gov.cn 政策库"
-              },
-              {
-                "title": "关于同意芜湖三联锻造股份有限公司向不特定对象发行可转换公司债券注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c106386/c7676735/content.shtml",
-                "date": "2026-12-04",
                 "org": "证监会",
                 "amountYi": null,
                 "src": "证监会审核台账"
@@ -1674,9 +1690,9 @@
           },
           {
             "name": "其他审核",
-            "cur": 20,
+            "cur": 21,
             "prev": 22,
-            "deltaPct": -9.1,
+            "deltaPct": -4.5,
             "items": [
               {
                 "title": "国家外汇管理局关于进一步优化跨境投融资便利化政策有关事宜的通知",
@@ -1685,6 +1701,14 @@
                 "org": "国家外汇管理局",
                 "amountYi": null,
                 "src": "gov.cn 政策库"
+              },
+              {
+                "title": "关于同意汉盛（上海）海洋装备技术股份有限公司向不特定合格投资者公开发行股票注册的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c101830/c7680204/content.shtml",
+                "date": "2026-12-15",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
               },
               {
                 "title": "关于同意芜湖三联锻造股份有限公司向不特定对象发行可转换公司债券注册的批复",
@@ -1717,17 +1741,9 @@
                 "org": "发改委",
                 "amountYi": null,
                 "src": "gov.cn 政策库"
-              },
-              {
-                "title": "关于同意浙江金道科技股份有限公司向不特定对象发行可转换公司债券注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c105922/c7672022/content.shtml",
-                "date": "2026-11-20",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
               }
             ],
-            "totalItems": 20
+            "totalItems": 21
           },
           {
             "name": "再融资",
@@ -1788,10 +1804,18 @@
           },
           {
             "name": "首发上市（IPO）",
-            "cur": 8,
+            "cur": 9,
             "prev": 12,
-            "deltaPct": -33.3,
+            "deltaPct": -25.0,
             "items": [
+              {
+                "title": "关于同意深圳市华普微电子股份有限公司首次公开发行股票注册的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c105917/c7680103/content.shtml",
+                "date": "2026-12-25",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              },
               {
                 "title": "关于同意江苏神州半导体科技股份有限公司首次公开发行股票注册的批复",
                 "url": "https://www.csrc.gov.cn/csrc/c105906/c7678545/content.shtml",
@@ -1831,17 +1855,9 @@
                 "org": "证监会",
                 "amountYi": null,
                 "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意上海季丰电子股份有限公司首次公开发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c105917/c7667586/content.shtml",
-                "date": "2026-10-30",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
               }
             ],
-            "totalItems": 8
+            "totalItems": 9
           },
           {
             "name": "REITs 注册",
@@ -1969,9 +1985,9 @@
           },
           {
             "name": "其他审核",
-            "cur": 56,
+            "cur": 57,
             "prev": 23,
-            "deltaPct": 143.5,
+            "deltaPct": 147.8,
             "items": [
               {
                 "title": "国家外汇管理局关于进一步优化跨境投融资便利化政策有关事宜的通知",
@@ -1980,6 +1996,14 @@
                 "org": "国家外汇管理局",
                 "amountYi": null,
                 "src": "gov.cn 政策库"
+              },
+              {
+                "title": "关于同意汉盛（上海）海洋装备技术股份有限公司向不特定合格投资者公开发行股票注册的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c101830/c7680204/content.shtml",
+                "date": "2026-12-15",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
               },
               {
                 "title": "关于同意芜湖三联锻造股份有限公司向不特定对象发行可转换公司债券注册的批复",
@@ -2012,17 +2036,9 @@
                 "org": "发改委",
                 "amountYi": null,
                 "src": "gov.cn 政策库"
-              },
-              {
-                "title": "关于同意浙江金道科技股份有限公司向不特定对象发行可转换公司债券注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c105922/c7672022/content.shtml",
-                "date": "2026-11-20",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
               }
             ],
-            "totalItems": 56
+            "totalItems": 57
           },
           {
             "name": "再融资",
@@ -2140,10 +2156,18 @@
           },
           {
             "name": "首发上市（IPO）",
-            "cur": 20,
+            "cur": 21,
             "prev": 0,
             "deltaPct": 100.0,
             "items": [
+              {
+                "title": "关于同意深圳市华普微电子股份有限公司首次公开发行股票注册的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c105917/c7680103/content.shtml",
+                "date": "2026-12-25",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              },
               {
                 "title": "关于同意江苏神州半导体科技股份有限公司首次公开发行股票注册的批复",
                 "url": "https://www.csrc.gov.cn/csrc/c105906/c7678545/content.shtml",
@@ -2183,17 +2207,9 @@
                 "org": "证监会",
                 "amountYi": null,
                 "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意上海季丰电子股份有限公司首次公开发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c105917/c7667586/content.shtml",
-                "date": "2026-10-30",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
               }
             ],
-            "totalItems": 20
+            "totalItems": 21
           },
           {
             "name": "并购重组",
@@ -2409,6 +2425,16 @@
   },
   "recent": [
     {
+      "url": "https://www.csrc.gov.cn/csrc/c105917/c7680103/content.shtml",
+      "title": "关于同意深圳市华普微电子股份有限公司首次公开发行股票注册的批复",
+      "date": "2026-12-25",
+      "org": "证监会",
+      "channel": "capital",
+      "industry": "首发上市（IPO）",
+      "amountYi": null,
+      "src": "证监会审核台账"
+    },
+    {
       "url": "https://nys.mof.gov.cn/czpjZhengCeFaBu_2_2/202612/t20261222_4007136.htm",
       "title": "关于印发《三峡后续工作专项资金使用管理办法》的通知",
       "date": "2026-12-22",
@@ -2447,6 +2473,16 @@
       "industry": "其他审核",
       "amountYi": null,
       "src": "gov.cn 政策库"
+    },
+    {
+      "url": "https://www.csrc.gov.cn/csrc/c101830/c7680204/content.shtml",
+      "title": "关于同意汉盛（上海）海洋装备技术股份有限公司向不特定合格投资者公开发行股票注册的批复",
+      "date": "2026-12-15",
+      "org": "证监会",
+      "channel": "capital",
+      "industry": "其他审核",
+      "amountYi": null,
+      "src": "证监会审核台账"
     },
     {
       "url": "https://www.csrc.gov.cn/csrc/c106385/c7676867/content.shtml",
@@ -3585,26 +3621,6 @@
       "org": "证监会",
       "channel": "capital",
       "industry": "再融资",
-      "amountYi": null,
-      "src": "证监会审核台账"
-    },
-    {
-      "url": "https://www.csrc.gov.cn/csrc/c101885/c7665263/content.shtml",
-      "title": "关于核准东方资本管理有限公司合格境外投资者资格的批复",
-      "date": "2026-09-07",
-      "org": "证监会",
-      "channel": "capital",
-      "industry": "机构资格",
-      "amountYi": null,
-      "src": "证监会审核台账"
-    },
-    {
-      "url": "https://www.csrc.gov.cn/csrc/c105906/c7656724/content.shtml",
-      "title": "关于同意广东钶锐锶数控技术股份有限公司首次公开发行股票注册的批复",
-      "date": "2026-09-04",
-      "org": "证监会",
-      "channel": "capital",
-      "industry": "首发上市（IPO）",
       "amountYi": null,
       "src": "证监会审核台账"
     }
