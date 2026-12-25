@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-25 09:27",
- "mediaFetchedAt": "2026-12-25 09:27",
+ "generatedAt": "2026-12-25 15:05",
+ "mediaFetchedAt": "2026-12-25 15:05",
  "mediaStale": false,
  "mediaChannels": {
-  "eastmoney": 18,
+  "eastmoney": 15,
   "papers": 0
  },
  "kpi": {
@@ -14,7 +14,7 @@
   "reitsApproved30d": 2,
   "ipoApproved30d": 3,
   "mediaTotal": 120,
-  "mediaStrong": 80,
+  "mediaStrong": 78,
   "activeTotal": 241,
   "successTotal": 146,
   "cycleRecentAvg": 175,
@@ -22,6 +22,56 @@
   "cycleVerdict": "加快 33%"
  },
  "penalty": [
+  {
+   "date": "2026-12-25",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "责令改正",
+   "title": "关于对新疆百奥维达天池股权投资管理有限合伙企业采取责令改正措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/xinjiang/c104370/c7679910/content.shtml"
+  },
+  {
+   "date": "2026-12-25",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "警示函",
+   "title": "关于对石河子市汇智平天股权投资管理有限公司采取出具警示函措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/xinjiang/c104370/c7679902/content.shtml"
+  },
+  {
+   "date": "2026-12-25",
+   "channel": "通知公告",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "厦门证监局证券期货经营机构行政许可事项审核过程公示表2026-12-25",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/xiamen/c104096/c7679697/content.shtml"
+  },
+  {
+   "date": "2026-12-25",
+   "channel": "通知公告",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "西藏证监局2026年债券发行人“双随机”现场检查名单公示",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/xizang/c104704/c7679847/content.shtml"
+  },
+  {
+   "date": "2026-12-25",
+   "channel": "通知公告",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "西藏证监局2026年上市公司、审计评估机构执业项目“双随机”现场检查对象名单公示",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/xizang/c104704/c7679845/content.shtml"
+  },
   {
    "date": "2026-12-24",
    "channel": "行政监管措施",
@@ -654,26 +704,6 @@
   },
   {
    "date": "2026-12-21",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "警示函",
-   "title": "关于对新疆新旅资本私募基金管理有限公司采取出具警示函措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/xinjiang/c104370/c7678840/content.shtml"
-  },
-  {
-   "date": "2026-12-21",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "警示函",
-   "title": "关于对新疆甘泉私募基金管理有限公司采取出具警示函措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/xinjiang/c104370/c7678838/content.shtml"
-  },
-  {
-   "date": "2026-12-21",
    "channel": "监管工作",
    "column": "辖区监管动态",
    "tag": "监管措施",
@@ -751,6 +781,16 @@
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/jilin/c103788/c7678383/content.shtml"
+  },
+  {
+   "date": "2026-12-18",
+   "channel": "通知公告",
+   "column": "辖区监管动态",
+   "tag": "警示函",
+   "title": "关于对上海东洲资产评估有限公司及张静静、刘皓洁采取出具警示函措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/shaanxi/c104628/c7679840/content.shtml"
   },
   {
    "date": "2026-12-18",
@@ -1171,46 +1211,6 @@
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/shanxi/c100391/c7675983/content.shtml"
-  },
-  {
-   "date": "2026-12-08",
-   "channel": "通知公告",
-   "column": "辖区监管动态",
-   "tag": "责令改正",
-   "title": "关于对西安佰山私募基金管理有限公司采取责令改正措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/shaanxi/c104628/c7676759/content.shtml"
-  },
-  {
-   "date": "2026-12-08",
-   "channel": "监管工作",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "上海辖区证券期货市场概况（2026年11月）",
-   "docNo": "",
-   "party": "2026年11月",
-   "url": "https://www.csrc.gov.cn/shanghai/c100581/c7675967/content.shtml"
-  },
-  {
-   "date": "2026-12-08",
-   "channel": "监管工作",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "大连辖区2026年11月份数据统计",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/dalian/c101569/c7675900/content.shtml"
-  },
-  {
-   "date": "2026-12-07",
-   "channel": "监管工作",
-   "column": "辖区监管动态",
-   "tag": "警示函",
-   "title": "关于对吉林省永熙投资管理有限公司采取出具警示函监督管理措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/jilin/c103788/c7675749/content.shtml"
   },
   {
    "date": "2026-12-03",
@@ -2625,6 +2625,26 @@
    "url": "https://www.csrc.gov.cn/csrc/c101846/c7675189/content.shtml"
   },
   {
+   "date": "2026-11-30",
+   "channel": "结果公示",
+   "column": "结果公示",
+   "tag": "境外投资者资格",
+   "title": "关于核准贝福瑞斯特资本有限公司合格境外投资者资格的批复",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/csrc/c101885/c7679895/content.shtml"
+  },
+  {
+   "date": "2026-11-25",
+   "channel": "结果公示",
+   "column": "结果公示",
+   "tag": "境外投资者资格",
+   "title": "关于核准方特资本有限公司合格境外投资者资格的批复",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/csrc/c101885/c7679893/content.shtml"
+  },
+  {
    "date": "2026-11-24",
    "channel": "结果公示",
    "column": "结果公示",
@@ -2633,6 +2653,16 @@
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/csrc/c101830/c7678685/content.shtml"
+  },
+  {
+   "date": "2026-11-24",
+   "channel": "结果公示",
+   "column": "结果公示",
+   "tag": "境外投资者资格",
+   "title": "关于核准最初选择新加坡私人有限公司合格境外投资者资格的批复",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/csrc/c101885/c7679891/content.shtml"
   },
   {
    "date": "2026-11-20",
@@ -2686,6 +2716,16 @@
   },
   {
    "date": "2026-11-20",
+   "channel": "结果公示",
+   "column": "结果公示",
+   "tag": "境外投资者资格",
+   "title": "关于核准兴泰贸易有限公司合格境外投资者资格的批复",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/csrc/c101885/c7679867/content.shtml"
+  },
+  {
+   "date": "2026-11-20",
    "channel": "许可审核进度",
    "column": "许可审核进度",
    "tag": "审核进度公示",
@@ -2735,6 +2775,16 @@
    "url": "https://www.csrc.gov.cn/csrc/c106385/c7670733/content.shtml"
   },
   {
+   "date": "2026-11-12",
+   "channel": "结果公示",
+   "column": "结果公示",
+   "tag": "境外投资者资格",
+   "title": "关于核准励嘉资本私人有限公司合格境外投资者资格的批复",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/csrc/c101885/c7679865/content.shtml"
+  },
+  {
    "date": "2026-11-10",
    "channel": "结果公示",
    "column": "结果公示",
@@ -2753,6 +2803,16 @@
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/csrc/c106385/c7669312/content.shtml"
+  },
+  {
+   "date": "2026-11-06",
+   "channel": "结果公示",
+   "column": "结果公示",
+   "tag": "境外投资者资格",
+   "title": "关于核准直达国际资产管理有限公司合格境外投资者资格的批复",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/csrc/c101885/c7679861/content.shtml"
   },
   {
    "date": "2026-11-05",
@@ -2805,6 +2865,16 @@
    "url": "https://www.csrc.gov.cn/csrc/c101830/c7672221/content.shtml"
   },
   {
+   "date": "2026-11-04",
+   "channel": "结果公示",
+   "column": "结果公示",
+   "tag": "境外投资者资格",
+   "title": "关于核准瑞盛亚洲私人有限公司合格境外投资者资格的批复",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/csrc/c101885/c7679858/content.shtml"
+  },
+  {
    "date": "2026-11-03",
    "channel": "结果公示",
    "column": "结果公示",
@@ -2843,6 +2913,16 @@
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/csrc/c101881/c7669336/content.shtml"
+  },
+  {
+   "date": "2026-11-03",
+   "channel": "结果公示",
+   "column": "结果公示",
+   "tag": "境外投资者资格",
+   "title": "关于核准永兴东润(香港)服饰有限公司合格境外投资者资格的批复",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/csrc/c101885/c7679853/content.shtml"
   },
   {
    "date": "2026-10-30",
@@ -3033,86 +3113,6 @@
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/csrc/c105917/c7665060/content.shtml"
-  },
-  {
-   "date": "2026-10-15",
-   "channel": "结果公示",
-   "column": "结果公示",
-   "tag": "境外投资者资格",
-   "title": "关于核准凯峰国际香港有限公司合格境外投资者资格的批复",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/csrc/c101885/c7672889/content.shtml"
-  },
-  {
-   "date": "2026-10-14",
-   "channel": "结果公示",
-   "column": "结果公示",
-   "tag": "IPO注册",
-   "title": "关于同意上海百英生物科技股份有限公司向不特定合格投资者公开发行股票注册的批复",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/csrc/c101830/c7666431/content.shtml"
-  },
-  {
-   "date": "2026-10-14",
-   "channel": "结果公示",
-   "column": "结果公示",
-   "tag": "境外投资者资格",
-   "title": "关于核准捷成资本环球策略有限公司合格境外投资者资格的批复",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/csrc/c101885/c7672883/content.shtml"
-  },
-  {
-   "date": "2026-10-12",
-   "channel": "结果公示",
-   "column": "结果公示",
-   "tag": "IPO注册",
-   "title": "关于同意无锡鑫巨宏智能科技股份有限公司向不特定合格投资者公开发行股票注册的批复",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/csrc/c101830/c7665162/content.shtml"
-  },
-  {
-   "date": "2026-10-12",
-   "channel": "结果公示",
-   "column": "结果公示",
-   "tag": "境外投资者资格",
-   "title": "关于核准源吉有限公合格境外投资者资格的批复",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/csrc/c101885/c7672879/content.shtml"
-  },
-  {
-   "date": "2026-10-10",
-   "channel": "结果公示",
-   "column": "结果公示",
-   "tag": "核准批复",
-   "title": "关于核准广发基金管理有限公司在香港特别行政区设立广发基金国际控股有限公司的批复",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/csrc/c101880/c7665188/content.shtml"
-  },
-  {
-   "date": "2026-10-08",
-   "channel": "结果公示",
-   "column": "结果公示",
-   "tag": "境外投资者资格",
-   "title": "关于核准远征证券有限公司合格境外投资者资格的批复",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/csrc/c101885/c7672740/content.shtml"
-  },
-  {
-   "date": "2026-10-08",
-   "channel": "结果公示",
-   "column": "结果公示",
-   "tag": "做市资格",
-   "title": "关于核准山西证券股份有限公司上市证券做市交易业务资格的批复",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/csrc/c101857/c7663463/content.shtml"
   },
   {
    "date": "2026-09-11",
@@ -4178,9 +4178,56 @@
   },
   {
    "date": "2026-12-25",
+   "media": "科创板日报",
+   "title": "浙江开出首张脑机接口处方 首例植入手术在杭州成功实施",
+   "url": "https://finance.eastmoney.com/a/202612253964283467.html",
+   "keyword": "首例",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-25",
+   "media": "证券时报网",
+   "title": "全球首单！蔚能动力电池机构间REIT完成首次扩募",
+   "url": "https://bond.eastmoney.com/a/202612253964176783.html",
+   "keyword": "首单",
+   "topics": [
+    "REITs"
+   ],
+   "strong": true
+  },
+  {
+   "date": "2026-12-25",
+   "media": "财联社",
+   "title": "全国首个跨省地铁上运营主体营业执照异地“办、发、领” 在京冀两地正式落地",
+   "url": "https://finance.eastmoney.com/a/202612253964203982.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-25",
    "media": "界面新闻",
    "title": "曹操出行取得天津市立法后首张智能网联汽车道路测试牌照",
    "url": "https://finance.eastmoney.com/a/202612253964087117.html",
+   "keyword": "首张",
+   "topics": [],
+   "strong": false
+  },
+  {
+   "date": "2026-12-25",
+   "media": "界面新闻",
+   "title": "首批主动ETF满月：半数跑出超额收益，重仓股出现明显调动",
+   "url": "https://finance.eastmoney.com/a/202612253964248651.html",
+   "keyword": "首批",
+   "topics": [],
+   "strong": false
+  },
+  {
+   "date": "2026-12-25",
+   "media": "上海证券报·中国证券网",
+   "title": "曹操出行取得天津首张智能网联汽车道路测试牌照",
+   "url": "https://finance.eastmoney.com/a/202612253964270585.html",
    "keyword": "首张",
    "topics": [],
    "strong": false
@@ -5242,57 +5289,6 @@
    "url": "https://finance.eastmoney.com/a/202612183958915344.html",
    "keyword": "首个",
    "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-18",
-   "media": "界面新闻",
-   "title": "四川盆地首个亿吨级页岩油田诞生",
-   "url": "https://finance.eastmoney.com/a/202612183958889519.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-18",
-   "media": "财联社",
-   "title": "青海首个绿色Token工厂建成投用 已形成2122P算力",
-   "url": "https://finance.eastmoney.com/a/202612183958869894.html",
-   "keyword": "首个",
-   "topics": [
-    "算力/AI"
-   ],
-   "strong": true
-  },
-  {
-   "date": "2026-12-18",
-   "media": "第一财经",
-   "title": "“向阳红01”入关 我国首个科考船专用口岸落地启用",
-   "url": "https://finance.eastmoney.com/a/202612183958837745.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-18",
-   "media": "中国证券报·中证网",
-   "title": "首批支持民企参与的标志性重大应用场景项目发布",
-   "url": "https://finance.eastmoney.com/a/202612183958935896.html",
-   "keyword": "首批",
-   "topics": [
-    "新能源"
-   ],
-   "strong": true
-  },
-  {
-   "date": "2026-12-18",
-   "media": "界面新闻",
-   "title": "科创半导体设备ETF鹏华(589020)标的指数上涨1.1%，美光预计爱达荷州ID1工厂将在明年年中产出首批晶圆",
-   "url": "https://stock.eastmoney.com/a/202612183958873878.html",
-   "keyword": "首批",
-   "topics": [
-    "集成电路"
-   ],
    "strong": true
   }
  ],

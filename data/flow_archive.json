@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25 09:42",
+  "updated": "2026-12-25 15:08",
   "items": [
     {
       "url": "https://nys.mof.gov.cn/czpjZhengCeFaBu_2_2/202612/t20261222_4007136.htm",
@@ -142,6 +142,16 @@
       "src": "证监会审核台账"
     },
     {
+      "url": "https://www.csrc.gov.cn/csrc/c101885/c7679895/content.shtml",
+      "title": "关于核准贝福瑞斯特资本有限公司合格境外投资者资格的批复",
+      "date": "2026-11-30",
+      "org": "证监会",
+      "channel": "capital",
+      "industry": "机构资格",
+      "amountYi": null,
+      "src": "证监会审核台账"
+    },
+    {
       "url": "https://www.csrc.gov.cn/csrc/c100028/c7673660/content.shtml",
       "title": "中国证监会严肃查处两起编造传播证券市场误导性信息案件",
       "date": "2026-11-27",
@@ -152,12 +162,32 @@
       "src": "L1 政策速览"
     },
     {
+      "url": "https://www.csrc.gov.cn/csrc/c101885/c7679893/content.shtml",
+      "title": "关于核准方特资本有限公司合格境外投资者资格的批复",
+      "date": "2026-11-25",
+      "org": "证监会",
+      "channel": "capital",
+      "industry": "机构资格",
+      "amountYi": null,
+      "src": "证监会审核台账"
+    },
+    {
       "url": "https://www.csrc.gov.cn/csrc/c101830/c7678685/content.shtml",
       "title": "关于同意江苏原力数字科技股份有限公司向不特定合格投资者公开发行股票注册的批复",
       "date": "2026-11-24",
       "org": "证监会",
       "channel": "capital",
       "industry": "其他审核",
+      "amountYi": null,
+      "src": "证监会审核台账"
+    },
+    {
+      "url": "https://www.csrc.gov.cn/csrc/c101885/c7679891/content.shtml",
+      "title": "关于核准最初选择新加坡私人有限公司合格境外投资者资格的批复",
+      "date": "2026-11-24",
+      "org": "证监会",
+      "channel": "capital",
+      "industry": "机构资格",
       "amountYi": null,
       "src": "证监会审核台账"
     },
@@ -232,6 +262,16 @@
       "src": "证监会审核台账"
     },
     {
+      "url": "https://www.csrc.gov.cn/csrc/c101885/c7679867/content.shtml",
+      "title": "关于核准兴泰贸易有限公司合格境外投资者资格的批复",
+      "date": "2026-11-20",
+      "org": "证监会",
+      "channel": "capital",
+      "industry": "机构资格",
+      "amountYi": null,
+      "src": "证监会审核台账"
+    },
+    {
       "url": "https://www.csrc.gov.cn/csrc/c101830/c7673736/content.shtml",
       "title": "关于同意江西靖安农村商业银行股份有限公司向特定对象发行股票注册的批复",
       "date": "2026-11-19",
@@ -272,6 +312,16 @@
       "src": "证监会审核台账"
     },
     {
+      "url": "https://www.csrc.gov.cn/csrc/c101885/c7679865/content.shtml",
+      "title": "关于核准励嘉资本私人有限公司合格境外投资者资格的批复",
+      "date": "2026-11-12",
+      "org": "证监会",
+      "channel": "capital",
+      "industry": "机构资格",
+      "amountYi": null,
+      "src": "证监会审核台账"
+    },
+    {
       "url": "https://www.gov.cn/zhengce/zhengceku/202611/content_7085662.htm",
       "title": "基金会管理条例",
       "date": "2026-11-10",
@@ -298,6 +348,16 @@
       "org": "证监会",
       "channel": "capital",
       "industry": "首发上市（IPO）",
+      "amountYi": null,
+      "src": "证监会审核台账"
+    },
+    {
+      "url": "https://www.csrc.gov.cn/csrc/c101885/c7679861/content.shtml",
+      "title": "关于核准直达国际资产管理有限公司合格境外投资者资格的批复",
+      "date": "2026-11-06",
+      "org": "证监会",
+      "channel": "capital",
+      "industry": "机构资格",
       "amountYi": null,
       "src": "证监会审核台账"
     },
@@ -362,6 +422,16 @@
       "src": "证监会审核台账"
     },
     {
+      "url": "https://www.csrc.gov.cn/csrc/c101885/c7679858/content.shtml",
+      "title": "关于核准瑞盛亚洲私人有限公司合格境外投资者资格的批复",
+      "date": "2026-11-04",
+      "org": "证监会",
+      "channel": "capital",
+      "industry": "机构资格",
+      "amountYi": null,
+      "src": "证监会审核台账"
+    },
+    {
       "url": "https://www.csrc.gov.cn/csrc/c101895/c7668366/content.shtml",
       "title": "关于准予华夏大悦城封闭式商业不动产证券投资基金注册的批复",
       "date": "2026-11-03",
@@ -404,6 +474,16 @@
     {
       "url": "https://www.csrc.gov.cn/csrc/c101881/c7669336/content.shtml",
       "title": "关于核准泉果基金管理有限公司变更持股5%以上股东的批复",
+      "date": "2026-11-03",
+      "org": "证监会",
+      "channel": "capital",
+      "industry": "机构资格",
+      "amountYi": null,
+      "src": "证监会审核台账"
+    },
+    {
+      "url": "https://www.csrc.gov.cn/csrc/c101885/c7679853/content.shtml",
+      "title": "关于核准永兴东润(香港)服饰有限公司合格境外投资者资格的批复",
       "date": "2026-11-03",
       "org": "证监会",
       "channel": "capital",
