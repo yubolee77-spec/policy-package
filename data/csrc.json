@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-25 01:30",
- "mediaFetchedAt": "2026-12-25 01:30",
+ "generatedAt": "2026-12-25 09:27",
+ "mediaFetchedAt": "2026-12-25 09:27",
  "mediaStale": false,
  "mediaChannels": {
-  "eastmoney": 23,
+  "eastmoney": 18,
   "papers": 0
  },
  "kpi": {
@@ -12,9 +12,9 @@
   "approvalTotal": 174,
   "approvalMonth": 20,
   "reitsApproved30d": 2,
-  "ipoApproved30d": 4,
+  "ipoApproved30d": 3,
   "mediaTotal": 120,
-  "mediaStrong": 81,
+  "mediaStrong": 80,
   "activeTotal": 241,
   "successTotal": 146,
   "cycleRecentAvg": 175,
@@ -4168,6 +4168,24 @@
    "strong": true
   },
   {
+   "date": "2026-12-25",
+   "media": "科创板日报",
+   "title": "脑机接口迎来“iPhone时刻”？面向渐冻症 Neuralink完成首例关键性研究手术",
+   "url": "https://finance.eastmoney.com/a/202612253964173559.html",
+   "keyword": "首例",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-25",
+   "media": "界面新闻",
+   "title": "曹操出行取得天津市立法后首张智能网联汽车道路测试牌照",
+   "url": "https://finance.eastmoney.com/a/202612253964087117.html",
+   "keyword": "首张",
+   "topics": [],
+   "strong": false
+  },
+  {
    "date": "2026-12-24",
    "media": "财联社",
    "title": "Neuralink完成Link关键性研究首例手术",
@@ -5276,33 +5294,15 @@
     "集成电路"
    ],
    "strong": true
-  },
-  {
-   "date": "2026-12-18",
-   "media": "证券日报",
-   "title": "百利天恒自研新药T-Bren全球多中心Ⅲ期临床试验完成首例受试者给药",
-   "url": "https://finance.eastmoney.com/a/202612183959177243.html",
-   "keyword": "首例",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-18",
-   "media": "21世纪经济报道",
-   "title": "深市首单！适用简易审核程序，华峰化学重组项目注册生效",
-   "url": "https://finance.eastmoney.com/a/202612183959261067.html",
-   "keyword": "首单",
-   "topics": [],
-   "strong": true
   }
  ],
  "review": {
   "asOf": "2026-12-24",
   "total": 4416,
-  "pipelineTotal": 811,
+  "pipelineTotal": 810,
   "activeTotal": 241,
   "successTotal": 146,
-  "failTotal": 196,
+  "failTotal": 195,
   "stages": [
    {
     "name": "已受理",
@@ -5331,7 +5331,7 @@
    },
    {
     "name": "已终止 / 撤回",
-    "count": 196,
+    "count": 195,
     "kind": "fail"
    }
   ],
@@ -5350,7 +5350,7 @@
    },
    {
     "name": "沪主板",
-    "count": 69
+    "count": 68
    },
    {
     "name": "深主板",
@@ -5360,7 +5360,7 @@
   "industries": [
    {
     "name": "计算机、通信和其他电子设备制造业",
-    "count": 145
+    "count": 144
    },
    {
     "name": "专用设备制造业",

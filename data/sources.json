@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25 01:37",
+ "generatedAt": "2026-12-25 09:41",
  "cards": [
   {
    "key": "policy",
@@ -16,7 +16,7 @@
    },
    "stale": false,
    "total": 94,
-   "fetchedAt": "2026-12-25 01:37",
+   "fetchedAt": "2026-12-25 09:41",
    "ageDays": 2
   },
   {
@@ -35,7 +35,7 @@
    },
    "stale": false,
    "total": 12,
-   "fetchedAt": "2026-12-25 01:37",
+   "fetchedAt": "2026-12-25 09:41",
    "ageDays": 157
   },
   {
@@ -54,7 +54,7 @@
    },
    "stale": false,
    "total": 21,
-   "fetchedAt": "2026-12-25 01:37",
+   "fetchedAt": "2026-12-25 09:41",
    "ageDays": 420
   },
   {
@@ -63,17 +63,17 @@
    "indexUrl": "https://www.people.com.cn",
    "indexLabel": "people.com.cn",
    "from": "commentary",
-   "href": "http://paper.ce.cn/pc/content/202612/24/content_343920.html",
+   "href": "http://paper.ce.cn/pc/content/202612/25/content_343973.html",
    "latest": {
-    "title": "稳住房地产市场的定盘星",
-    "url": "http://paper.ce.cn/pc/content/202612/24/content_343920.html",
-    "date": "2026-12-24",
+    "title": "更加注重政策与改革一体谋划",
+    "url": "http://paper.ce.cn/pc/content/202612/25/content_343973.html",
+    "date": "2026-12-25",
     "source": "经济日报"
    },
    "stale": false,
-   "total": 245,
-   "fetchedAt": "2026-12-25 01:37",
-   "ageDays": 1
+   "total": 246,
+   "fetchedAt": "2026-12-25 09:41",
+   "ageDays": 0
   }
  ],
  "stale": false,
