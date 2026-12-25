@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26 00:49",
+ "generatedAt": "2026-12-26 01:32",
  "month": 12,
  "hotPeriod": "12月",
  "candidateCount": 373,
@@ -386,6 +386,14 @@
    "status": "hot",
    "docs": [
     {
+     "label": "2026-12-25 · 中国证监会就资本市场改革发展稳定相关工作与中国人民银行、国务院国资委、金融监管总局等交流（证监会最新动态）",
+     "title": "中国证监会就资本市场改革发展稳定相关工作与中国人民银行、国务院国资委、金融监管总局等交流",
+     "url": "https://www.csrc.gov.cn/csrc/c100028/c7680206/content.shtml",
+     "date": "2026-12-25",
+     "source": "证监会最新动态",
+     "noise": false
+    },
+    {
      "label": "2026-12-25 · 国家统计局关于2026年棉花产量的公告（国家统计局最新数据发布）",
      "title": "国家统计局关于2026年棉花产量的公告",
      "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261225_1966157.html",
@@ -423,14 +431,6 @@
      "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7089569.htm",
      "date": "2026-12-23",
      "source": "国务院最新政策文件",
-     "noise": false
-    },
-    {
-     "label": "2026-12-23 · 国家发展改革委 国家数据局关于开展数据赋能服务业扩能提质行动的通知（发改委最新政策文件）",
-     "title": "国家发展改革委 国家数据局关于开展数据赋能服务业扩能提质行动的通知",
-     "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7089558.htm",
-     "date": "2026-12-23",
-     "source": "发改委最新政策文件",
      "noise": false
     }
    ],
