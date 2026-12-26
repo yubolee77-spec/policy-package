@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-26 23:49",
- "mediaFetchedAt": "2026-12-26 23:49",
+ "generatedAt": "2026-12-27 00:44",
+ "mediaFetchedAt": "2026-12-27 00:44",
  "mediaStale": false,
  "mediaChannels": {
   "eastmoney": 15,
@@ -24,133 +24,23 @@
  "penalty": [
   {
    "date": "2026-12-25",
-   "channel": "监管工作",
-   "column": "辖区监管动态",
+   "channel": "行政监管措施",
+   "column": "监管措施",
    "tag": "警示函",
    "title": "关于对中审众环会计师事务所（特殊普通合伙）及苏国芝、刁平军采取出具警示函措施的决定",
    "docNo": "",
    "party": "",
-   "url": "https://www.csrc.gov.cn/gansu/c101379/c7680134/content.shtml"
+   "url": "https://www.csrc.gov.cn/gansu/c104577/c7680114/content.shtml"
   },
   {
    "date": "2026-12-25",
-   "channel": "监管工作",
-   "column": "辖区监管动态",
+   "channel": "行政监管措施",
+   "column": "监管措施",
    "tag": "警示函",
    "title": "关于对甘肃省敦煌种业集团股份有限公司采取责令改正措施并对周彪、王栋、武兴旺采取出具警示函措施的决定",
    "docNo": "",
    "party": "",
-   "url": "https://www.csrc.gov.cn/gansu/c101379/c7680130/content.shtml"
-  },
-  {
-   "date": "2026-12-25",
-   "channel": "监管工作",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "广东证监局召开辖区行业机构科技与信息安全工作会议",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/guangdong/c100961/c7680144/content.shtml"
-  },
-  {
-   "date": "2026-12-25",
-   "channel": "监管工作",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "辖区市场统计月报（2026年11月）",
-   "docNo": "",
-   "party": "2026年11月",
-   "url": "https://www.csrc.gov.cn/shanxi/c100391/c7680137/content.shtml"
-  },
-  {
-   "date": "2026-12-25",
-   "channel": "监管工作",
-   "column": "辖区监管动态",
-   "tag": "警示函",
-   "title": "关于对兰州亚太投资管理有限公司采取出具警示函监管措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/gansu/c101379/c7680080/content.shtml"
-  },
-  {
-   "date": "2026-12-25",
-   "channel": "监管工作",
-   "column": "辖区监管动态",
-   "tag": "警示函",
-   "title": "关于对甘肃交建投资基金管理有限公司采取出具警示函监管措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/gansu/c101379/c7680079/content.shtml"
-  },
-  {
-   "date": "2026-12-25",
-   "channel": "通知公告",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "内蒙古辖区资本市场月度统计（2026年9月）",
-   "docNo": "",
-   "party": "2026年9月",
-   "url": "https://www.csrc.gov.cn/neimenggu/c103721/c7680020/content.shtml"
-  },
-  {
-   "date": "2026-12-25",
-   "channel": "监管工作",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "重庆辖区举办2026年上市公司财务总监培训交流会",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/chongqing/c101075/c7679960/content.shtml"
-  },
-  {
-   "date": "2026-12-25",
-   "channel": "监管工作",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "山东辖区举办200人银行专题培训",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/shandong/c100809/c7679958/content.shtml"
-  },
-  {
-   "date": "2026-12-25",
-   "channel": "监管工作",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "青岛局党委推动学习贯彻党的二十届五中全会精神走深走实",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/qingdao/c101719/c7679957/content.shtml"
-  },
-  {
-   "date": "2026-12-25",
-   "channel": "通知公告",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "厦门证监局证券期货经营机构行政许可事项审核过程公示表2026-12-25",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/xiamen/c104096/c7679697/content.shtml"
-  },
-  {
-   "date": "2026-12-25",
-   "channel": "通知公告",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "西藏证监局2026年债券发行人“双随机”现场检查名单公示",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/xizang/c104704/c7679847/content.shtml"
-  },
-  {
-   "date": "2026-12-25",
-   "channel": "通知公告",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "西藏证监局2026年上市公司、审计评估机构执业项目“双随机”现场检查对象名单公示",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/xizang/c104704/c7679845/content.shtml"
+   "url": "https://www.csrc.gov.cn/gansu/c104577/c7680107/content.shtml"
   },
   {
    "date": "2026-12-25",
@@ -221,6 +111,26 @@
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/anhui/c103990/c7680105/content.shtml"
+  },
+  {
+   "date": "2026-12-25",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "警示函",
+   "title": "关于对兰州亚太投资管理有限公司采取出具警示函监管措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/gansu/c104578/c7680086/content.shtml"
+  },
+  {
+   "date": "2026-12-25",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "警示函",
+   "title": "关于对甘肃交建投资基金管理有限公司采取出具警示函监管措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/gansu/c104578/c7680083/content.shtml"
   },
   {
    "date": "2026-12-25",
@@ -453,24 +363,94 @@
    "url": "https://www.csrc.gov.cn/xinjiang/c104370/c7679902/content.shtml"
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "channel": "监管工作",
    "column": "辖区监管动态",
    "tag": "监管措施",
-   "title": "贵州辖区证券期货市场概况（2026年11月)",
-   "docNo": "",
-   "party": "2026年11月",
-   "url": "https://www.csrc.gov.cn/guizhou/c104861/c7679725/content.shtml"
-  },
-  {
-   "date": "2026-12-24",
-   "channel": "监管工作",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "关于谨防冒用中央汇金投资有限公司名义进行诈骗的通报",
+   "title": "广东证监局召开辖区行业机构科技与信息安全工作会议",
    "docNo": "",
    "party": "",
-   "url": "https://www.csrc.gov.cn/jilin/c106433/c7679571/content.shtml"
+   "url": "https://www.csrc.gov.cn/guangdong/c100961/c7680144/content.shtml"
+  },
+  {
+   "date": "2026-12-25",
+   "channel": "监管工作",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "辖区市场统计月报（2026年11月）",
+   "docNo": "",
+   "party": "2026年11月",
+   "url": "https://www.csrc.gov.cn/shanxi/c100391/c7680137/content.shtml"
+  },
+  {
+   "date": "2026-12-25",
+   "channel": "通知公告",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "内蒙古辖区资本市场月度统计（2026年9月）",
+   "docNo": "",
+   "party": "2026年9月",
+   "url": "https://www.csrc.gov.cn/neimenggu/c103721/c7680020/content.shtml"
+  },
+  {
+   "date": "2026-12-25",
+   "channel": "监管工作",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "重庆辖区举办2026年上市公司财务总监培训交流会",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/chongqing/c101075/c7679960/content.shtml"
+  },
+  {
+   "date": "2026-12-25",
+   "channel": "监管工作",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "山东辖区举办200人银行专题培训",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/shandong/c100809/c7679958/content.shtml"
+  },
+  {
+   "date": "2026-12-25",
+   "channel": "监管工作",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "青岛局党委推动学习贯彻党的二十届五中全会精神走深走实",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/qingdao/c101719/c7679957/content.shtml"
+  },
+  {
+   "date": "2026-12-25",
+   "channel": "通知公告",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "厦门证监局证券期货经营机构行政许可事项审核过程公示表2026-12-25",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/xiamen/c104096/c7679697/content.shtml"
+  },
+  {
+   "date": "2026-12-25",
+   "channel": "通知公告",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "西藏证监局2026年债券发行人“双随机”现场检查名单公示",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/xizang/c104704/c7679847/content.shtml"
+  },
+  {
+   "date": "2026-12-25",
+   "channel": "通知公告",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "西藏证监局2026年上市公司、审计评估机构执业项目“双随机”现场检查对象名单公示",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/xizang/c104704/c7679845/content.shtml"
   },
   {
    "date": "2026-12-24",
@@ -683,34 +663,24 @@
    "url": "https://www.csrc.gov.cn/hebei/c103648/c7679573/content.shtml"
   },
   {
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "channel": "监管工作",
    "column": "辖区监管动态",
    "tag": "监管措施",
-   "title": "天津证监局积极推进辖区机构间REITs稳步发展",
+   "title": "贵州辖区证券期货市场概况（2026年11月)",
    "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/tianjin/c100315/c7679440/content.shtml"
+   "party": "2026年11月",
+   "url": "https://www.csrc.gov.cn/guizhou/c104861/c7679725/content.shtml"
   },
   {
-   "date": "2026-12-23",
-   "channel": "通知公告",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "关于涉嫌从事非法金融活动机构、网站、APP的风险提示",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/gansu/c104587/c7679292/content.shtml"
-  },
-  {
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "channel": "监管工作",
    "column": "辖区监管动态",
    "tag": "监管措施",
-   "title": "浙江辖区举办2026年度董秘例会推动上市公司高质量发展",
+   "title": "关于谨防冒用中央汇金投资有限公司名义进行诈骗的通报",
    "docNo": "",
    "party": "",
-   "url": "https://www.csrc.gov.cn/zhejiang/c100657/c7679210/content.shtml"
+   "url": "https://www.csrc.gov.cn/jilin/c106433/c7679571/content.shtml"
   },
   {
    "date": "2026-12-23",
@@ -761,6 +731,36 @@
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/shandong/c104218/c7679439/content.shtml"
+  },
+  {
+   "date": "2026-12-23",
+   "channel": "监管工作",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "天津证监局积极推进辖区机构间REITs稳步发展",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/tianjin/c100315/c7679440/content.shtml"
+  },
+  {
+   "date": "2026-12-23",
+   "channel": "通知公告",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "关于涉嫌从事非法金融活动机构、网站、APP的风险提示",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/gansu/c104587/c7679292/content.shtml"
+  },
+  {
+   "date": "2026-12-23",
+   "channel": "监管工作",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "浙江辖区举办2026年度董秘例会推动上市公司高质量发展",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/zhejiang/c100657/c7679210/content.shtml"
   },
   {
    "date": "2026-12-21",
