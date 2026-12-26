@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-26 09:16",
- "mediaFetchedAt": "2026-12-26 09:16",
+ "generatedAt": "2026-12-26 16:15",
+ "mediaFetchedAt": "2026-12-26 16:15",
  "mediaStale": false,
  "mediaChannels": {
-  "eastmoney": 18,
+  "eastmoney": 16,
   "papers": 0
  },
  "kpi": {
@@ -14,7 +14,7 @@
   "reitsApproved30d": 2,
   "ipoApproved30d": 5,
   "mediaTotal": 120,
-  "mediaStrong": 74,
+  "mediaStrong": 73,
   "activeTotal": 253,
   "successTotal": 147,
   "cycleRecentAvg": 176,
@@ -4129,6 +4129,15 @@
   },
   {
    "date": "2026-12-26",
+   "media": "第一财经",
+   "title": "国内核电零碳电力交易迎来首单",
+   "url": "https://finance.eastmoney.com/a/202612263964917450.html",
+   "keyword": "首单",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-26",
    "media": "上海证券报·中国证券网",
    "title": "国投智能保安机器人千台量产首批次下线",
    "url": "https://finance.eastmoney.com/a/202612263964892947.html",
@@ -4142,6 +4151,15 @@
    "title": "新华社权威快报 | 京冀首条跨省域地铁正式通车",
    "url": "https://finance.eastmoney.com/a/202612263964898270.html",
    "keyword": "首条",
+   "topics": [],
+   "strong": false
+  },
+  {
+   "date": "2026-12-26",
+   "media": "界面新闻",
+   "title": "工信部：实施优质企业梯度培育行动，启动首批专精特新赋能中心建设",
+   "url": "https://finance.eastmoney.com/a/202612263964911247.html",
+   "keyword": "首批",
    "topics": [],
    "strong": false
   },
@@ -5228,28 +5246,6 @@
    "url": "https://bond.eastmoney.com/a/202612183958329462.html",
    "keyword": "首单",
    "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-18",
-   "media": "每日经济新闻",
-   "title": "宁德时代拿下墨西哥首个GWh级储能大单；崔东树：全国乘用车行业11月末库存353万辆丨汽车早参",
-   "url": "https://finance.eastmoney.com/a/202612183958363281.html",
-   "keyword": "首个",
-   "topics": [
-    "新能源"
-   ],
-   "strong": true
-  },
-  {
-   "date": "2026-12-18",
-   "media": "证券日报",
-   "title": "国家发展改革委召开支持民营企业参与场景建设对接会 发布首批支持民营企业参与的标志性重大应用场景项目",
-   "url": "https://finance.eastmoney.com/a/202612183958313210.html",
-   "keyword": "首批",
-   "topics": [
-    "新能源"
-   ],
    "strong": true
   }
  ],
