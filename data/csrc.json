@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-26 01:27",
- "mediaFetchedAt": "2026-12-26 01:27",
+ "generatedAt": "2026-12-26 09:16",
+ "mediaFetchedAt": "2026-12-26 09:16",
  "mediaStale": false,
  "mediaChannels": {
-  "eastmoney": 14,
+  "eastmoney": 18,
   "papers": 0
  },
  "kpi": {
@@ -12,9 +12,9 @@
   "approvalTotal": 174,
   "approvalMonth": 22,
   "reitsApproved30d": 2,
-  "ipoApproved30d": 4,
+  "ipoApproved30d": 5,
   "mediaTotal": 120,
-  "mediaStrong": 76,
+  "mediaStrong": 74,
   "activeTotal": 253,
   "successTotal": 147,
   "cycleRecentAvg": 176,
@@ -4117,6 +4117,35 @@
  ],
  "media": [
   {
+   "date": "2026-12-26",
+   "media": "人民日报",
+   "title": "首批商业航天公共试验与中试验证平台目录发布",
+   "url": "https://finance.eastmoney.com/a/202612263964709738.html",
+   "keyword": "首批",
+   "topics": [
+    "商业航天"
+   ],
+   "strong": true
+  },
+  {
+   "date": "2026-12-26",
+   "media": "上海证券报·中国证券网",
+   "title": "国投智能保安机器人千台量产首批次下线",
+   "url": "https://finance.eastmoney.com/a/202612263964892947.html",
+   "keyword": "首批",
+   "topics": [],
+   "strong": false
+  },
+  {
+   "date": "2026-12-26",
+   "media": "新华社",
+   "title": "新华社权威快报 | 京冀首条跨省域地铁正式通车",
+   "url": "https://finance.eastmoney.com/a/202612263964898270.html",
+   "keyword": "首条",
+   "topics": [],
+   "strong": false
+  },
+  {
    "date": "2026-12-25",
    "media": "每日经济新闻",
    "title": "“个人医保云”首个全国化重要应用场景落地！国家医保局答每经：将打通跨渠道、跨机构、跨时段用药记录",
@@ -5221,33 +5250,6 @@
    "topics": [
     "新能源"
    ],
-   "strong": true
-  },
-  {
-   "date": "2026-12-18",
-   "media": "中国证券报",
-   "title": "百利天恒“T-Bren”首个全球多中心III期临床试验完成首例受试者给药",
-   "url": "https://finance.eastmoney.com/a/202612183958907921.html",
-   "keyword": "首例",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-18",
-   "media": "界面新闻",
-   "title": "中国金融债券面向全球投资者直投发行首单落地，30年国债ETF博时(511130)盘中成交额超20亿元",
-   "url": "https://stock.eastmoney.com/a/202612183958957511.html",
-   "keyword": "首单",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-18",
-   "media": "上海证券报·中国证券网",
-   "title": "农发行落地市场首单面向全球投资者直投发行金融债券 外资合计认购规模占发行总量的20%以上",
-   "url": "https://bank.eastmoney.com/a/202612183958914889.html",
-   "keyword": "首单",
-   "topics": [],
    "strong": true
   }
  ],
