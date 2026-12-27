@@ -1,8 +1,18 @@
 {
   "lastUpdated": "2026-12-27",
-  "fetchedAt": "2026-12-27 08:53",
+  "fetchedAt": "2026-12-27 19:23",
   "monthLabel": "2026年12月",
   "timeline": [
+    {
+      "title": "2026年1—11月份全国规模以上工业企业利润增长14.8%",
+      "desc": "国家统计局最新数据发布",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html",
+      "date": "2026-12-27",
+      "summary": "",
+      "tier": "dept",
+      "keywords": [],
+      "keySentence": "表22026年1-11月份规模以上工业企业经济效益指标。"
+    },
     {
       "title": "中国证监会就资本市场改革发展稳定相关工作与中国人民银行、国务院国资委、金融监管总局等交流",
       "desc": "证监会最新动态",
@@ -390,16 +400,6 @@
       "tier": "dept",
       "keywords": [],
       "keySentence": "社会消费品零售总额：是指企业（单位、个体户）通过交易售给个人、社会集团非生产、非经营用的实物商品金额，以及提供餐饮服务所取得的收入金额。"
-    },
-    {
-      "title": "2026年11月份能源生产情况",
-      "desc": "国家统计局最新数据发布",
-      "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966079.html",
-      "date": "2026-12-15",
-      "summary": "",
-      "tier": "dept",
-      "keywords": [],
-      "keySentence": "版权所有:国家统计局联系我们服务条款网站地图。"
     },
     {
       "title": "中央财办有关负责同志详解2026年中央经济工作会议精神",
@@ -3092,7 +3092,8 @@
       "summary": "",
       "keywords": [],
       "keySentence": "",
-      "tier": ""
+      "tier": "",
+      "summaryTried": 1
     },
     {
       "url": "http://paper.ce.cn/pc/content/202612/25/content_343973.html",
@@ -10063,6 +10064,16 @@
     ],
     "国家统计局最新数据发布": [
       {
+        "title": "2026年1—11月份全国规模以上工业企业利润增长14.8%",
+        "desc": "国家统计局最新数据发布",
+        "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html",
+        "date": "2026-12-27",
+        "summary": "",
+        "tier": "dept",
+        "keywords": [],
+        "keySentence": "表22026年1-11月份规模以上工业企业经济效益指标。"
+      },
+      {
         "title": "国家统计局关于2026年棉花产量的公告",
         "desc": "国家统计局最新数据发布",
         "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261225_1966157.html",
@@ -10141,16 +10152,6 @@
         "tier": "dept",
         "keywords": [],
         "keySentence": "社会消费品零售总额：是指企业（单位、个体户）通过交易售给个人、社会集团非生产、非经营用的实物商品金额，以及提供餐饮服务所取得的收入金额。"
-      },
-      {
-        "title": "2026年11月份能源生产情况",
-        "desc": "国家统计局最新数据发布",
-        "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966079.html",
-        "date": "2026-12-15",
-        "summary": "",
-        "tier": "dept",
-        "keywords": [],
-        "keySentence": "版权所有:国家统计局联系我们服务条款网站地图。"
       }
     ],
     "交易所最新公告": [
