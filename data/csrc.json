@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-27 00:44",
- "mediaFetchedAt": "2026-12-27 00:44",
+ "generatedAt": "2026-12-27 08:54",
+ "mediaFetchedAt": "2026-12-27 08:54",
  "mediaStale": false,
  "mediaChannels": {
-  "eastmoney": 15,
-  "papers": 0
+  "eastmoney": 16,
+  "papers": 1
  },
  "kpi": {
   "penaltyTotal": 235,
@@ -18,8 +18,8 @@
   "activeTotal": 253,
   "successTotal": 147,
   "cycleRecentAvg": 176,
-  "cyclePrevAvg": 262,
-  "cycleVerdict": "加快 33%"
+  "cyclePrevAvg": 269,
+  "cycleVerdict": "加快 35%"
  },
  "penalty": [
   {
@@ -4117,6 +4117,34 @@
  ],
  "media": [
   {
+   "date": "2026-12-27",
+   "media": "人民日报",
+   "title": "编制发布首个五年发展规划、国际竞争力不断增强—— 香港由治及兴的良好局面进一步巩固（香江在线）",
+   "url": "https://finance.eastmoney.com/a/202612273965148774.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-27",
+   "media": "人民日报",
+   "title": "“轨道上的京津冀”标志性工程—— 京冀首条跨省域地铁开通试运营",
+   "url": "https://finance.eastmoney.com/a/202612273965148131.html",
+   "keyword": "首条",
+   "topics": [],
+   "strong": false
+  },
+  {
+   "date": "2026-12-27",
+   "media": "人民日报",
+   "title": "京冀首条跨省域地铁开通试运营",
+   "url": "http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200048.html",
+   "keyword": "首条",
+   "topics": [],
+   "strong": false,
+   "src": "党媒数字报直扫"
+  },
+  {
    "date": "2026-12-26",
    "media": "人民日报",
    "title": "首批商业航天公共试验与中试验证平台目录发布",
@@ -5220,33 +5248,6 @@
    "keyword": "首家",
    "topics": [],
    "strong": false
-  },
-  {
-   "date": "2026-12-19",
-   "media": "财联社",
-   "title": "泡泡玛特在美开设首家旗舰店 段永平、王宁现身开业仪式",
-   "url": "https://finance.eastmoney.com/a/202612193959774071.html",
-   "keyword": "首家",
-   "topics": [],
-   "strong": false
-  },
-  {
-   "date": "2026-12-19",
-   "media": "证券时报",
-   "title": "泡泡玛特美国首家旗舰店来了！段永平现身 此前曾多次加仓其股票",
-   "url": "https://finance.eastmoney.com/a/202612193959767468.html",
-   "keyword": "首家",
-   "topics": [],
-   "strong": false
-  },
-  {
-   "date": "2026-12-18",
-   "media": "每日经济新闻",
-   "title": "恒瑞医药SHR-4461注射液获临床批准；百利天恒HER2-ADC全球多中心III期完成首例给药｜医药早参",
-   "url": "https://finance.eastmoney.com/a/202612183958363375.html",
-   "keyword": "首例",
-   "topics": [],
-   "strong": true
   }
  ],
  "review": {
@@ -5355,10 +5356,10 @@
   "cycle": {
    "recentAvg": 176,
    "recentN": 8,
-   "prevAvg": 262,
-   "prevN": 21,
-   "deltaPct": -33,
-   "verdict": "加快 33%",
+   "prevAvg": 269,
+   "prevN": 19,
+   "deltaPct": -35,
+   "verdict": "加快 35%",
    "byMonth": [
     {
      "month": "26-01",

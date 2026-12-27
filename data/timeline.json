@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-27 00:49",
+ "generatedAt": "2026-12-27 08:58",
  "month": 12,
  "hotPeriod": "12月",
- "candidateCount": 373,
+ "candidateCount": 375,
  "nodes": {
   "1-2月": {
    "status": "pass",
@@ -386,11 +386,19 @@
    "status": "hot",
    "docs": [
     {
-     "label": "2026-12-25 · 国家统计局关于2026年棉花产量的公告（国家统计局最新数据发布）",
-     "title": "国家统计局关于2026年棉花产量的公告",
-     "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261225_1966157.html",
-     "date": "2026-12-25",
-     "source": "国家统计局最新数据发布",
+     "label": "2026-12-27 · 快递业站上价值驱动新起点（经济日报）",
+     "title": "快递业站上价值驱动新起点",
+     "url": "http://paper.ce.cn/pc/content/202612/27/content_344075.html",
+     "date": "2026-12-27",
+     "source": "经济日报",
+     "noise": false
+    },
+    {
+     "label": "2026-12-27 · 金观平：快递业站上价值驱动新起点（经济日报）",
+     "title": "金观平：快递业站上价值驱动新起点",
+     "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261227_3343276.shtml",
+     "date": "2026-12-27",
+     "source": "经济日报",
      "noise": false
     },
     {
@@ -399,6 +407,14 @@
      "url": "https://www.csrc.gov.cn/csrc/c100028/c7680206/content.shtml",
      "date": "2026-12-25",
      "source": "证监会最新动态",
+     "noise": false
+    },
+    {
+     "label": "2026-12-25 · 国家统计局关于2026年棉花产量的公告（国家统计局最新数据发布）",
+     "title": "国家统计局关于2026年棉花产量的公告",
+     "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261225_1966157.html",
+     "date": "2026-12-25",
+     "source": "国家统计局最新数据发布",
      "noise": false
     },
     {
@@ -415,22 +431,6 @@
      "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7089668.htm",
      "date": "2026-12-24",
      "source": "发改委最新政策文件",
-     "noise": false
-    },
-    {
-     "label": "2026-12-24 · 稳住房地产市场的定盘星（经济日报）",
-     "title": "稳住房地产市场的定盘星",
-     "url": "http://paper.ce.cn/pc/content/202612/24/content_343920.html",
-     "date": "2026-12-24",
-     "source": "经济日报",
-     "noise": false
-    },
-    {
-     "label": "2026-12-23 · 国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复（国务院最新政策文件）",
-     "title": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
-     "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7089569.htm",
-     "date": "2026-12-23",
-     "source": "国务院最新政策文件",
      "noise": false
     }
    ],
