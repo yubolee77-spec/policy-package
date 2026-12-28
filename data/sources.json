@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28 14:44",
+ "generatedAt": "2026-12-29 00:25",
  "cards": [
   {
    "key": "policy",
@@ -7,17 +7,17 @@
    "indexUrl": "https://www.gov.cn/zhengce/zuixin.htm",
    "indexLabel": "gov.cn/zhengce 最新政策",
    "from": "gov",
-   "href": "https://www.gov.cn/zhengce/zhengceku/202612/content_7089569.htm",
+   "href": "https://www.gov.cn/zhengce/zhengceku/202612/content_7089831.htm",
    "latest": {
-    "title": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
-    "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7089569.htm",
-    "date": "2026-12-23",
+    "title": "国务院办公厅关于印发《全民科学素质行动规划纲要实施方案》的通知",
+    "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7089831.htm",
+    "date": "2026-12-28",
     "source": "国务院最新政策文件"
    },
    "stale": false,
    "total": 94,
-   "fetchedAt": "2026-12-28 14:44",
-   "ageDays": 5
+   "fetchedAt": "2026-12-29 00:25",
+   "ageDays": 1
   },
   {
    "key": "bond",
@@ -35,8 +35,8 @@
    },
    "stale": false,
    "total": 12,
-   "fetchedAt": "2026-12-28 14:44",
-   "ageDays": 160
+   "fetchedAt": "2026-12-29 00:25",
+   "ageDays": 161
   },
   {
    "key": "localbond",
@@ -54,8 +54,8 @@
    },
    "stale": false,
    "total": 21,
-   "fetchedAt": "2026-12-28 14:44",
-   "ageDays": 423
+   "fetchedAt": "2026-12-29 00:25",
+   "ageDays": 424
   },
   {
    "key": "media",
@@ -72,8 +72,8 @@
    },
    "stale": false,
    "total": 249,
-   "fetchedAt": "2026-12-28 14:44",
-   "ageDays": 0
+   "fetchedAt": "2026-12-29 00:25",
+   "ageDays": 1
   }
  ],
  "stale": false,
