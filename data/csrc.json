@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-28 09:16",
- "mediaFetchedAt": "2026-12-28 09:16",
+ "generatedAt": "2026-12-28 14:42",
+ "mediaFetchedAt": "2026-12-28 14:42",
  "mediaStale": false,
  "mediaChannels": {
-  "eastmoney": 19,
+  "eastmoney": 22,
   "papers": 0
  },
  "kpi": {
@@ -14,7 +14,7 @@
   "reitsApproved30d": 2,
   "ipoApproved30d": 5,
   "mediaTotal": 120,
-  "mediaStrong": 77,
+  "mediaStrong": 75,
   "activeTotal": 253,
   "successTotal": 147,
   "cycleRecentAvg": 176,
@@ -22,6 +22,16 @@
   "cycleVerdict": "加快 35%"
  },
  "penalty": [
+  {
+   "date": "2026-12-28",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "警示函",
+   "title": "关于对宁波理工环境能源科技股份有限公司、周方洁、于雪、叶侃采取出具警示函措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/ningbo/c104130/c7680432/content.shtml"
+  },
   {
    "date": "2026-12-28",
    "channel": "行政监管措施",
@@ -44,23 +54,133 @@
   },
   {
    "date": "2026-12-25",
-   "channel": "行政监管措施",
-   "column": "监管措施",
+   "channel": "监管工作",
+   "column": "辖区监管动态",
    "tag": "警示函",
    "title": "关于对中审众环会计师事务所（特殊普通合伙）及苏国芝、刁平军采取出具警示函措施的决定",
    "docNo": "",
    "party": "",
-   "url": "https://www.csrc.gov.cn/gansu/c104577/c7680114/content.shtml"
+   "url": "https://www.csrc.gov.cn/gansu/c101379/c7680134/content.shtml"
   },
   {
    "date": "2026-12-25",
-   "channel": "行政监管措施",
-   "column": "监管措施",
+   "channel": "监管工作",
+   "column": "辖区监管动态",
    "tag": "警示函",
    "title": "关于对甘肃省敦煌种业集团股份有限公司采取责令改正措施并对周彪、王栋、武兴旺采取出具警示函措施的决定",
    "docNo": "",
    "party": "",
-   "url": "https://www.csrc.gov.cn/gansu/c104577/c7680107/content.shtml"
+   "url": "https://www.csrc.gov.cn/gansu/c101379/c7680130/content.shtml"
+  },
+  {
+   "date": "2026-12-25",
+   "channel": "监管工作",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "广东证监局召开辖区行业机构科技与信息安全工作会议",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/guangdong/c100961/c7680144/content.shtml"
+  },
+  {
+   "date": "2026-12-25",
+   "channel": "监管工作",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "辖区市场统计月报（2026年11月）",
+   "docNo": "",
+   "party": "2026年11月",
+   "url": "https://www.csrc.gov.cn/shanxi/c100391/c7680137/content.shtml"
+  },
+  {
+   "date": "2026-12-25",
+   "channel": "监管工作",
+   "column": "辖区监管动态",
+   "tag": "警示函",
+   "title": "关于对兰州亚太投资管理有限公司采取出具警示函监管措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/gansu/c101379/c7680080/content.shtml"
+  },
+  {
+   "date": "2026-12-25",
+   "channel": "监管工作",
+   "column": "辖区监管动态",
+   "tag": "警示函",
+   "title": "关于对甘肃交建投资基金管理有限公司采取出具警示函监管措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/gansu/c101379/c7680079/content.shtml"
+  },
+  {
+   "date": "2026-12-25",
+   "channel": "通知公告",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "内蒙古辖区资本市场月度统计（2026年9月）",
+   "docNo": "",
+   "party": "2026年9月",
+   "url": "https://www.csrc.gov.cn/neimenggu/c103721/c7680020/content.shtml"
+  },
+  {
+   "date": "2026-12-25",
+   "channel": "监管工作",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "重庆辖区举办2026年上市公司财务总监培训交流会",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/chongqing/c101075/c7679960/content.shtml"
+  },
+  {
+   "date": "2026-12-25",
+   "channel": "监管工作",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "山东辖区举办200人银行专题培训",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/shandong/c100809/c7679958/content.shtml"
+  },
+  {
+   "date": "2026-12-25",
+   "channel": "监管工作",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "青岛局党委推动学习贯彻党的二十届五中全会精神走深走实",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/qingdao/c101719/c7679957/content.shtml"
+  },
+  {
+   "date": "2026-12-25",
+   "channel": "通知公告",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "厦门证监局证券期货经营机构行政许可事项审核过程公示表2026-12-25",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/xiamen/c104096/c7679697/content.shtml"
+  },
+  {
+   "date": "2026-12-25",
+   "channel": "通知公告",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "西藏证监局2026年债券发行人“双随机”现场检查名单公示",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/xizang/c104704/c7679847/content.shtml"
+  },
+  {
+   "date": "2026-12-25",
+   "channel": "通知公告",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "西藏证监局2026年上市公司、审计评估机构执业项目“双随机”现场检查对象名单公示",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/xizang/c104704/c7679845/content.shtml"
   },
   {
    "date": "2026-12-25",
@@ -131,26 +251,6 @@
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/anhui/c103990/c7680105/content.shtml"
-  },
-  {
-   "date": "2026-12-25",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "警示函",
-   "title": "关于对兰州亚太投资管理有限公司采取出具警示函监管措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/gansu/c104578/c7680086/content.shtml"
-  },
-  {
-   "date": "2026-12-25",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "警示函",
-   "title": "关于对甘肃交建投资基金管理有限公司采取出具警示函监管措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/gansu/c104578/c7680083/content.shtml"
   },
   {
    "date": "2026-12-25",
@@ -383,94 +483,24 @@
    "url": "https://www.csrc.gov.cn/xinjiang/c104370/c7679902/content.shtml"
   },
   {
-   "date": "2026-12-25",
+   "date": "2026-12-24",
    "channel": "监管工作",
    "column": "辖区监管动态",
    "tag": "监管措施",
-   "title": "广东证监局召开辖区行业机构科技与信息安全工作会议",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/guangdong/c100961/c7680144/content.shtml"
-  },
-  {
-   "date": "2026-12-25",
-   "channel": "监管工作",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "辖区市场统计月报（2026年11月）",
+   "title": "贵州辖区证券期货市场概况（2026年11月)",
    "docNo": "",
    "party": "2026年11月",
-   "url": "https://www.csrc.gov.cn/shanxi/c100391/c7680137/content.shtml"
+   "url": "https://www.csrc.gov.cn/guizhou/c104861/c7679725/content.shtml"
   },
   {
-   "date": "2026-12-25",
-   "channel": "通知公告",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "内蒙古辖区资本市场月度统计（2026年9月）",
-   "docNo": "",
-   "party": "2026年9月",
-   "url": "https://www.csrc.gov.cn/neimenggu/c103721/c7680020/content.shtml"
-  },
-  {
-   "date": "2026-12-25",
+   "date": "2026-12-24",
    "channel": "监管工作",
    "column": "辖区监管动态",
    "tag": "监管措施",
-   "title": "重庆辖区举办2026年上市公司财务总监培训交流会",
+   "title": "关于谨防冒用中央汇金投资有限公司名义进行诈骗的通报",
    "docNo": "",
    "party": "",
-   "url": "https://www.csrc.gov.cn/chongqing/c101075/c7679960/content.shtml"
-  },
-  {
-   "date": "2026-12-25",
-   "channel": "监管工作",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "山东辖区举办200人银行专题培训",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/shandong/c100809/c7679958/content.shtml"
-  },
-  {
-   "date": "2026-12-25",
-   "channel": "监管工作",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "青岛局党委推动学习贯彻党的二十届五中全会精神走深走实",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/qingdao/c101719/c7679957/content.shtml"
-  },
-  {
-   "date": "2026-12-25",
-   "channel": "通知公告",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "厦门证监局证券期货经营机构行政许可事项审核过程公示表2026-12-25",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/xiamen/c104096/c7679697/content.shtml"
-  },
-  {
-   "date": "2026-12-25",
-   "channel": "通知公告",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "西藏证监局2026年债券发行人“双随机”现场检查名单公示",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/xizang/c104704/c7679847/content.shtml"
-  },
-  {
-   "date": "2026-12-25",
-   "channel": "通知公告",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "西藏证监局2026年上市公司、审计评估机构执业项目“双随机”现场检查对象名单公示",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/xizang/c104704/c7679845/content.shtml"
+   "url": "https://www.csrc.gov.cn/jilin/c106433/c7679571/content.shtml"
   },
   {
    "date": "2026-12-24",
@@ -683,56 +713,6 @@
    "url": "https://www.csrc.gov.cn/hebei/c103648/c7679573/content.shtml"
   },
   {
-   "date": "2026-12-24",
-   "channel": "监管工作",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "贵州辖区证券期货市场概况（2026年11月)",
-   "docNo": "",
-   "party": "2026年11月",
-   "url": "https://www.csrc.gov.cn/guizhou/c104861/c7679725/content.shtml"
-  },
-  {
-   "date": "2026-12-24",
-   "channel": "监管工作",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "关于谨防冒用中央汇金投资有限公司名义进行诈骗的通报",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/jilin/c106433/c7679571/content.shtml"
-  },
-  {
-   "date": "2026-12-23",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "警示函",
-   "title": "关于对刘旭采取出具警示函措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/shandong/c104218/c7679448/content.shtml"
-  },
-  {
-   "date": "2026-12-23",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "警示函",
-   "title": "关于对邢计振采取出具警示函措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/shandong/c104218/c7679446/content.shtml"
-  },
-  {
-   "date": "2026-12-23",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "警示函",
-   "title": "关于对李振锋采取出具警示函措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/shandong/c104218/c7679444/content.shtml"
-  },
-  {
    "date": "2026-12-23",
    "channel": "监管工作",
    "column": "辖区监管动态",
@@ -761,6 +741,26 @@
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/zhejiang/c100657/c7679210/content.shtml"
+  },
+  {
+   "date": "2026-12-23",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "警示函",
+   "title": "关于对刘旭采取出具警示函措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/shandong/c104218/c7679448/content.shtml"
+  },
+  {
+   "date": "2026-12-23",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "警示函",
+   "title": "关于对邢计振采取出具警示函措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/shandong/c104218/c7679446/content.shtml"
   },
   {
    "date": "2026-12-21",
@@ -4145,9 +4145,76 @@
   },
   {
    "date": "2026-12-28",
+   "media": "界面新闻",
+   "title": "花都发力潮玩体育“新三板”，全国首个“冲浪+城市生活”综合体动工",
+   "url": "https://finance.eastmoney.com/a/202612283965524513.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-28",
+   "media": "每日经济新闻",
+   "title": "零跑成首个年销超100万辆的新势力车企，单价10万元以上产品占比超7成！朱江明：明年争取全年140万辆",
+   "url": "https://finance.eastmoney.com/a/202612283965517842.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-28",
+   "media": "界面新闻",
+   "title": "港股圣诞休市后补跌，信达生物跌超4%！港股通创新药ETF汇添富(159570)指数跌逾2%！国产首个，科伦博泰新一代RET抑制剂获批上市",
+   "url": "https://stock.eastmoney.com/a/202612283965547114.html",
+   "keyword": "首个",
+   "topics": [
+    "生物医药"
+   ],
+   "strong": true
+  },
+  {
+   "date": "2026-12-28",
+   "media": "上海证券报·中国证券网",
+   "title": "正大天晴乙肝新药TQA3605片Ⅲ期临床完成首批患者入组",
+   "url": "https://finance.eastmoney.com/a/202612283965550114.html",
+   "keyword": "首批",
+   "topics": [
+    "生物医药"
+   ],
+   "strong": true
+  },
+  {
+   "date": "2026-12-28",
    "media": "证券日报",
    "title": "首批5年期养老理财到期 4只产品年化收益率均超2%",
    "url": "https://bank.eastmoney.com/a/202612283965323637.html",
+   "keyword": "首批",
+   "topics": [],
+   "strong": false
+  },
+  {
+   "date": "2026-12-28",
+   "media": "新华财经",
+   "title": "上海静安SaS创新社区首批企业签约入驻",
+   "url": "https://finance.eastmoney.com/a/202612283965551281.html",
+   "keyword": "首批",
+   "topics": [],
+   "strong": false
+  },
+  {
+   "date": "2026-12-28",
+   "media": "21世纪经济报道",
+   "title": "首批零碳工厂名单公示；CCER方法学再扩容五项｜碳中和周报",
+   "url": "https://finance.eastmoney.com/a/202612283965481753.html",
+   "keyword": "首批",
+   "topics": [],
+   "strong": false
+  },
+  {
+   "date": "2026-12-28",
+   "media": "每日经济新闻",
+   "title": "AI模型密集升级引爆应用落地，游戏或成首批受益赛道，游戏ETF华夏（159869）早盘略微震荡",
+   "url": "https://stock.eastmoney.com/a/202612283965457030.html",
    "keyword": "首批",
    "topics": [],
    "strong": false
@@ -5181,73 +5248,6 @@
    "keyword": "首条",
    "topics": [],
    "strong": false
-  },
-  {
-   "date": "2026-12-20",
-   "media": "每日经济新闻",
-   "title": "停牌20个月，“安徽首家港股IPO上市房企”被强制除牌",
-   "url": "https://finance.eastmoney.com/a/202612203959923860.html",
-   "keyword": "首家",
-   "topics": [],
-   "strong": false
-  },
-  {
-   "date": "2026-12-19",
-   "media": "每日经济新闻",
-   "title": "一线调研 | 黄土地上的绿色“算”法：从甘肃庆阳首单算力贷款看“东数西算”",
-   "url": "https://bank.eastmoney.com/a/202612193959694360.html",
-   "keyword": "首单",
-   "topics": [
-    "算力/AI"
-   ],
-   "strong": true
-  },
-  {
-   "date": "2026-12-19",
-   "media": "界面新闻",
-   "title": "能源早报｜四川盆地首个亿吨级页岩油田诞生；北方稀土拟整合奉兴新材料及金蒙汇磁",
-   "url": "https://finance.eastmoney.com/a/202612193959694592.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-19",
-   "media": "人民日报",
-   "title": "我国首个科考船专用口岸启用",
-   "url": "https://finance.eastmoney.com/a/202612193959505210.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-19",
-   "media": "每日经济新闻",
-   "title": "全国首个气象灾害防御跨省四市协同立法 2027年起施行",
-   "url": "https://finance.eastmoney.com/a/202612193959752383.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-19",
-   "media": "21世纪经济报道",
-   "title": "广东专家团队成功研发首个新就业群体“三车两员”数学模型",
-   "url": "https://finance.eastmoney.com/a/202612193959745369.html",
-   "keyword": "首个",
-   "topics": [
-    "算力/AI"
-   ],
-   "strong": true
-  },
-  {
-   "date": "2026-12-19",
-   "media": "证券日报",
-   "title": "绿源集团控股发布行业首个开源鸿蒙原生车载智能体 两轮车跨入“独立车机时代”",
-   "url": "https://finance.eastmoney.com/a/202612193959722764.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
   }
  ],
  "review": {
