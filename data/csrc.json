@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-28 01:10",
- "mediaFetchedAt": "2026-12-28 01:10",
+ "generatedAt": "2026-12-28 09:16",
+ "mediaFetchedAt": "2026-12-28 09:16",
  "mediaStale": false,
  "mediaChannels": {
-  "eastmoney": 18,
+  "eastmoney": 19,
   "papers": 0
  },
  "kpi": {
@@ -14,7 +14,7 @@
   "reitsApproved30d": 2,
   "ipoApproved30d": 5,
   "mediaTotal": 120,
-  "mediaStrong": 76,
+  "mediaStrong": 77,
   "activeTotal": 253,
   "successTotal": 147,
   "cycleRecentAvg": 176,
@@ -22,6 +22,26 @@
   "cycleVerdict": "加快 35%"
  },
  "penalty": [
+  {
+   "date": "2026-12-28",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "警示函",
+   "title": "关于对大连金玛商城企业集团有限公司、王洪飞采取出具警示函措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/dalian/c104244/c7680403/content.shtml"
+  },
+  {
+   "date": "2026-12-28",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "警示函",
+   "title": "关于对正源房地产开发有限公司、杨军采取出具警示函措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/dalian/c104244/c7680400/content.shtml"
+  },
   {
    "date": "2026-12-25",
    "channel": "行政监管措施",
@@ -711,26 +731,6 @@
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/shandong/c104218/c7679444/content.shtml"
-  },
-  {
-   "date": "2026-12-23",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "责令改正",
-   "title": "关于对深圳市中金岭南期货有限公司临沂营业部采取责令改正措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/shandong/c104218/c7679442/content.shtml"
-  },
-  {
-   "date": "2026-12-23",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "警示函",
-   "title": "关于对水发基金管理有限公司采取出具警示函措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/shandong/c104218/c7679439/content.shtml"
   },
   {
    "date": "2026-12-23",
@@ -4117,6 +4117,42 @@
  ],
  "media": [
   {
+   "date": "2026-12-28",
+   "media": "界面新闻",
+   "title": "零跑汽车成为首个年销量超过100万辆的新势力车企",
+   "url": "https://finance.eastmoney.com/a/202612283965390166.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-28",
+   "media": "第一财经",
+   "title": "首个年销量破100万辆的新势力出现了",
+   "url": "https://finance.eastmoney.com/a/202612283965386365.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-28",
+   "media": "界面新闻",
+   "title": "AI早报 | 智元将发布首个具身偶像——超拟人高阶智能机器人NORA；智元在横琴长隆飞船乐园部署机器人超600台",
+   "url": "https://finance.eastmoney.com/a/202612283965376429.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-28",
+   "media": "证券日报",
+   "title": "首批5年期养老理财到期 4只产品年化收益率均超2%",
+   "url": "https://bank.eastmoney.com/a/202612283965323637.html",
+   "keyword": "首批",
+   "topics": [],
+   "strong": false
+  },
+  {
    "date": "2026-12-27",
    "media": "人民日报",
    "title": "编制发布首个五年发展规划、国际竞争力不断增强—— 香港由治及兴的良好局面进一步巩固（香江在线）",
@@ -4177,6 +4213,15 @@
    "title": "国内首条8英寸硅光产线在星钥光子通线",
    "url": "https://finance.eastmoney.com/a/202612273965284120.html",
    "keyword": "首条",
+   "topics": [],
+   "strong": false
+  },
+  {
+   "date": "2026-12-27",
+   "media": "中国证券报·中证网",
+   "title": "易方达基金作为首批官方应用之一入驻千问办公",
+   "url": "https://finance.eastmoney.com/a/202612273965318654.html",
+   "keyword": "首批",
    "topics": [],
    "strong": false
   },
@@ -5203,51 +5248,6 @@
    "keyword": "首个",
    "topics": [],
    "strong": true
-  },
-  {
-   "date": "2026-12-19",
-   "media": "上海证券报·中国证券网",
-   "title": "首个物流行业大数据平台“物流有数”发布",
-   "url": "https://finance.eastmoney.com/a/202612193959782014.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-19",
-   "media": "人民日报经济社会",
-   "title": "这一“首个”里，有中国式现代化的密码",
-   "url": "https://finance.eastmoney.com/a/202612193959778480.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-19",
-   "media": "上海证券报",
-   "title": "首批主动ETF上市近一月 部分基金持仓结构变动快",
-   "url": "https://finance.eastmoney.com/a/202612193959473388.html",
-   "keyword": "首批",
-   "topics": [],
-   "strong": false
-  },
-  {
-   "date": "2026-12-19",
-   "media": "界面新闻",
-   "title": "泡泡玛特美国首家旗舰店在纽约揭幕",
-   "url": "https://finance.eastmoney.com/a/202612193959689986.html",
-   "keyword": "首家",
-   "topics": [],
-   "strong": false
-  },
-  {
-   "date": "2026-12-19",
-   "media": "科创板日报",
-   "title": "段永平现身泡泡玛特美国首家旗舰店开业仪式",
-   "url": "https://finance.eastmoney.com/a/202612193959730082.html",
-   "keyword": "首家",
-   "topics": [],
-   "strong": false
   }
  ],
  "review": {

@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28 01:15",
+ "generatedAt": "2026-12-28 09:20",
  "month": 12,
  "hotPeriod": "12月",
- "candidateCount": 375,
+ "candidateCount": 376,
  "nodes": {
   "1-2月": {
    "status": "pass",
@@ -386,6 +386,14 @@
    "status": "hot",
    "docs": [
     {
+     "label": "2026-12-28 · 硬投资软建设服务“一老一小”（经济日报）",
+     "title": "硬投资软建设服务“一老一小”",
+     "url": "http://paper.ce.cn/pc/content/202612/28/content_344167.html",
+     "date": "2026-12-28",
+     "source": "经济日报",
+     "noise": false
+    },
+    {
      "label": "2026-12-27 · 2026年1—11月份全国规模以上工业企业利润增长14.8%（国家统计局最新数据发布）",
      "title": "2026年1—11月份全国规模以上工业企业利润增长14.8%",
      "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html",
@@ -423,14 +431,6 @@
      "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261225_1966157.html",
      "date": "2026-12-25",
      "source": "国家统计局最新数据发布",
-     "noise": false
-    },
-    {
-     "label": "2026-12-25 · 更加注重政策与改革一体谋划（经济日报）",
-     "title": "更加注重政策与改革一体谋划",
-     "url": "http://paper.ce.cn/pc/content/202612/25/content_343973.html",
-     "date": "2026-12-25",
-     "source": "经济日报",
      "noise": false
     }
    ],
