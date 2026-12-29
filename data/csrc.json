@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-29 19:27",
- "mediaFetchedAt": "2026-12-29 19:27",
+ "generatedAt": "2026-12-30 01:27",
+ "mediaFetchedAt": "2026-12-30 01:27",
  "mediaStale": false,
  "mediaChannels": {
-  "eastmoney": 25,
+  "eastmoney": 15,
   "papers": 0
  },
  "kpi": {
@@ -14,8 +14,8 @@
   "reitsApproved30d": 2,
   "ipoApproved30d": 5,
   "mediaTotal": 120,
-  "mediaStrong": 71,
-  "activeTotal": 295,
+  "mediaStrong": 69,
+  "activeTotal": 309,
   "successTotal": 147,
   "cycleRecentAvg": 176,
   "cyclePrevAvg": 269,
@@ -4214,6 +4214,15 @@
   },
   {
    "date": "2026-12-29",
+   "media": "财联社",
+   "title": "元点机器人全球首个5000台消费级人形机器人量产交付",
+   "url": "https://finance.eastmoney.com/a/202612293967057439.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-29",
    "media": "中国证券报",
    "title": "首批养老理财到期收益出炉 业绩比较基准不能视为收益承诺",
    "url": "https://bank.eastmoney.com/a/202612293966254498.html",
@@ -4317,6 +4326,24 @@
    "title": "上纬新材：Q1/T1机器人已量产销售 取得全球首张人形机器人UL3300证书",
    "url": "https://finance.eastmoney.com/a/202612293966749877.html",
    "keyword": "首张",
+   "topics": [],
+   "strong": false
+  },
+  {
+   "date": "2026-12-29",
+   "media": "上海证券报·中国证券网",
+   "title": "瑞松科技向西部数据交付首批全自动化UV固化存储设备",
+   "url": "https://finance.eastmoney.com/a/202612293967126641.html",
+   "keyword": "首批",
+   "topics": [],
+   "strong": false
+  },
+  {
+   "date": "2026-12-29",
+   "media": "财联社",
+   "title": "创业板开启做市机制 首批券商待入场 鼓励“谁保荐谁做市”",
+   "url": "https://finance.eastmoney.com/a/202612293966981462.html",
+   "keyword": "首批",
    "topics": [],
    "strong": false
   },
@@ -5214,56 +5241,29 @@
     "生物医药"
    ],
    "strong": true
-  },
-  {
-   "date": "2026-12-22",
-   "media": "第一财经",
-   "title": "大湾区首个变速抽蓄工程首批机组投产",
-   "url": "https://finance.eastmoney.com/a/202612223961187232.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-22",
-   "media": "澎湃新闻",
-   "title": "首个新闻出版业AI版权集体诉讼！《新闻周刊》要求OpenAI每件作品最高赔偿15万美元",
-   "url": "https://finance.eastmoney.com/a/202612223961185960.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-22",
-   "media": "21世纪经济报道",
-   "title": "港股物理AI概念集体走强，全球首个物理AI实体数据商店启用丨港股异动",
-   "url": "https://finance.eastmoney.com/a/202612223961145475.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
   }
  ],
  "review": {
   "asOf": "2026-12-29",
-  "total": 4422,
-  "pipelineTotal": 817,
-  "activeTotal": 295,
+  "total": 4427,
+  "pipelineTotal": 824,
+  "activeTotal": 309,
   "successTotal": 147,
   "failTotal": 200,
   "stages": [
    {
     "name": "已受理",
-    "count": 21,
+    "count": 28,
     "kind": "active"
    },
    {
     "name": "已问询",
-    "count": 236,
+    "count": 242,
     "kind": "active"
    },
    {
     "name": "上市委会议通过",
-    "count": 13,
+    "count": 14,
     "kind": "active"
    },
    {
@@ -5285,15 +5285,15 @@
   "markets": [
    {
     "name": "北交所",
-    "count": 389
+    "count": 392
    },
    {
     "name": "创业板",
-    "count": 175
+    "count": 177
    },
    {
     "name": "科创板",
-    "count": 124
+    "count": 125
    },
    {
     "name": "沪主板",
@@ -5301,21 +5301,21 @@
    },
    {
     "name": "深主板",
-    "count": 61
+    "count": 62
    }
   ],
   "industries": [
    {
     "name": "计算机、通信和其他电子设备制造业",
-    "count": 147
+    "count": 149
    },
    {
     "name": "专用设备制造业",
-    "count": 108
+    "count": 110
    },
    {
     "name": "电气机械和器材制造业",
-    "count": 66
+    "count": 67
    },
    {
     "name": "汽车制造业",
@@ -5335,7 +5335,7 @@
    },
    {
     "name": "橡胶和塑料制品业",
-    "count": 28
+    "count": 29
    },
    {
     "name": "医药制造业",
@@ -5401,13 +5401,13 @@
     },
     {
      "month": "26-10",
-     "avg": 149,
-     "n": 3
+     "avg": 152,
+     "n": 2
     },
     {
      "month": "26-11",
-     "avg": 180,
-     "n": 1
+     "avg": 162,
+     "n": 2
     },
     {
      "month": "26-12",
@@ -5424,8 +5424,8 @@
     },
     {
      "company": "上海季丰电子股份有限公司",
-     "days": 142,
-     "date": "2026-10-30",
+     "days": 145,
+     "date": "2026-11-02",
      "market": "创业板"
     },
     {
@@ -5485,11 +5485,11 @@
     "days": 180
    },
    {
-    "date": "2026-10-30",
+    "date": "2026-11-02",
     "company": "上海季丰电子股份有限公司",
     "market": "创业板",
     "industry": "专业技术服务业",
-    "days": 142
+    "days": 145
    },
    {
     "date": "2026-10-27",
@@ -5668,6 +5668,16 @@
    },
    {
     "date": "2026-12-29",
+    "acceptDate": "2026-06-27",
+    "company": "上海亿钶气体股份有限公司",
+    "market": "创业板",
+    "industry": "化学原料及化学制品制造业",
+    "state": "已问询",
+    "region": "上海",
+    "sponsor": "华泰联合证券有限责任公司"
+   },
+   {
+    "date": "2026-12-29",
     "acceptDate": "2026-06-05",
     "company": "苏州英特模科技股份有限公司",
     "market": "创业板",
@@ -5675,6 +5685,16 @@
     "state": "已问询",
     "region": "江苏",
     "sponsor": "华泰联合证券有限责任公司"
+   },
+   {
+    "date": "2026-12-29",
+    "acceptDate": "2026-12-29",
+    "company": "宁波昌亚新材料科技股份有限公司",
+    "market": "北交所",
+    "industry": "橡胶和塑料制品业",
+    "state": "已受理",
+    "region": "浙江省 宁波市",
+    "sponsor": "国泰海通证券股份有限公司"
    },
    {
     "date": "2026-12-29",
@@ -5698,6 +5718,86 @@
    },
    {
     "date": "2026-12-29",
+    "acceptDate": "2025-12-24",
+    "company": "广东博迈医疗科技股份有限公司",
+    "market": "创业板",
+    "industry": "专用设备制造业",
+    "state": "上市委会议通过",
+    "region": "广东",
+    "sponsor": "中国国际金融股份有限公司"
+   },
+   {
+    "date": "2026-12-29",
+    "acceptDate": "2026-12-29",
+    "company": "深圳市深视智能科技股份有限公司",
+    "market": "科创板",
+    "industry": "仪器仪表制造业",
+    "state": "已受理",
+    "region": "广东",
+    "sponsor": "中国国际金融股份有限公司"
+   },
+   {
+    "date": "2026-12-29",
+    "acceptDate": "2026-06-25",
+    "company": "山东高速信联科技股份有限公司",
+    "market": "创业板",
+    "industry": "软件和信息技术服务业",
+    "state": "已问询",
+    "region": "山东",
+    "sponsor": "中泰证券股份有限公司"
+   },
+   {
+    "date": "2026-12-29",
+    "acceptDate": "2026-12-29",
+    "company": "江阴市辉龙科技股份有限公司",
+    "market": "创业板",
+    "industry": "专用设备制造业",
+    "state": "已受理",
+    "region": "江苏",
+    "sponsor": "华泰联合证券有限责任公司"
+   },
+   {
+    "date": "2026-12-29",
+    "acceptDate": "2026-12-29",
+    "company": "珠海趣印科技股份有限公司",
+    "market": "深主板",
+    "industry": "计算机、通信和其他电子设备制造业",
+    "state": "已受理",
+    "region": "广东",
+    "sponsor": "中信证券股份有限公司"
+   },
+   {
+    "date": "2026-12-29",
+    "acceptDate": "2026-12-29",
+    "company": "深圳硕日新能科技股份有限公司",
+    "market": "创业板",
+    "industry": "电气机械和器材制造业",
+    "state": "已受理",
+    "region": "广东",
+    "sponsor": "国泰海通证券股份有限公司"
+   },
+   {
+    "date": "2026-12-29",
+    "acceptDate": "2026-12-29",
+    "company": "厦门市铂联科技股份有限公司",
+    "market": "北交所",
+    "industry": "计算机、通信和其他电子设备制造业",
+    "state": "已受理",
+    "region": "福建省 厦门市",
+    "sponsor": "国泰海通证券股份有限公司"
+   },
+   {
+    "date": "2026-12-29",
+    "acceptDate": "2026-12-29",
+    "company": "常州铭赛机器人科技股份有限公司",
+    "market": "北交所",
+    "industry": "专用设备制造业",
+    "state": "已受理",
+    "region": "江苏省 常州市",
+    "sponsor": "华泰联合证券有限责任公司"
+   },
+   {
+    "date": "2026-12-29",
     "acceptDate": "2026-06-29",
     "company": "北京术锐机器人股份有限公司",
     "market": "科创板",
@@ -5705,6 +5805,16 @@
     "state": "已问询",
     "region": "北京",
     "sponsor": "中信证券股份有限公司"
+   },
+   {
+    "date": "2026-12-29",
+    "acceptDate": "2026-06-24",
+    "company": "延长中科(大连)能源科技股份有限公司",
+    "market": "创业板",
+    "industry": "化学原料及化学制品制造业",
+    "state": "已问询",
+    "region": "辽宁",
+    "sponsor": "招商证券股份有限公司"
    },
    {
     "date": "2026-12-29",
@@ -5915,116 +6025,6 @@
     "state": "已受理",
     "region": "四川",
     "sponsor": "中信证券股份有限公司"
-   },
-   {
-    "date": "2026-12-25",
-    "acceptDate": "2026-05-15",
-    "company": "苏州华太电子技术股份有限公司",
-    "market": "科创板",
-    "industry": "计算机、通信和其他电子设备制造业",
-    "state": "已问询",
-    "region": "江苏",
-    "sponsor": "华泰联合证券有限责任公司"
-   },
-   {
-    "date": "2026-12-25",
-    "acceptDate": "2026-06-30",
-    "company": "北京华卓精科科技股份有限公司",
-    "market": "科创板",
-    "industry": "专用设备制造业",
-    "state": "已问询",
-    "region": "北京",
-    "sponsor": "招商证券股份有限公司"
-   },
-   {
-    "date": "2026-12-25",
-    "acceptDate": "2026-01-29",
-    "company": "北京华电光大环境股份有限公司",
-    "market": "北交所",
-    "industry": "专用设备制造业",
-    "state": "已问询",
-    "region": "北京市 昌平区",
-    "sponsor": "开源证券股份有限公司"
-   },
-   {
-    "date": "2026-12-25",
-    "acceptDate": "2025-12-29",
-    "company": "杭州沃镭智能科技股份有限公司",
-    "market": "科创板",
-    "industry": "专用设备制造业",
-    "state": "已问询",
-    "region": "浙江",
-    "sponsor": "中信建投证券股份有限公司"
-   },
-   {
-    "date": "2026-12-25",
-    "acceptDate": "2026-12-25",
-    "company": "浙江德斯泰新材料股份有限公司",
-    "market": "深主板",
-    "industry": "橡胶和塑料制品业",
-    "state": "已受理",
-    "region": "浙江",
-    "sponsor": "东方证券股份有限公司"
-   },
-   {
-    "date": "2026-12-24",
-    "acceptDate": "2026-06-08",
-    "company": "浙江胜华波电器股份有限公司",
-    "market": "沪主板",
-    "industry": "汽车制造业",
-    "state": "已收到注册申请材料",
-    "region": "浙江",
-    "sponsor": "国泰海通证券股份有限公司"
-   },
-   {
-    "date": "2026-12-24",
-    "acceptDate": "2025-12-31",
-    "company": "友邦散热器(常熟)股份有限公司",
-    "market": "北交所",
-    "industry": "电气机械和器材制造业",
-    "state": "已问询",
-    "region": "江苏省 苏州市",
-    "sponsor": "中信建投证券股份有限公司"
-   },
-   {
-    "date": "2026-12-24",
-    "acceptDate": "2026-12-24",
-    "company": "厦门笃正新能源股份有限公司",
-    "market": "创业板",
-    "industry": "电气机械和器材制造业",
-    "state": "已受理",
-    "region": "福建",
-    "sponsor": "广发证券股份有限公司"
-   },
-   {
-    "date": "2026-12-24",
-    "acceptDate": "2026-06-23",
-    "company": "深圳市华科精密工业股份有限公司",
-    "market": "创业板",
-    "industry": "计算机、通信和其他电子设备制造业",
-    "state": "已问询",
-    "region": "广东",
-    "sponsor": "国泰海通证券股份有限公司"
-   },
-   {
-    "date": "2026-12-24",
-    "acceptDate": "2026-06-23",
-    "company": "杭州湘滨电子科技股份有限公司",
-    "market": "创业板",
-    "industry": "汽车制造业",
-    "state": "已问询",
-    "region": "浙江",
-    "sponsor": "中信证券股份有限公司"
-   },
-   {
-    "date": "2026-12-24",
-    "acceptDate": "2026-12-24",
-    "company": "浙江锐鹰传感技术股份有限公司",
-    "market": "科创板",
-    "industry": "计算机、通信和其他电子设备制造业",
-    "state": "已受理",
-    "region": "浙江",
-    "sponsor": "国信证券股份有限公司"
    }
   ]
  }

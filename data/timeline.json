@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29 19:29",
+ "generatedAt": "2026-12-30 01:34",
  "month": 12,
  "hotPeriod": "12月",
  "candidateCount": 376,
@@ -386,6 +386,14 @@
    "status": "hot",
    "docs": [
     {
+     "label": "2026-12-29 · 关于2027年实施大规模设备更新和消费品以旧换新政策的通知（发改委最新政策文件）",
+     "title": "关于2027年实施大规模设备更新和消费品以旧换新政策的通知",
+     "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7089956.htm",
+     "date": "2026-12-29",
+     "source": "发改委最新政策文件",
+     "noise": false
+    },
+    {
      "label": "2026-12-29 · 2025年全国农业及相关产业增加值占GDP比重为14.98%（国家统计局最新数据发布）",
      "title": "2025年全国农业及相关产业增加值占GDP比重为14.98%",
      "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966200.html",
@@ -423,14 +431,6 @@
      "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7089831.htm",
      "date": "2026-12-28",
      "source": "国务院最新政策文件",
-     "noise": false
-    },
-    {
-     "label": "2026-12-28 · 国家统计局关于2025年国内生产总值最终核实的公告（国家统计局最新数据发布）",
-     "title": "国家统计局关于2025年国内生产总值最终核实的公告",
-     "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261228_1966164.html",
-     "date": "2026-12-28",
-     "source": "国家统计局最新数据发布",
      "noise": false
     }
    ],
