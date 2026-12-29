@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29 15:07",
+  "updated": "2026-12-29 19:29",
   "items": [
     {
       "url": "https://www.csrc.gov.cn/csrc/c105917/c7680103/content.shtml",
@@ -28,6 +28,16 @@
       "org": "证监会",
       "channel": "capital",
       "industry": "首发上市（IPO）",
+      "amountYi": null,
+      "src": "证监会审核台账"
+    },
+    {
+      "url": "https://www.csrc.gov.cn/csrc/c105911/c7680929/content.shtml",
+      "title": "关于同意广州瑞松智能科技股份有限公司向特定对象发行股票注册的批复",
+      "date": "2026-12-18",
+      "org": "证监会",
+      "channel": "capital",
+      "industry": "再融资",
       "amountYi": null,
       "src": "证监会审核台账"
     },
@@ -98,6 +108,16 @@
       "org": "证监会",
       "channel": "capital",
       "industry": "机构资格",
+      "amountYi": null,
+      "src": "证监会审核台账"
+    },
+    {
+      "url": "https://www.csrc.gov.cn/csrc/c106386/c7680948/content.shtml",
+      "title": "关于同意浙江华正新材料股份有限公司向特定对象发行股票注册的批复",
+      "date": "2026-12-08",
+      "org": "证监会",
+      "channel": "capital",
+      "industry": "再融资",
       "amountYi": null,
       "src": "证监会审核台账"
     },

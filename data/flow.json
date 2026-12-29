@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-29 15:07",
+  "generatedAt": "2026-12-29 19:29",
   "asOf": "2026-12",
   "asOfLabel": "2026年12月",
-  "archiveTotal": 310,
-  "archiveAdded": 0,
+  "archiveTotal": 312,
+  "archiveAdded": 2,
   "channels": [
     {
       "key": "special_fund",
@@ -1260,15 +1260,15 @@
           "cur": {
             "key": "2026-12",
             "label": "2026年12月",
-            "n": 14,
+            "n": 16,
             "amountYi": 0.0,
             "amountCount": 0,
             "industries": {
               "首发上市（IPO）": 4,
+              "再融资": 5,
               "机构资格": 2,
               "其他审核": 3,
-              "REITs 注册": 2,
-              "再融资": 3
+              "REITs 注册": 2
             }
           },
           "prev": {
@@ -1285,22 +1285,22 @@
               "REITs 注册": 5
             }
           },
-          "deltaPct": -60.0,
+          "deltaPct": -54.3,
           "deltaAmountPct": null
         },
         "quarter": {
           "cur": {
             "key": "2026Q4",
             "label": "2026年第4季度",
-            "n": 84,
+            "n": 86,
             "amountYi": 0.0,
             "amountCount": 0,
             "industries": {
               "首发上市（IPO）": 9,
+              "再融资": 22,
               "机构资格": 27,
               "其他审核": 21,
-              "REITs 注册": 7,
-              "再融资": 20
+              "REITs 注册": 7
             }
           },
           "prev": {
@@ -1318,22 +1318,22 @@
               "并购重组": 2
             }
           },
-          "deltaPct": -9.7,
+          "deltaPct": -7.5,
           "deltaAmountPct": null
         },
         "year": {
           "cur": {
             "key": "2026",
             "label": "2026年",
-            "n": 194,
+            "n": 196,
             "amountYi": 0.0,
             "amountCount": 0,
             "industries": {
               "首发上市（IPO）": 21,
+              "再融资": 34,
               "机构资格": 58,
               "其他审核": 57,
               "REITs 注册": 21,
-              "再融资": 32,
               "并购重组": 5
             }
           },
@@ -1350,7 +1350,7 @@
               "并购重组": 3
             }
           },
-          "deltaPct": 525.8,
+          "deltaPct": 532.3,
           "deltaAmountPct": null
         }
       },
@@ -1425,7 +1425,7 @@
           {
             "key": "2026-12",
             "label": "2026年12月",
-            "n": 14,
+            "n": 16,
             "amountYi": 0.0
           }
         ],
@@ -1451,7 +1451,7 @@
           {
             "key": "2026Q4",
             "label": "2026年第4季度",
-            "n": 84,
+            "n": 86,
             "amountYi": 0.0
           }
         ],
@@ -1465,13 +1465,62 @@
           {
             "key": "2026",
             "label": "2026年",
-            "n": 194,
+            "n": 196,
             "amountYi": 0.0
           }
         ]
       },
       "industries": {
         "month": [
+          {
+            "name": "再融资",
+            "cur": 5,
+            "prev": 6,
+            "deltaPct": -16.7,
+            "items": [
+              {
+                "title": "关于同意广州瑞松智能科技股份有限公司向特定对象发行股票注册的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c105911/c7680929/content.shtml",
+                "date": "2026-12-18",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              },
+              {
+                "title": "关于同意浙江华正新材料股份有限公司向特定对象发行股票注册的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c106386/c7680948/content.shtml",
+                "date": "2026-12-08",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              },
+              {
+                "title": "关于同意萍乡农村商业银行股份有限公司向特定对象发行股票注册的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c101830/c7675431/content.shtml",
+                "date": "2026-12-01",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              },
+              {
+                "title": "关于同意江西宜丰农村商业银行股份有限公司向特定对象发行股票注册的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c101830/c7675427/content.shtml",
+                "date": "2026-12-01",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              },
+              {
+                "title": "关于同意黄山屯溪农村商业银行股份有限公司向特定对象发行股票注册的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c101830/c7675423/content.shtml",
+                "date": "2026-12-01",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              }
+            ],
+            "totalItems": 5
+          },
           {
             "name": "首发上市（IPO）",
             "cur": 4,
@@ -1539,39 +1588,6 @@
                 "title": "关于同意芜湖三联锻造股份有限公司向不特定对象发行可转换公司债券注册的批复",
                 "url": "https://www.csrc.gov.cn/csrc/c106386/c7676735/content.shtml",
                 "date": "2026-12-04",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              }
-            ],
-            "totalItems": 3
-          },
-          {
-            "name": "再融资",
-            "cur": 3,
-            "prev": 6,
-            "deltaPct": -50.0,
-            "items": [
-              {
-                "title": "关于同意萍乡农村商业银行股份有限公司向特定对象发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101830/c7675431/content.shtml",
-                "date": "2026-12-01",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意江西宜丰农村商业银行股份有限公司向特定对象发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101830/c7675427/content.shtml",
-                "date": "2026-12-01",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意黄山屯溪农村商业银行股份有限公司向特定对象发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101830/c7675423/content.shtml",
-                "date": "2026-12-01",
                 "org": "证监会",
                 "amountYi": null,
                 "src": "证监会审核台账"
@@ -1689,6 +1705,63 @@
             "totalItems": 27
           },
           {
+            "name": "再融资",
+            "cur": 22,
+            "prev": 12,
+            "deltaPct": 83.3,
+            "items": [
+              {
+                "title": "关于同意广州瑞松智能科技股份有限公司向特定对象发行股票注册的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c105911/c7680929/content.shtml",
+                "date": "2026-12-18",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              },
+              {
+                "title": "关于同意浙江华正新材料股份有限公司向特定对象发行股票注册的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c106386/c7680948/content.shtml",
+                "date": "2026-12-08",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              },
+              {
+                "title": "关于同意萍乡农村商业银行股份有限公司向特定对象发行股票注册的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c101830/c7675431/content.shtml",
+                "date": "2026-12-01",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              },
+              {
+                "title": "关于同意江西宜丰农村商业银行股份有限公司向特定对象发行股票注册的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c101830/c7675427/content.shtml",
+                "date": "2026-12-01",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              },
+              {
+                "title": "关于同意黄山屯溪农村商业银行股份有限公司向特定对象发行股票注册的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c101830/c7675423/content.shtml",
+                "date": "2026-12-01",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              },
+              {
+                "title": "关于同意重庆美利信科技股份有限公司向特定对象发行股票注册的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c105922/c7672040/content.shtml",
+                "date": "2026-11-20",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              }
+            ],
+            "totalItems": 22
+          },
+          {
             "name": "其他审核",
             "cur": 21,
             "prev": 22,
@@ -1744,63 +1817,6 @@
               }
             ],
             "totalItems": 21
-          },
-          {
-            "name": "再融资",
-            "cur": 20,
-            "prev": 12,
-            "deltaPct": 66.7,
-            "items": [
-              {
-                "title": "关于同意萍乡农村商业银行股份有限公司向特定对象发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101830/c7675431/content.shtml",
-                "date": "2026-12-01",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意江西宜丰农村商业银行股份有限公司向特定对象发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101830/c7675427/content.shtml",
-                "date": "2026-12-01",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意黄山屯溪农村商业银行股份有限公司向特定对象发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101830/c7675423/content.shtml",
-                "date": "2026-12-01",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意重庆美利信科技股份有限公司向特定对象发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c105922/c7672040/content.shtml",
-                "date": "2026-11-20",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意银川威力传动技术股份有限公司向特定对象发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c105922/c7672029/content.shtml",
-                "date": "2026-11-20",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意江西靖安农村商业银行股份有限公司向特定对象发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101830/c7673736/content.shtml",
-                "date": "2026-11-19",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              }
-            ],
-            "totalItems": 20
           },
           {
             "name": "首发上市（IPO）",
@@ -2042,10 +2058,26 @@
           },
           {
             "name": "再融资",
-            "cur": 32,
+            "cur": 34,
             "prev": 0,
             "deltaPct": 100.0,
             "items": [
+              {
+                "title": "关于同意广州瑞松智能科技股份有限公司向特定对象发行股票注册的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c105911/c7680929/content.shtml",
+                "date": "2026-12-18",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              },
+              {
+                "title": "关于同意浙江华正新材料股份有限公司向特定对象发行股票注册的批复",
+                "url": "https://www.csrc.gov.cn/csrc/c106386/c7680948/content.shtml",
+                "date": "2026-12-08",
+                "org": "证监会",
+                "amountYi": null,
+                "src": "证监会审核台账"
+              },
               {
                 "title": "关于同意萍乡农村商业银行股份有限公司向特定对象发行股票注册的批复",
                 "url": "https://www.csrc.gov.cn/csrc/c101830/c7675431/content.shtml",
@@ -2077,25 +2109,9 @@
                 "org": "证监会",
                 "amountYi": null,
                 "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意银川威力传动技术股份有限公司向特定对象发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c105922/c7672029/content.shtml",
-                "date": "2026-11-20",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意江西靖安农村商业银行股份有限公司向特定对象发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101830/c7673736/content.shtml",
-                "date": "2026-11-19",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
               }
             ],
-            "totalItems": 32
+            "totalItems": 34
           },
           {
             "name": "REITs 注册",
@@ -2283,7 +2299,7 @@
       "up": [],
       "down": [
         {
-          "name": "金融与资本",
+          "name": "教科文卫",
           "cur": 0,
           "prev": 1,
           "delta": -1,
@@ -2291,7 +2307,7 @@
           "url": ""
         },
         {
-          "name": "教科文卫",
+          "name": "金融与资本",
           "cur": 0,
           "prev": 1,
           "delta": -1,
@@ -2405,20 +2421,20 @@
           "url": "https://www.gov.cn/zhengce/zhengceku/202601/content_7055567.htm"
         },
         {
-          "name": "金融与资本",
-          "cur": 1,
-          "prev": 1,
-          "delta": 0,
-          "deltaPct": 0.0,
-          "url": "https://jrs.mof.gov.cn/zhengcefabu/phjr/202609/t20260929_3998312.htm"
-        },
-        {
           "name": "交通基础设施",
           "cur": 1,
           "prev": 1,
           "delta": 0,
           "deltaPct": 0.0,
           "url": "https://www.gov.cn/zhengce/zhengceku/202601/content_7054151.htm"
+        },
+        {
+          "name": "金融与资本",
+          "cur": 1,
+          "prev": 1,
+          "delta": 0,
+          "deltaPct": 0.0,
+          "url": "https://jrs.mof.gov.cn/zhengcefabu/phjr/202609/t20260929_3998312.htm"
         }
       ]
     }
@@ -2451,6 +2467,16 @@
       "org": "证监会",
       "channel": "capital",
       "industry": "首发上市（IPO）",
+      "amountYi": null,
+      "src": "证监会审核台账"
+    },
+    {
+      "url": "https://www.csrc.gov.cn/csrc/c105911/c7680929/content.shtml",
+      "title": "关于同意广州瑞松智能科技股份有限公司向特定对象发行股票注册的批复",
+      "date": "2026-12-18",
+      "org": "证监会",
+      "channel": "capital",
+      "industry": "再融资",
       "amountYi": null,
       "src": "证监会审核台账"
     },
@@ -2521,6 +2547,16 @@
       "org": "证监会",
       "channel": "capital",
       "industry": "机构资格",
+      "amountYi": null,
+      "src": "证监会审核台账"
+    },
+    {
+      "url": "https://www.csrc.gov.cn/csrc/c106386/c7680948/content.shtml",
+      "title": "关于同意浙江华正新材料股份有限公司向特定对象发行股票注册的批复",
+      "date": "2026-12-08",
+      "org": "证监会",
+      "channel": "capital",
+      "industry": "再融资",
       "amountYi": null,
       "src": "证监会审核台账"
     },
@@ -3601,26 +3637,6 @@
       "org": "证监会",
       "channel": "capital",
       "industry": "机构资格",
-      "amountYi": null,
-      "src": "证监会审核台账"
-    },
-    {
-      "url": "https://www.csrc.gov.cn/csrc/c101885/c7665274/content.shtml",
-      "title": "关于核准纳维资本管理公司合格境外投资者资格的批复",
-      "date": "2026-09-09",
-      "org": "证监会",
-      "channel": "capital",
-      "industry": "机构资格",
-      "amountYi": null,
-      "src": "证监会审核台账"
-    },
-    {
-      "url": "https://www.csrc.gov.cn/csrc/c106386/c7671542/content.shtml",
-      "title": "关于同意北京北摩高科摩擦材料股份有限公司向特定对象发行股票注册的批复",
-      "date": "2026-09-08",
-      "org": "证监会",
-      "channel": "capital",
-      "industry": "再融资",
       "amountYi": null,
       "src": "证监会审核台账"
     }
