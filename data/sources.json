@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30 02:29",
+ "generatedAt": "2026-12-30 10:00",
  "cards": [
   {
    "key": "policy",
@@ -16,7 +16,7 @@
    },
    "stale": false,
    "total": 94,
-   "fetchedAt": "2026-12-30 02:29",
+   "fetchedAt": "2026-12-30 10:00",
    "ageDays": 2
   },
   {
@@ -35,7 +35,7 @@
    },
    "stale": false,
    "total": 12,
-   "fetchedAt": "2026-12-30 02:29",
+   "fetchedAt": "2026-12-30 10:00",
    "ageDays": 162
   },
   {
@@ -54,7 +54,7 @@
    },
    "stale": false,
    "total": 21,
-   "fetchedAt": "2026-12-30 02:29",
+   "fetchedAt": "2026-12-30 10:00",
    "ageDays": 425
   },
   {
@@ -63,17 +63,17 @@
    "indexUrl": "https://www.people.com.cn",
    "indexLabel": "people.com.cn",
    "from": "commentary",
-   "href": "http://paper.ce.cn/pc/content/202612/28/content_344167.html",
+   "href": "http://paper.people.com.cn/rmrb/pc/content/202612/30/content_30200963.html",
    "latest": {
-    "title": "硬投资软建设服务“一老一小”",
-    "url": "http://paper.ce.cn/pc/content/202612/28/content_344167.html",
-    "date": "2026-12-28",
-    "source": "经济日报"
+    "title": "引领的力量",
+    "url": "http://paper.people.com.cn/rmrb/pc/content/202612/30/content_30200963.html",
+    "date": "2026-12-30",
+    "source": "人民日报"
    },
    "stale": false,
-   "total": 249,
-   "fetchedAt": "2026-12-30 02:29",
-   "ageDays": 2
+   "total": 251,
+   "fetchedAt": "2026-12-30 10:00",
+   "ageDays": 0
   }
  ],
  "stale": false,
