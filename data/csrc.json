@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-30 09:55",
- "mediaFetchedAt": "2026-12-30 09:55",
+ "generatedAt": "2026-12-30 20:13",
+ "mediaFetchedAt": "2026-12-30 20:13",
  "mediaStale": false,
  "mediaChannels": {
-  "eastmoney": 16,
+  "eastmoney": 12,
   "papers": 0
  },
  "kpi": {
@@ -14,8 +14,8 @@
   "reitsApproved30d": 2,
   "ipoApproved30d": 5,
   "mediaTotal": 120,
-  "mediaStrong": 65,
-  "activeTotal": 309,
+  "mediaStrong": 66,
+  "activeTotal": 298,
   "successTotal": 147,
   "cycleRecentAvg": 176,
   "cyclePrevAvg": 269,
@@ -27,10 +27,60 @@
    "channel": "行政监管措施",
    "column": "监管措施",
    "tag": "警示函",
+   "title": "关于对上海立信资产评估有限公司及相关人员采取出具警示函措施的决定〔2026〕246号",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/guangdong/c104560/c7681197/content.shtml"
+  },
+  {
+   "date": "2026-12-30",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "监管措施",
+   "title": "行政监管措施决定书〔2026〕60号",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/hebei/c103648/c7681181/content.shtml"
+  },
+  {
+   "date": "2026-12-30",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "监管措施",
+   "title": "行政监管措施决定书〔2026〕59号",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/hebei/c103648/c7681180/content.shtml"
+  },
+  {
+   "date": "2026-12-30",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "警示函",
    "title": "关于对山西乾朗投资管理有限公司采取出具警示函措施的决定",
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/shanxi/c103686/c7681081/content.shtml"
+  },
+  {
+   "date": "2026-12-30",
+   "channel": "通知公告",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "关于发布2026年度深圳辖区审计执业项目现场检查随机抽查结果的公告",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/shenzhen/c104305/c7681194/content.shtml"
+  },
+  {
+   "date": "2026-12-30",
+   "channel": "监管工作",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "陕西证监局指导行业协会加强上市公司专业培训",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/shaanxi/c101303/c7681171/content.shtml"
   },
   {
    "date": "2026-12-29",
@@ -704,36 +754,6 @@
   },
   {
    "date": "2026-12-24",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "责令改正",
-   "title": "厦门证监局关于对中国工商银行股份有限公司厦门市分行采取责令改正措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/xiamen/c104104/c7679748/content.shtml"
-  },
-  {
-   "date": "2026-12-24",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "警示函",
-   "title": "关于对天职国际会计师事务所（特殊普通合伙）及相关人员采取出具警示函监督管理措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/hunan/c104484/c7679728/content.shtml"
-  },
-  {
-   "date": "2026-12-24",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "警示函",
-   "title": "深圳证监局关于对深圳久安会计师事务所（特殊普通合伙）及相关人员采取出具警示函措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/shenzhen/c104320/c7679705/content.shtml"
-  },
-  {
-   "date": "2026-12-24",
    "channel": "监管工作",
    "column": "辖区监管动态",
    "tag": "监管措施",
@@ -1151,26 +1171,6 @@
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/jiangsu/c103887/c7676702/content.shtml"
-  },
-  {
-   "date": "2026-12-11",
-   "channel": "通知公告",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "江苏证监局关于2026年度上市公司现场检查随机抽取结果的公告",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/jiangsu/c103887/c7676692/content.shtml"
-  },
-  {
-   "date": "2026-12-10",
-   "channel": "通知公告",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "安徽证监局关于2026年度律师事务所从事证券法律业务现场检查随机抽查结果的公告",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/anhui/c103982/c7676497/content.shtml"
   },
   {
    "date": "2026-12-03",
@@ -4140,6 +4140,26 @@
   },
   {
    "date": "2026-12-30",
+   "media": "上海证券报·中国证券网",
+   "title": "全国首单水务类机构间REIT——首创水务机构间REIT扩募成功挂牌",
+   "url": "https://finance.eastmoney.com/a/202612303967867835.html",
+   "keyword": "首单",
+   "topics": [
+    "REITs"
+   ],
+   "strong": true
+  },
+  {
+   "date": "2026-12-30",
+   "media": "财联社",
+   "title": "上海首个绿电直连项目在崇明并网落地 预计年发电量4000万千瓦时",
+   "url": "https://finance.eastmoney.com/a/202612303968086525.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-30",
    "media": "证券时报",
    "title": "首批主动ETF开局良好 联接基金和第二批产品正在路上",
    "url": "https://stock.eastmoney.com/a/202612303967269673.html",
@@ -4170,6 +4190,24 @@
    "media": "每日经济新闻",
    "title": "华夏基金：首批主动ETF上市满月交卷即将扩容，透明运作支撑价值成长",
    "url": "https://stock.eastmoney.com/a/202612303967756423.html",
+   "keyword": "首批",
+   "topics": [],
+   "strong": false
+  },
+  {
+   "date": "2026-12-30",
+   "media": "上海证券报·中国证券网",
+   "title": "首批主动ETF上市以来运行平稳 第二批扩容持续提振市场信心",
+   "url": "https://stock.eastmoney.com/a/202612303968157170.html",
+   "keyword": "首批",
+   "topics": [],
+   "strong": false
+  },
+  {
+   "date": "2026-12-30",
+   "media": "证券日报",
+   "title": "好消息，首批“两新”国补资金已下达！",
+   "url": "https://finance.eastmoney.com/a/202612303967943812.html",
    "keyword": "首批",
    "topics": [],
    "strong": false
@@ -5201,49 +5239,13 @@
    "keyword": "首批",
    "topics": [],
    "strong": false
-  },
-  {
-   "date": "2026-12-23",
-   "media": "每日经济新闻",
-   "title": "专访｜GPT-Ada首批使用者发声！Epic Games CEO蒂姆·斯威尼：OpenAI邀请制不等于商业封锁，反对Anthropic借安全之名阻碍竞争，企业别被单一模型绑定",
-   "url": "https://finance.eastmoney.com/a/202612233962616660.html",
-   "keyword": "首批",
-   "topics": [],
-   "strong": false
-  },
-  {
-   "date": "2026-12-23",
-   "media": "财联社",
-   "title": "深港、粤澳跨境数据验证平台正式接通 首批跨平台应用场景涉及信用卡及贷款业务",
-   "url": "https://finance.eastmoney.com/a/202612233962411627.html",
-   "keyword": "首批",
-   "topics": [],
-   "strong": false
-  },
-  {
-   "date": "2026-12-23",
-   "media": "财联社",
-   "title": "洛轴股份：获国内首张时速300公里及以下动车组轴箱轴承CRCC认证",
-   "url": "https://finance.eastmoney.com/a/202612233962366460.html",
-   "keyword": "首张",
-   "topics": [],
-   "strong": false
-  },
-  {
-   "date": "2026-12-22",
-   "media": "每日经济新闻",
-   "title": "福田推出商用车首个全场景NOA 2700万辆存量市场开启智驾新博弈",
-   "url": "https://finance.eastmoney.com/a/202612223960583082.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
   }
  ],
  "review": {
-  "asOf": "2026-12-29",
+  "asOf": "2026-12-30",
   "total": 4427,
   "pipelineTotal": 824,
-  "activeTotal": 309,
+  "activeTotal": 298,
   "successTotal": 147,
   "failTotal": 200,
   "stages": [
@@ -5254,7 +5256,7 @@
    },
    {
     "name": "已问询",
-    "count": 242,
+    "count": 230,
     "kind": "active"
    },
    {
@@ -5623,6 +5625,86 @@
   ],
   "recentActive": [
    {
+    "date": "2026-12-30",
+    "acceptDate": "2026-06-30",
+    "company": "华科精准(北京)医疗设备股份有限公司",
+    "market": "科创板",
+    "industry": "专用设备制造业",
+    "state": "已问询",
+    "region": "北京",
+    "sponsor": "国泰海通证券股份有限公司"
+   },
+   {
+    "date": "2026-12-30",
+    "acceptDate": "2026-06-08",
+    "company": "中圣科技(江苏)集团股份有限公司",
+    "market": "深主板",
+    "industry": "专用设备制造业",
+    "state": "已问询",
+    "region": "江苏",
+    "sponsor": "国联民生证券承销保荐有限公司"
+   },
+   {
+    "date": "2026-12-30",
+    "acceptDate": "2026-06-29",
+    "company": "南京世和基因生物技术股份有限公司",
+    "market": "科创板",
+    "industry": "研究和试验发展",
+    "state": "已问询",
+    "region": "江苏",
+    "sponsor": "华泰联合证券有限责任公司"
+   },
+   {
+    "date": "2026-12-30",
+    "acceptDate": "2026-04-29",
+    "company": "广东纽恩泰新能源科技股份有限公司",
+    "market": "深主板",
+    "industry": "通用设备制造业",
+    "state": "已问询",
+    "region": "广东",
+    "sponsor": "国联民生证券承销保荐有限公司"
+   },
+   {
+    "date": "2026-12-30",
+    "acceptDate": "2026-06-27",
+    "company": "北京必迈体育股份有限公司",
+    "market": "深主板",
+    "industry": "纺织服装、服饰业",
+    "state": "已问询",
+    "region": "北京",
+    "sponsor": "兴业证券股份有限公司"
+   },
+   {
+    "date": "2026-12-30",
+    "acceptDate": "2026-06-24",
+    "company": "杭州朗迅科技股份有限公司",
+    "market": "深主板",
+    "industry": "计算机、通信和其他电子设备制造业",
+    "state": "已问询",
+    "region": "浙江",
+    "sponsor": "广发证券股份有限公司"
+   },
+   {
+    "date": "2026-12-30",
+    "acceptDate": "2026-05-08",
+    "company": "浙江欧诺机械科技股份有限公司",
+    "market": "深主板",
+    "industry": "专用设备制造业",
+    "state": "已问询",
+    "region": "浙江",
+    "sponsor": "光大证券股份有限公司"
+   },
+   {
+    "date": "2026-12-30",
+    "acceptDate": "2026-06-28",
+    "company": "康佰家医药集团股份有限公司",
+    "market": "沪主板",
+    "industry": "零售业",
+    "state": "已问询",
+    "region": "福建",
+    "sponsor": "中信证券股份有限公司"
+   },
+   {
     "date": "2026-12-29",
     "acceptDate": "2025-06-18",
     "company": "上海超导科技股份有限公司",
@@ -5651,16 +5733,6 @@
     "state": "已问询",
     "region": "北京",
     "sponsor": "中国国际金融股份有限公司"
-   },
-   {
-    "date": "2026-12-29",
-    "acceptDate": "2026-06-26",
-    "company": "广东德聚技术股份有限公司",
-    "market": "创业板",
-    "industry": "计算机、通信和其他电子设备制造业",
-    "state": "已问询",
-    "region": "广东",
-    "sponsor": "中信证券股份有限公司"
    },
    {
     "date": "2026-12-29",
@@ -5744,6 +5816,16 @@
    },
    {
     "date": "2026-12-29",
+    "acceptDate": "2026-06-22",
+    "company": "河南鑫宇光科技股份有限公司",
+    "market": "北交所",
+    "industry": "计算机、通信和其他电子设备制造业",
+    "state": "已问询",
+    "region": "河南省 焦作市",
+    "sponsor": "第一创业证券承销保荐有限责任公司"
+   },
+   {
+    "date": "2026-12-29",
     "acceptDate": "2026-12-29",
     "company": "江阴市辉龙科技股份有限公司",
     "market": "创业板",
@@ -5794,6 +5876,16 @@
    },
    {
     "date": "2026-12-29",
+    "acceptDate": "2026-06-30",
+    "company": "中煤(北京)环保股份有限公司",
+    "market": "北交所",
+    "industry": "生态保护和环境治理业",
+    "state": "已问询",
+    "region": "北京市 丰台区",
+    "sponsor": "天风证券股份有限公司"
+   },
+   {
+    "date": "2026-12-29",
     "acceptDate": "2026-06-29",
     "company": "北京术锐机器人股份有限公司",
     "market": "科创板",
@@ -5841,6 +5933,16 @@
     "state": "已问询",
     "region": "江苏",
     "sponsor": "中信建投证券股份有限公司"
+   },
+   {
+    "date": "2026-12-29",
+    "acceptDate": "2026-05-22",
+    "company": "东莞四维材料科技股份有限公司",
+    "market": "北交所",
+    "industry": "金属制品业",
+    "state": "已问询",
+    "region": "广东省 东莞市",
+    "sponsor": "东莞证券股份有限公司"
    },
    {
     "date": "2026-12-28",
@@ -5921,106 +6023,6 @@
     "state": "已受理",
     "region": "浙江",
     "sponsor": "中信建投证券股份有限公司"
-   },
-   {
-    "date": "2026-12-28",
-    "acceptDate": "2026-12-28",
-    "company": "昂宝集成电路股份有限公司",
-    "market": "创业板",
-    "industry": "软件和信息技术服务业",
-    "state": "已受理",
-    "region": "上海",
-    "sponsor": "华泰联合证券有限责任公司"
-   },
-   {
-    "date": "2026-12-28",
-    "acceptDate": "2026-06-24",
-    "company": "长虹塑料集团英派瑞塑料股份有限公司",
-    "market": "北交所",
-    "industry": "橡胶和塑料制品业",
-    "state": "已问询",
-    "region": "安徽省 芜湖市",
-    "sponsor": "国元证券股份有限公司"
-   },
-   {
-    "date": "2026-12-27",
-    "acceptDate": "2026-06-29",
-    "company": "英韧科技股份有限公司",
-    "market": "科创板",
-    "industry": "软件和信息技术服务业",
-    "state": "已问询",
-    "region": "上海",
-    "sponsor": "国泰海通证券股份有限公司"
-   },
-   {
-    "date": "2026-12-27",
-    "acceptDate": "2026-06-29",
-    "company": "苏州维衡科技股份有限公司",
-    "market": "创业板",
-    "industry": "电气机械和器材制造业",
-    "state": "已问询",
-    "region": "江苏",
-    "sponsor": "光大证券股份有限公司"
-   },
-   {
-    "date": "2026-12-25",
-    "acceptDate": "2026-06-29",
-    "company": "广东风华新能源股份有限公司",
-    "market": "北交所",
-    "industry": "电气机械和器材制造业",
-    "state": "已问询",
-    "region": "广东省 肇庆市",
-    "sponsor": "中信证券股份有限公司"
-   },
-   {
-    "date": "2026-12-25",
-    "acceptDate": "2025-12-29",
-    "company": "人本股份有限公司",
-    "market": "沪主板",
-    "industry": "通用设备制造业",
-    "state": "已问询",
-    "region": "浙江",
-    "sponsor": "中信证券股份有限公司"
-   },
-   {
-    "date": "2026-12-25",
-    "acceptDate": "2026-06-30",
-    "company": "新麦机械(中国)股份有限公司",
-    "market": "沪主板",
-    "industry": "专用设备制造业",
-    "state": "已问询",
-    "region": "江苏",
-    "sponsor": "中德证券有限责任公司"
-   },
-   {
-    "date": "2026-12-25",
-    "acceptDate": "2026-12-25",
-    "company": "中星微技术股份有限公司",
-    "market": "科创板",
-    "industry": "计算机、通信和其他电子设备制造业",
-    "state": "已受理",
-    "region": "广东",
-    "sponsor": "中国银河证券股份有限公司"
-   },
-   {
-    "date": "2026-12-25",
-    "acceptDate": "2026-06-02",
-    "company": "浙江长龙航空股份有限公司",
-    "market": "沪主板",
-    "industry": "航空运输业",
-    "state": "已问询",
-    "region": "浙江",
-    "sponsor": "华泰联合证券有限责任公司"
-   },
-   {
-    "date": "2026-12-25",
-    "acceptDate": "2026-12-25",
-    "company": "四川道弘新材料股份有限公司",
-    "market": "深主板",
-    "industry": "橡胶和塑料制品业",
-    "state": "已受理",
-    "region": "四川",
-    "sponsor": "中信证券股份有限公司"
    }
   ]
  }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30 10:00",
+ "generatedAt": "2026-12-30 20:17",
  "cards": [
   {
    "key": "policy",
@@ -7,17 +7,17 @@
    "indexUrl": "https://www.gov.cn/zhengce/zuixin.htm",
    "indexLabel": "gov.cn/zhengce 最新政策",
    "from": "gov",
-   "href": "https://www.gov.cn/zhengce/zhengceku/202612/content_7089831.htm",
+   "href": "https://www.gov.cn/zhengce/zhengceku/202612/content_7090051.htm",
    "latest": {
-    "title": "国务院办公厅关于印发《全民科学素质行动规划纲要实施方案》的通知",
-    "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7089831.htm",
-    "date": "2026-12-28",
+    "title": "中华人民共和国反间谍法实施条例",
+    "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7090051.htm",
+    "date": "2026-12-30",
     "source": "国务院最新政策文件"
    },
    "stale": false,
    "total": 94,
-   "fetchedAt": "2026-12-30 10:00",
-   "ageDays": 2
+   "fetchedAt": "2026-12-30 20:17",
+   "ageDays": 0
   },
   {
    "key": "bond",
@@ -26,17 +26,17 @@
    "indexLabel": "财政部预算司·国债发行",
    "include": "国债",
    "exclude": "会见|会谈|座谈|巡视|招聘|任免|公示|考试|培训",
-   "href": "https://www.gov.cn/zhengce/202607/content_7076206.htm",
+   "href": "https://bgt.mof.gov.cn/zhuantilanmu/rdwyh/czyw/202612/t20261230_4007663.htm",
    "latest": {
-    "title": "220亿元超长期特别国债，支持老旧营运货车报废更新",
-    "url": "https://www.gov.cn/zhengce/202607/content_7076206.htm",
-    "date": "2026-07-21",
-    "source": "gov.cn 文件库"
+    "title": "关于公布2027—2029年国债承销团成员名单的公告",
+    "url": "https://bgt.mof.gov.cn/zhuantilanmu/rdwyh/czyw/202612/t20261230_4007663.htm",
+    "date": "2026-12-30",
+    "source": "财政部"
    },
    "stale": false,
-   "total": 12,
-   "fetchedAt": "2026-12-30 10:00",
-   "ageDays": 162
+   "total": 13,
+   "fetchedAt": "2026-12-30 20:17",
+   "ageDays": 0
   },
   {
    "key": "localbond",
@@ -54,7 +54,7 @@
    },
    "stale": false,
    "total": 21,
-   "fetchedAt": "2026-12-30 10:00",
+   "fetchedAt": "2026-12-30 20:17",
    "ageDays": 425
   },
   {
@@ -72,7 +72,7 @@
    },
    "stale": false,
    "total": 251,
-   "fetchedAt": "2026-12-30 10:00",
+   "fetchedAt": "2026-12-30 20:17",
    "ageDays": 0
   }
  ],
