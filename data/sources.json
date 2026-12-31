@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31 05:11",
+ "generatedAt": "2026-12-31 09:49",
  "cards": [
   {
    "key": "policy",
@@ -16,7 +16,7 @@
    },
    "stale": false,
    "total": 94,
-   "fetchedAt": "2026-12-31 05:11",
+   "fetchedAt": "2026-12-31 09:49",
    "ageDays": 1
   },
   {
@@ -35,7 +35,7 @@
    },
    "stale": false,
    "total": 13,
-   "fetchedAt": "2026-12-31 05:11",
+   "fetchedAt": "2026-12-31 09:49",
    "ageDays": 1
   },
   {
@@ -54,7 +54,7 @@
    },
    "stale": false,
    "total": 21,
-   "fetchedAt": "2026-12-31 05:11",
+   "fetchedAt": "2026-12-31 09:49",
    "ageDays": 426
   },
   {
@@ -63,17 +63,17 @@
    "indexUrl": "https://www.people.com.cn",
    "indexLabel": "people.com.cn",
    "from": "commentary",
-   "href": "http://paper.people.com.cn/rmrb/pc/content/202612/30/content_30200963.html",
+   "href": "http://paper.ce.cn/pc/content/202612/31/content_344272.html",
    "latest": {
-    "title": "引领的力量",
-    "url": "http://paper.people.com.cn/rmrb/pc/content/202612/30/content_30200963.html",
-    "date": "2026-12-30",
-    "source": "人民日报"
+    "title": "发展新质生产力关键在因地制宜",
+    "url": "http://paper.ce.cn/pc/content/202612/31/content_344272.html",
+    "date": "2026-12-31",
+    "source": "经济日报"
    },
    "stale": false,
-   "total": 251,
-   "fetchedAt": "2026-12-31 05:11",
-   "ageDays": 1
+   "total": 253,
+   "fetchedAt": "2026-12-31 09:49",
+   "ageDays": 0
   }
  ],
  "stale": false,

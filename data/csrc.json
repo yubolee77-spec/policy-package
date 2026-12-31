@@ -1,36 +1,36 @@
 {
- "generatedAt": "2026-12-31 05:07",
- "mediaFetchedAt": "2026-12-31 05:07",
+ "generatedAt": "2026-12-31 09:45",
+ "mediaFetchedAt": "2026-12-31 09:45",
  "mediaStale": false,
  "mediaChannels": {
-  "eastmoney": 15,
+  "eastmoney": 16,
   "papers": 0
  },
  "kpi": {
-  "penaltyTotal": 235,
-  "penaltyMonth": 116,
+  "penaltyTotal": 234,
+  "penaltyMonth": 115,
   "approvalTotal": 174,
   "approvalMonth": 24,
   "reitsApproved30d": 2,
   "ipoApproved30d": 5,
   "mediaTotal": 120,
-  "mediaStrong": 68,
+  "mediaStrong": 67,
   "activeTotal": 313,
-  "successTotal": 147,
+  "successTotal": 145,
   "cycleRecentAvg": 176,
   "cyclePrevAvg": 269,
   "cycleVerdict": "加快 35%"
  },
  "penalty": [
   {
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "channel": "行政监管措施",
    "column": "监管措施",
    "tag": "警示函",
-   "title": "关于对上海立信资产评估有限公司及相关人员采取出具警示函措施的决定〔2026〕246号",
+   "title": "关于对中电科普天科技股份有限公司、周忠国、沈文明、蒋仕宝采取出具警示函措施的决定〔2026〕244号",
    "docNo": "",
    "party": "",
-   "url": "https://www.csrc.gov.cn/guangdong/c104560/c7681197/content.shtml"
+   "url": "https://www.csrc.gov.cn/guangdong/c104560/c7681250/content.shtml"
   },
   {
    "date": "2026-12-30",
@@ -624,6 +624,16 @@
   },
   {
    "date": "2026-12-25",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "警示函",
+   "title": "关于对长安银行股份有限公司采取出具警示函措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/shaanxi/c104628/c7681356/content.shtml"
+  },
+  {
+   "date": "2026-12-25",
    "channel": "监管工作",
    "column": "辖区监管动态",
    "tag": "监管措施",
@@ -741,16 +751,6 @@
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/xiamen/c104104/c7679753/content.shtml"
-  },
-  {
-   "date": "2026-12-24",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "责令改正",
-   "title": "厦门证监局关于对汇丰银行（中国）有限公司厦门分行采取责令改正措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/xiamen/c104104/c7679751/content.shtml"
   },
   {
    "date": "2026-12-24",
@@ -1161,16 +1161,6 @@
    "docNo": "",
    "party": "",
    "url": "https://www.csrc.gov.cn/jilin/c103788/c7676705/content.shtml"
-  },
-  {
-   "date": "2026-12-11",
-   "channel": "通知公告",
-   "column": "辖区监管动态",
-   "tag": "监管措施",
-   "title": "江苏证监局关于2026年度审计评估机构执业项目现场检查双随机抽取结果的公告",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/jiangsu/c103887/c7676702/content.shtml"
   },
   {
    "date": "2026-12-03",
@@ -4118,6 +4108,26 @@
  "media": [
   {
    "date": "2026-12-31",
+   "media": "界面新闻",
+   "title": "能源早报 | 杉杉股份高端偏光片项目投资额“腰斩”；上海首个绿电直连项目在崇明并网落地",
+   "url": "https://finance.eastmoney.com/a/202612313968758831.html",
+   "keyword": "首个",
+   "topics": [],
+   "strong": true
+  },
+  {
+   "date": "2026-12-31",
+   "media": "每日经济新闻",
+   "title": "江西首家星巴克非遗文旅店开业；上海迪士尼在沪外设立产业学院 | 消费早参",
+   "url": "https://finance.eastmoney.com/a/202612313968531854.html",
+   "keyword": "首家",
+   "topics": [
+    "消费/文旅"
+   ],
+   "strong": true
+  },
+  {
+   "date": "2026-12-31",
    "media": "新华社",
    "title": "几内亚比绍首批野生水产品启运中国",
    "url": "https://finance.eastmoney.com/a/202612313968492534.html",
@@ -4130,6 +4140,15 @@
    "media": "证券时报",
    "title": "2027年首批890亿元“两新”资金下达",
    "url": "https://finance.eastmoney.com/a/202612313968490950.html",
+   "keyword": "首批",
+   "topics": [],
+   "strong": false
+  },
+  {
+   "date": "2026-12-31",
+   "media": "证券时报网",
+   "title": "吉视传媒：打造本土精品视听IP “AI尚吉林”首批三部作品启动漫剧转化",
+   "url": "https://finance.eastmoney.com/a/202612313968905928.html",
    "keyword": "首批",
    "topics": [],
    "strong": false
@@ -5216,41 +5235,14 @@
    "keyword": "首单",
    "topics": [],
    "strong": true
-  },
-  {
-   "date": "2026-12-23",
-   "media": "中国证券报·中证网",
-   "title": "我国首个预包装食品数字标签国标发布",
-   "url": "https://finance.eastmoney.com/a/202612233962607811.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-23",
-   "media": "上海证券报·中国证券网",
-   "title": "全国首个湾区特殊资产投资基金在广州成立",
-   "url": "https://finance.eastmoney.com/a/202612233962542925.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-23",
-   "media": "中国证券报",
-   "title": "市场监管总局：首个国际旅行医学服务指南国家标准发布",
-   "url": "https://finance.eastmoney.com/a/202612233962536716.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
   }
  ],
  "review": {
   "asOf": "2026-12-30",
   "total": 4437,
-  "pipelineTotal": 837,
+  "pipelineTotal": 835,
   "activeTotal": 313,
-  "successTotal": 147,
+  "successTotal": 145,
   "failTotal": 201,
   "stages": [
    {
@@ -5275,7 +5267,7 @@
    },
    {
     "name": "注册生效",
-    "count": 147,
+    "count": 145,
     "kind": "success"
    },
    {
@@ -5291,7 +5283,7 @@
    },
    {
     "name": "创业板",
-    "count": 178
+    "count": 177
    },
    {
     "name": "科创板",
@@ -5299,7 +5291,7 @@
    },
    {
     "name": "沪主板",
-    "count": 69
+    "count": 68
    },
    {
     "name": "深主板",
@@ -5320,12 +5312,12 @@
     "count": 67
    },
    {
-    "name": "汽车制造业",
+    "name": "通用设备制造业",
     "count": 66
    },
    {
-    "name": "通用设备制造业",
-    "count": 66
+    "name": "汽车制造业",
+    "count": 65
    },
    {
     "name": "化学原料和化学制品制造业",
@@ -5352,7 +5344,7 @@
    "recentAvg": 176,
    "recentN": 8,
    "prevAvg": 269,
-   "prevN": 19,
+   "prevN": 18,
    "deltaPct": -35,
    "verdict": "加快 35%",
    "byMonth": [
