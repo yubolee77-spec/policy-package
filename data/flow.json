@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-31 15:06",
-  "asOf": "2026-12",
-  "asOfLabel": "2026年12月",
-  "archiveTotal": 312,
-  "archiveAdded": 0,
+  "generatedAt": "2027-01-01 01:32",
+  "asOf": "2027-01",
+  "asOfLabel": "2027年1月",
+  "archiveTotal": 319,
+  "archiveAdded": 7,
   "channels": [
     {
       "key": "special_fund",
@@ -16,6 +16,14 @@
       "period": {
         "month": {
           "cur": {
+            "key": "2027-01",
+            "label": "2027年1月",
+            "n": 0,
+            "amountYi": 0.0,
+            "amountCount": 0,
+            "industries": {}
+          },
+          "prev": {
             "key": "2026-12",
             "label": "2026年12月",
             "n": 1,
@@ -25,21 +33,19 @@
               "综合与其他": 1
             }
           },
-          "prev": {
-            "key": "2026-11",
-            "label": "2026年11月",
-            "n": 1,
-            "amountYi": 0.0,
-            "amountCount": 0,
-            "industries": {
-              "综合与其他": 1
-            }
-          },
-          "deltaPct": 0.0,
+          "deltaPct": -100.0,
           "deltaAmountPct": null
         },
         "quarter": {
           "cur": {
+            "key": "2027Q1",
+            "label": "2027年第1季度",
+            "n": 0,
+            "amountYi": 0.0,
+            "amountCount": 0,
+            "industries": {}
+          },
+          "prev": {
             "key": "2026Q4",
             "label": "2026年第4季度",
             "n": 2,
@@ -49,23 +55,19 @@
               "综合与其他": 2
             }
           },
-          "prev": {
-            "key": "2026Q3",
-            "label": "2026年第3季度",
-            "n": 3,
-            "amountYi": 7550.0,
-            "amountCount": 1,
-            "industries": {
-              "金融与资本": 1,
-              "教科文卫": 1,
-              "综合与其他": 1
-            }
-          },
-          "deltaPct": -33.3,
-          "deltaAmountPct": -100.0
+          "deltaPct": -100.0,
+          "deltaAmountPct": null
         },
         "year": {
           "cur": {
+            "key": "2027",
+            "label": "2027年",
+            "n": 0,
+            "amountYi": 0.0,
+            "amountCount": 0,
+            "industries": {}
+          },
+          "prev": {
             "key": "2026",
             "label": "2026年",
             "n": 24,
@@ -82,141 +84,123 @@
               "生态环保": 2
             }
           },
-          "prev": {
-            "key": "2025",
-            "label": "2025年",
-            "n": 24,
-            "amountYi": 0.0,
-            "amountCount": 0,
-            "industries": {
-              "教科文卫": 4,
-              "交通基础设施": 1,
-              "农业农村": 1,
-              "城市更新与住房": 1,
-              "生态环保": 1,
-              "制造业升级": 2,
-              "消费与流通": 11,
-              "综合与其他": 2,
-              "新兴产业": 1
-            }
-          },
-          "deltaPct": 0.0,
-          "deltaAmountPct": 100.0
+          "deltaPct": -100.0,
+          "deltaAmountPct": -100.0
         }
       },
       "series": {
         "month": [
           {
-            "key": "2026-01",
-            "label": "2026年1月",
-            "n": 13,
-            "amountYi": 0.0
-          },
-          {
-            "key": "2026-02",
-            "label": "2026年2月",
+            "key": "2027-01",
+            "label": "2027年1月",
             "n": 0,
             "amountYi": 0.0
           },
           {
-            "key": "2026-03",
-            "label": "2026年3月",
-            "n": 1,
-            "amountYi": 0.0
-          },
-          {
-            "key": "2026-04",
-            "label": "2026年4月",
-            "n": 3,
-            "amountYi": 7550.0
-          },
-          {
-            "key": "2026-05",
-            "label": "2026年5月",
+            "key": "2027-02",
+            "label": "2027年2月",
             "n": 0,
             "amountYi": 0.0
           },
           {
-            "key": "2026-06",
-            "label": "2026年6月",
-            "n": 2,
-            "amountYi": 0.0
-          },
-          {
-            "key": "2026-07",
-            "label": "2026年7月",
-            "n": 1,
-            "amountYi": 7550.0
-          },
-          {
-            "key": "2026-08",
-            "label": "2026年8月",
+            "key": "2027-03",
+            "label": "2027年3月",
             "n": 0,
             "amountYi": 0.0
           },
           {
-            "key": "2026-09",
-            "label": "2026年9月",
-            "n": 2,
-            "amountYi": 0.0
-          },
-          {
-            "key": "2026-10",
-            "label": "2026年10月",
+            "key": "2027-04",
+            "label": "2027年4月",
             "n": 0,
             "amountYi": 0.0
           },
           {
-            "key": "2026-11",
-            "label": "2026年11月",
-            "n": 1,
+            "key": "2027-05",
+            "label": "2027年5月",
+            "n": 0,
             "amountYi": 0.0
           },
           {
-            "key": "2026-12",
-            "label": "2026年12月",
-            "n": 1,
+            "key": "2027-06",
+            "label": "2027年6月",
+            "n": 0,
+            "amountYi": 0.0
+          },
+          {
+            "key": "2027-07",
+            "label": "2027年7月",
+            "n": 0,
+            "amountYi": 0.0
+          },
+          {
+            "key": "2027-08",
+            "label": "2027年8月",
+            "n": 0,
+            "amountYi": 0.0
+          },
+          {
+            "key": "2027-09",
+            "label": "2027年9月",
+            "n": 0,
+            "amountYi": 0.0
+          },
+          {
+            "key": "2027-10",
+            "label": "2027年10月",
+            "n": 0,
+            "amountYi": 0.0
+          },
+          {
+            "key": "2027-11",
+            "label": "2027年11月",
+            "n": 0,
+            "amountYi": 0.0
+          },
+          {
+            "key": "2027-12",
+            "label": "2027年12月",
+            "n": 0,
             "amountYi": 0.0
           }
         ],
         "quarter": [
           {
-            "key": "2026Q1",
-            "label": "2026年第1季度",
-            "n": 14,
+            "key": "2027Q1",
+            "label": "2027年第1季度",
+            "n": 0,
             "amountYi": 0.0
           },
           {
-            "key": "2026Q2",
-            "label": "2026年第2季度",
-            "n": 5,
-            "amountYi": 7550.0
+            "key": "2027Q2",
+            "label": "2027年第2季度",
+            "n": 0,
+            "amountYi": 0.0
           },
           {
-            "key": "2026Q3",
-            "label": "2026年第3季度",
-            "n": 3,
-            "amountYi": 7550.0
+            "key": "2027Q3",
+            "label": "2027年第3季度",
+            "n": 0,
+            "amountYi": 0.0
           },
           {
-            "key": "2026Q4",
-            "label": "2026年第4季度",
-            "n": 2,
+            "key": "2027Q4",
+            "label": "2027年第4季度",
+            "n": 0,
             "amountYi": 0.0
           }
         ],
         "year": [
           {
-            "key": "2025",
-            "label": "2025年",
-            "n": 24,
-            "amountYi": 0.0
-          },
-          {
             "key": "2026",
             "label": "2026年",
             "n": 24,
             "amountYi": 15100.0
+          },
+          {
+            "key": "2027",
+            "label": "2027年",
+            "n": 0,
+            "amountYi": 0.0
           }
         ]
       },
@@ -224,60 +208,18 @@
         "month": [
           {
             "name": "综合与其他",
-            "cur": 1,
-            "prev": 1,
-            "deltaPct": 0.0,
-            "items": [
-              {
-                "title": "关于印发《三峡后续工作专项资金使用管理办法》的通知",
-                "url": "https://nys.mof.gov.cn/czpjZhengCeFaBu_2_2/202612/t20261222_4007136.htm",
-                "date": "2026-12-22",
-                "org": "财政部",
-                "amountYi": null,
-                "src": "财政部官网栏目"
-              }
-            ],
-            "totalItems": 1
-          }
-        ],
-        "quarter": [
-          {
-            "name": "综合与其他",
-            "cur": 2,
-            "prev": 1,
-            "deltaPct": 100.0,
-            "items": [
-              {
-                "title": "关于印发《三峡后续工作专项资金使用管理办法》的通知",
-                "url": "https://nys.mof.gov.cn/czpjZhengCeFaBu_2_2/202612/t20261222_4007136.htm",
-                "date": "2026-12-22",
-                "org": "财政部",
-                "amountYi": null,
-                "src": "财政部官网栏目"
-              },
-              {
-                "title": "《中央自然灾害救灾资金管理办法》修订印发",
-                "url": "https://zyhj.mof.gov.cn/zcfb/202611/t20261103_4003960.htm",
-                "date": "2026-11-03",
-                "org": "财政部",
-                "amountYi": null,
-                "src": "财政部官网栏目"
-              }
-            ],
-            "totalItems": 2
-          },
-          {
-            "name": "教科文卫",
             "cur": 0,
             "prev": 1,
             "deltaPct": -100.0,
             "items": [],
             "totalItems": 0
-          },
+          }
+        ],
+        "quarter": [
           {
-            "name": "金融与资本",
+            "name": "综合与其他",
             "cur": 0,
-            "prev": 1,
+            "prev": 2,
             "deltaPct": -100.0,
             "items": [],
             "totalItems": 0
@@ -285,247 +227,63 @@
         ],
         "year": [
           {
-            "name": "综合与其他",
-            "cur": 11,
+            "name": "农业农村",
+            "cur": 0,
             "prev": 2,
-            "deltaPct": 450.0,
-            "items": [
-              {
-                "title": "关于印发《三峡后续工作专项资金使用管理办法》的通知",
-                "url": "https://nys.mof.gov.cn/czpjZhengCeFaBu_2_2/202612/t20261222_4007136.htm",
-                "date": "2026-12-22",
-                "org": "财政部",
-                "amountYi": null,
-                "src": "财政部官网栏目"
-              },
-              {
-                "title": "《中央自然灾害救灾资金管理办法》修订印发",
-                "url": "https://zyhj.mof.gov.cn/zcfb/202611/t20261103_4003960.htm",
-                "date": "2026-11-03",
-                "org": "财政部",
-                "amountYi": null,
-                "src": "财政部官网栏目"
-              },
-              {
-                "title": "国家发展改革委：今年7550亿元中央预算内投资已基本下达完毕",
-                "url": "https://www.gov.cn/zhengce/202607/content_7077280.htm",
-                "date": "2026-07-31",
-                "org": "gov.cn",
-                "amountYi": 7550.0,
-                "src": "gov.cn 政策库"
-              },
-              {
-                "title": "关于印发《服务业发展资金管理办法》的通知",
-                "url": "https://www.gov.cn/zhengce/zhengceku/202606/content_7071979.htm",
-                "date": "2026-06-13",
-                "org": "财政部",
-                "amountYi": null,
-                "src": "gov.cn 政策库"
-              },
-              {
-                "title": "财政部、商务部修订印发《服务业发展资金管理办法》",
-                "url": "https://jjs.mof.gov.cn/zhengcefagui/202606/t20260604_3991164.htm",
-                "date": "2026-06-04",
-                "org": "财政部",
-                "amountYi": null,
-                "src": "财政部官网栏目"
-              },
-              {
-                "title": "财政部、退役军人事务部制定印发《中央专项彩票公益金支持光荣院能力提升项目资金管理办法》",
-                "url": "https://sbs.mof.gov.cn/zhengcefabu/202604/t20260421_3988007.htm",
-                "date": "2026-04-21",
-                "org": "财政部",
-                "amountYi": null,
-                "src": "财政部官网栏目"
-              }
-            ],
-            "totalItems": 11
+            "deltaPct": -100.0,
+            "items": [],
+            "totalItems": 0
           },
           {
             "name": "制造业升级",
-            "cur": 3,
-            "prev": 2,
-            "deltaPct": 50.0,
-            "items": [
-              {
-                "title": "关于实施中小微企业贷款贴息政策的通知",
-                "url": "https://www.gov.cn/zhengce/zhengceku/202601/content_7055567.htm",
-                "date": "2026-01-21",
-                "org": "发改委",
-                "amountYi": null,
-                "src": "gov.cn 政策库"
-              },
-              {
-                "title": "关于优化实施设备更新贷款财政贴息政策的通知",
-                "url": "https://www.gov.cn/zhengce/zhengceku/202601/content_7055549.htm",
-                "date": "2026-01-21",
-                "org": "发改委",
-                "amountYi": null,
-                "src": "gov.cn 政策库"
-              },
-              {
-                "title": "财政部等四部门优化实施设备更新贷款财政贴息政策",
-                "url": "https://jrs.mof.gov.cn/zhengcefabu/phjr/202601/t20260119_3982162.htm",
-                "date": "2026-01-19",
-                "org": "财政部",
-                "amountYi": null,
-                "src": "财政部官网栏目"
-              }
-            ],
-            "totalItems": 3
-          },
-          {
-            "name": "消费与流通",
-            "cur": 3,
-            "prev": 11,
-            "deltaPct": -72.7,
-            "items": [
-              {
-                "title": "关于优化实施个人消费贷款财政贴息政策有关事项的通知",
-                "url": "https://www.gov.cn/zhengce/zhengceku/202601/content_7055545.htm",
-                "date": "2026-01-21",
-                "org": "财政部",
-                "amountYi": null,
-                "src": "gov.cn 政策库"
-              },
-              {
-                "title": "财政部：个人消费贷款可享受1个百分点的贴息",
-                "url": "https://www.gov.cn/yaowen/liebiao/202601/content_7055491.htm",
-                "date": "2026-01-20",
-                "org": "gov.cn",
-                "amountYi": null,
-                "src": "gov.cn 政策库"
-              },
-              {
-                "title": "财政部等三部门优化实施个人消费贷款财政贴息政策",
-                "url": "https://jrs.mof.gov.cn/zhengcefabu/phjr/202601/t20260119_3982160.htm",
-                "date": "2026-01-19",
-                "org": "财政部",
-                "amountYi": null,
-                "src": "财政部官网栏目"
-              }
-            ],
-            "totalItems": 3
-          },
-          {
-            "name": "农业农村",
-            "cur": 2,
-            "prev": 1,
-            "deltaPct": 100.0,
-            "items": [
-              {
-                "title": "财政部农业农村部国家发展改革委国家民委国家林草局关于印发《中央财政常态化帮扶资金管理办法》的通知",
-                "url": "https://www.gov.cn/zhengce/zhengceku/202604/content_7064421.htm",
-                "date": "2026-04-01",
-                "org": "发改委",
-                "amountYi": null,
-                "src": "gov.cn 政策库"
-              },
-              {
-                "title": "《农村综合改革转移支付资金管理办法》有关事项的补充通知印发",
-                "url": "https://nys.mof.gov.cn/czpjZhengCeFaBu_2_2/202603/t20260302_3984471.htm",
-                "date": "2026-03-02",
-                "org": "财政部",
-                "amountYi": null,
-                "src": "财政部官网栏目"
-              }
-            ],
-            "totalItems": 2
-          },
-          {
-            "name": "生态环保",
-            "cur": 2,
-            "prev": 1,
-            "deltaPct": 100.0,
-            "items": [
-              {
-                "title": "关于印发《重点生态保护修复治理资金管理办法》的通知",
-                "url": "https://www.gov.cn/zhengce/zhengceku/202601/content_7055022.htm",
-                "date": "2026-01-17",
-                "org": "财政部",
-                "amountYi": null,
-                "src": "gov.cn 政策库"
-              },
-              {
-                "title": "《重点生态保护修复治理资金管理办法》修订印发",
-                "url": "https://zyhj.mof.gov.cn/zcfb/202601/t20260114_3981840.htm",
-                "date": "2026-01-14",
-                "org": "财政部",
-                "amountYi": null,
-                "src": "财政部官网栏目"
-              }
-            ],
-            "totalItems": 2
+            "cur": 0,
+            "prev": 3,
+            "deltaPct": -100.0,
+            "items": [],
+            "totalItems": 0
           },
           {
             "name": "教科文卫",
-            "cur": 1,
-            "prev": 4,
-            "deltaPct": -75.0,
-            "items": [
-              {
-                "title": "《改善普通高中学校办学条件补助资金管理办法》修订印发",
-                "url": "https://jkw.mof.gov.cn/zhengcefabu/202609/t20260901_3996425.htm",
-                "date": "2026-09-01",
-                "org": "财政部",
-                "amountYi": null,
-                "src": "财政部官网栏目"
-              }
-            ],
-            "totalItems": 1
+            "cur": 0,
+            "prev": 1,
+            "deltaPct": -100.0,
+            "items": [],
+            "totalItems": 0
           },
           {
             "name": "数据与信息",
-            "cur": 1,
-            "prev": 0,
-            "deltaPct": 100.0,
-            "items": [
-              {
-                "title": "关于优化实施服务业经营主体贷款贴息政策的通知",
-                "url": "https://www.gov.cn/zhengce/zhengceku/202601/content_7055562.htm",
-                "date": "2026-01-21",
-                "org": "财政部",
-                "amountYi": null,
-                "src": "gov.cn 政策库"
-              }
-            ],
-            "totalItems": 1
+            "cur": 0,
+            "prev": 1,
+            "deltaPct": -100.0,
+            "items": [],
+            "totalItems": 0
+          },
+          {
+            "name": "消费与流通",
+            "cur": 0,
+            "prev": 3,
+            "deltaPct": -100.0,
+            "items": [],
+            "totalItems": 0
+          },
+          {
+            "name": "生态环保",
+            "cur": 0,
+            "prev": 2,
+            "deltaPct": -100.0,
+            "items": [],
+            "totalItems": 0
+          },
+          {
+            "name": "综合与其他",
+            "cur": 0,
+            "prev": 11,
+            "deltaPct": -100.0,
+            "items": [],
+            "totalItems": 0
           },
           {
             "name": "金融与资本",
-            "cur": 1,
-            "prev": 0,
-            "deltaPct": 100.0,
-            "items": [
-              {
-                "title": "财政部中国人民银行金融监管总局关于实施居民购房贷款贴息政策的通知",
-                "url": "https://jrs.mof.gov.cn/zhengcefabu/phjr/202609/t20260929_3998312.htm",
-                "date": "2026-09-29",
-                "org": "财政部",
-                "amountYi": null,
-                "src": "财政部官网栏目"
-              }
-            ],
-            "totalItems": 1
-          },
-          {
-            "name": "交通基础设施",
-            "cur": 0,
-            "prev": 1,
-            "deltaPct": -100.0,
-            "items": [],
-            "totalItems": 0
-          },
-          {
-            "name": "城市更新与住房",
-            "cur": 0,
-            "prev": 1,
-            "deltaPct": -100.0,
-            "items": [],
-            "totalItems": 0
-          },
-          {
-            "name": "新兴产业",
             "cur": 0,
             "prev": 1,
             "deltaPct": -100.0,
@@ -546,16 +304,16 @@
       "period": {
         "month": {
           "cur": {
-            "key": "2026-12",
-            "label": "2026年12月",
+            "key": "2027-01",
+            "label": "2027年1月",
             "n": 0,
             "amountYi": 0.0,
             "amountCount": 0,
             "industries": {}
           },
           "prev": {
-            "key": "2026-11",
-            "label": "2026年11月",
+            "key": "2026-12",
+            "label": "2026年12月",
             "n": 0,
             "amountYi": 0.0,
             "amountCount": 0,
@@ -566,6 +324,14 @@
         },
         "quarter": {
           "cur": {
+            "key": "2027Q1",
+            "label": "2027年第1季度",
+            "n": 0,
+            "amountYi": 0.0,
+            "amountCount": 0,
+            "industries": {}
+          },
+          "prev": {
             "key": "2026Q4",
             "label": "2026年第4季度",
             "n": 0,
@@ -573,21 +339,19 @@
             "amountCount": 0,
             "industries": {}
           },
-          "prev": {
-            "key": "2026Q3",
-            "label": "2026年第3季度",
-            "n": 1,
-            "amountYi": 220.0,
-            "amountCount": 1,
-            "industries": {
-              "综合与其他": 1
-            }
-          },
-          "deltaPct": -100.0,
-          "deltaAmountPct": -100.0
+          "deltaPct": null,
+          "deltaAmountPct": null
         },
         "year": {
           "cur": {
+            "key": "2027",
+            "label": "2027年",
+            "n": 0,
+            "amountYi": 0.0,
+            "amountCount": 0,
+            "industries": {}
+          },
+          "prev": {
             "key": "2026",
             "label": "2026年",
             "n": 3,
@@ -598,195 +362,142 @@
               "制造业升级": 1
             }
           },
-          "prev": {
-            "key": "2025",
-            "label": "2025年",
-            "n": 1,
-            "amountYi": 2000.0,
-            "amountCount": 1,
-            "industries": {
-              "金融与资本": 1
-            }
-          },
-          "deltaPct": 200.0,
-          "deltaAmountPct": -89.0
+          "deltaPct": -100.0,
+          "deltaAmountPct": -100.0
         }
       },
       "series": {
         "month": [
           {
-            "key": "2026-01",
-            "label": "2026年1月",
-            "n": 2,
-            "amountYi": 0.0
-          },
-          {
-            "key": "2026-02",
-            "label": "2026年2月",
+            "key": "2027-01",
+            "label": "2027年1月",
             "n": 0,
             "amountYi": 0.0
           },
           {
-            "key": "2026-03",
-            "label": "2026年3月",
+            "key": "2027-02",
+            "label": "2027年2月",
             "n": 0,
             "amountYi": 0.0
           },
           {
-            "key": "2026-04",
-            "label": "2026年4月",
+            "key": "2027-03",
+            "label": "2027年3月",
             "n": 0,
             "amountYi": 0.0
           },
           {
-            "key": "2026-05",
-            "label": "2026年5月",
+            "key": "2027-04",
+            "label": "2027年4月",
             "n": 0,
             "amountYi": 0.0
           },
           {
-            "key": "2026-06",
-            "label": "2026年6月",
+            "key": "2027-05",
+            "label": "2027年5月",
             "n": 0,
             "amountYi": 0.0
           },
           {
-            "key": "2026-07",
-            "label": "2026年7月",
-            "n": 1,
-            "amountYi": 220.0
-          },
-          {
-            "key": "2026-08",
-            "label": "2026年8月",
+            "key": "2027-06",
+            "label": "2027年6月",
             "n": 0,
             "amountYi": 0.0
           },
           {
-            "key": "2026-09",
-            "label": "2026年9月",
+            "key": "2027-07",
+            "label": "2027年7月",
             "n": 0,
             "amountYi": 0.0
           },
           {
-            "key": "2026-10",
-            "label": "2026年10月",
+            "key": "2027-08",
+            "label": "2027年8月",
             "n": 0,
             "amountYi": 0.0
           },
           {
-            "key": "2026-11",
-            "label": "2026年11月",
+            "key": "2027-09",
+            "label": "2027年9月",
             "n": 0,
             "amountYi": 0.0
           },
           {
-            "key": "2026-12",
-            "label": "2026年12月",
+            "key": "2027-10",
+            "label": "2027年10月",
+            "n": 0,
+            "amountYi": 0.0
+          },
+          {
+            "key": "2027-11",
+            "label": "2027年11月",
+            "n": 0,
+            "amountYi": 0.0
+          },
+          {
+            "key": "2027-12",
+            "label": "2027年12月",
             "n": 0,
             "amountYi": 0.0
           }
         ],
         "quarter": [
           {
-            "key": "2026Q1",
-            "label": "2026年第1季度",
-            "n": 2,
-            "amountYi": 0.0
-          },
-          {
-            "key": "2026Q2",
-            "label": "2026年第2季度",
+            "key": "2027Q1",
+            "label": "2027年第1季度",
             "n": 0,
             "amountYi": 0.0
           },
           {
-            "key": "2026Q3",
-            "label": "2026年第3季度",
-            "n": 1,
-            "amountYi": 220.0
+            "key": "2027Q2",
+            "label": "2027年第2季度",
+            "n": 0,
+            "amountYi": 0.0
           },
           {
-            "key": "2026Q4",
-            "label": "2026年第4季度",
+            "key": "2027Q3",
+            "label": "2027年第3季度",
+            "n": 0,
+            "amountYi": 0.0
+          },
+          {
+            "key": "2027Q4",
+            "label": "2027年第4季度",
             "n": 0,
             "amountYi": 0.0
           }
         ],
         "year": [
-          {
-            "key": "2025",
-            "label": "2025年",
-            "n": 1,
-            "amountYi": 2000.0
-          },
           {
             "key": "2026",
             "label": "2026年",
             "n": 3,
             "amountYi": 220.0
+          },
+          {
+            "key": "2027",
+            "label": "2027年",
+            "n": 0,
+            "amountYi": 0.0
           }
         ]
       },
       "industries": {
         "month": [],
-        "quarter": [
+        "quarter": [],
+        "year": [
           {
-            "name": "综合与其他",
+            "name": "制造业升级",
             "cur": 0,
             "prev": 1,
             "deltaPct": -100.0,
             "items": [],
             "totalItems": 0
-          }
-        ],
-        "year": [
+          },
           {
             "name": "综合与其他",
-            "cur": 2,
-            "prev": 0,
-            "deltaPct": 100.0,
-            "items": [
-              {
-                "title": "220亿元超长期特别国债，支持老旧营运货车报废更新",
-                "url": "https://www.gov.cn/zhengce/202607/content_7076206.htm",
-                "date": "2026-07-21",
-                "org": "gov.cn",
-                "amountYi": 220.0,
-                "src": "gov.cn 政策库"
-              },
-              {
-                "title": "财政部：2025年发行超长期特别国债1.3万亿元，持续支持“两重”、“两新”",
-                "url": "https://www.gov.cn/yaowen/liebiao/202601/content_7055490.htm",
-                "date": "2026-01-20",
-                "org": "gov.cn",
-                "amountYi": null,
-                "src": "gov.cn 政策库"
-              }
-            ],
-            "totalItems": 2
-          },
-          {
-            "name": "制造业升级",
-            "cur": 1,
-            "prev": 0,
-            "deltaPct": 100.0,
-            "items": [
-              {
-                "title": "2025年安排超长期特别国债资金支持大概有8400个设备更新项目",
-                "url": "https://www.gov.cn/yaowen/liebiao/202601/content_7055475.htm",
-                "date": "2026-01-20",
-                "org": "gov.cn",
-                "amountYi": null,
-                "src": "gov.cn 政策库"
-              }
-            ],
-            "totalItems": 1
-          },
-          {
-            "name": "金融与资本",
             "cur": 0,
-            "prev": 1,
+            "prev": 2,
             "deltaPct": -100.0,
             "items": [],
             "totalItems": 0
@@ -805,52 +516,65 @@
       "period": {
         "month": {
           "cur": {
-            "key": "2026-12",
-            "label": "2026年12月",
+            "key": "2027-01",
+            "label": "2027年1月",
             "n": 0,
             "amountYi": 0.0,
             "amountCount": 0,
             "industries": {}
           },
           "prev": {
-            "key": "2026-11",
-            "label": "2026年11月",
-            "n": 0,
+            "key": "2026-12",
+            "label": "2026年12月",
+            "n": 1,
             "amountYi": 0.0,
             "amountCount": 0,
-            "industries": {}
+            "industries": {
+              "金融与资本": 1
+            }
           },
-          "deltaPct": null,
+          "deltaPct": -100.0,
           "deltaAmountPct": null
         },
         "quarter": {
           "cur": {
-            "key": "2026Q4",
-            "label": "2026年第4季度",
+            "key": "2027Q1",
+            "label": "2027年第1季度",
             "n": 0,
             "amountYi": 0.0,
             "amountCount": 0,
             "industries": {}
           },
           "prev": {
-            "key": "2026Q3",
-            "label": "2026年第3季度",
+            "key": "2026Q4",
+            "label": "2026年第4季度",
+            "n": 1,
+            "amountYi": 0.0,
+            "amountCount": 0,
+            "industries": {
+              "金融与资本": 1
+            }
+          },
+          "deltaPct": -100.0,
+          "deltaAmountPct": null
+        },
+        "year": {
+          "cur": {
+            "key": "2027",
+            "label": "2027年",
             "n": 0,
             "amountYi": 0.0,
             "amountCount": 0,
             "industries": {}
           },
-          "deltaPct": null,
-          "deltaAmountPct": null
-        },
-        "year": {
-          "cur": {
+          "prev": {
             "key": "2026",
             "label": "2026年",
-            "n": 17,
+            "n": 18,
             "amountYi": 20.0,
             "amountCount": 1,
             "industries": {
+              "金融与资本": 1,
               "消费与流通": 2,
               "生态环保": 1,
               "农业农村": 2,
@@ -862,366 +586,158 @@
               "交通基础设施": 1
             }
           },
-          "prev": {
-            "key": "2025",
-            "label": "2025年",
-            "n": 16,
-            "amountYi": 3.3,
-            "amountCount": 1,
-            "industries": {
-              "制造业升级": 2,
-              "综合与其他": 6,
-              "消费与流通": 1,
-              "教科文卫": 3,
-              "数据与信息": 1,
-              "城市更新与住房": 1,
-              "对外开放": 1,
-              "新兴产业": 1
-            }
-          },
-          "deltaPct": 6.2,
-          "deltaAmountPct": 506.1
+          "deltaPct": -100.0,
+          "deltaAmountPct": -100.0
         }
       },
       "series": {
         "month": [
           {
-            "key": "2026-01",
-            "label": "2026年1月",
-            "n": 5,
-            "amountYi": 0.0
-          },
-          {
-            "key": "2026-02",
-            "label": "2026年2月",
-            "n": 2,
-            "amountYi": 0.0
-          },
-          {
-            "key": "2026-03",
-            "label": "2026年3月",
-            "n": 3,
-            "amountYi": 0.0
-          },
-          {
-            "key": "2026-04",
-            "label": "2026年4月",
-            "n": 5,
-            "amountYi": 0.0
-          },
-          {
-            "key": "2026-05",
-            "label": "2026年5月",
-            "n": 1,
-            "amountYi": 20.0
-          },
-          {
-            "key": "2026-06",
-            "label": "2026年6月",
-            "n": 1,
-            "amountYi": 0.0
-          },
-          {
-            "key": "2026-07",
-            "label": "2026年7月",
+            "key": "2027-01",
+            "label": "2027年1月",
             "n": 0,
             "amountYi": 0.0
           },
           {
-            "key": "2026-08",
-            "label": "2026年8月",
+            "key": "2027-02",
+            "label": "2027年2月",
             "n": 0,
             "amountYi": 0.0
           },
           {
-            "key": "2026-09",
-            "label": "2026年9月",
+            "key": "2027-03",
+            "label": "2027年3月",
             "n": 0,
             "amountYi": 0.0
           },
           {
-            "key": "2026-10",
-            "label": "2026年10月",
+            "key": "2027-04",
+            "label": "2027年4月",
             "n": 0,
             "amountYi": 0.0
           },
           {
-            "key": "2026-11",
-            "label": "2026年11月",
+            "key": "2027-05",
+            "label": "2027年5月",
             "n": 0,
             "amountYi": 0.0
           },
           {
-            "key": "2026-12",
-            "label": "2026年12月",
+            "key": "2027-06",
+            "label": "2027年6月",
+            "n": 0,
+            "amountYi": 0.0
+          },
+          {
+            "key": "2027-07",
+            "label": "2027年7月",
+            "n": 0,
+            "amountYi": 0.0
+          },
+          {
+            "key": "2027-08",
+            "label": "2027年8月",
+            "n": 0,
+            "amountYi": 0.0
+          },
+          {
+            "key": "2027-09",
+            "label": "2027年9月",
+            "n": 0,
+            "amountYi": 0.0
+          },
+          {
+            "key": "2027-10",
+            "label": "2027年10月",
+            "n": 0,
+            "amountYi": 0.0
+          },
+          {
+            "key": "2027-11",
+            "label": "2027年11月",
+            "n": 0,
+            "amountYi": 0.0
+          },
+          {
+            "key": "2027-12",
+            "label": "2027年12月",
             "n": 0,
             "amountYi": 0.0
           }
         ],
         "quarter": [
           {
-            "key": "2026Q1",
-            "label": "2026年第1季度",
-            "n": 10,
-            "amountYi": 0.0
-          },
-          {
-            "key": "2026Q2",
-            "label": "2026年第2季度",
-            "n": 7,
-            "amountYi": 20.0
-          },
-          {
-            "key": "2026Q3",
-            "label": "2026年第3季度",
+            "key": "2027Q1",
+            "label": "2027年第1季度",
             "n": 0,
             "amountYi": 0.0
           },
           {
-            "key": "2026Q4",
-            "label": "2026年第4季度",
+            "key": "2027Q2",
+            "label": "2027年第2季度",
+            "n": 0,
+            "amountYi": 0.0
+          },
+          {
+            "key": "2027Q3",
+            "label": "2027年第3季度",
+            "n": 0,
+            "amountYi": 0.0
+          },
+          {
+            "key": "2027Q4",
+            "label": "2027年第4季度",
             "n": 0,
             "amountYi": 0.0
           }
         ],
         "year": [
           {
-            "key": "2025",
-            "label": "2025年",
-            "n": 16,
-            "amountYi": 3.3
-          },
-          {
             "key": "2026",
             "label": "2026年",
-            "n": 17,
+            "n": 18,
             "amountYi": 20.0
+          },
+          {
+            "key": "2027",
+            "label": "2027年",
+            "n": 0,
+            "amountYi": 0.0
           }
         ]
       },
       "industries": {
-        "month": [],
-        "quarter": [],
+        "month": [
+          {
+            "name": "金融与资本",
+            "cur": 0,
+            "prev": 1,
+            "deltaPct": -100.0,
+            "items": [],
+            "totalItems": 0
+          }
+        ],
+        "quarter": [
+          {
+            "name": "金融与资本",
+            "cur": 0,
+            "prev": 1,
+            "deltaPct": -100.0,
+            "items": [],
+            "totalItems": 0
+          }
+        ],
         "year": [
           {
-            "name": "对外开放",
-            "cur": 5,
+            "name": "交通基础设施",
+            "cur": 0,
             "prev": 1,
-            "deltaPct": 400.0,
-            "items": [
-              {
-                "title": "19项改革创新举措打造联通内外、辐射周边的“五个中心”——内蒙古自贸试验区这样建设",
-                "url": "https://www.gov.cn/zhengce/202604/content_7065258.htm",
-                "date": "2026-04-11",
-                "org": "gov.cn",
-                "amountYi": null,
-                "src": "gov.cn 政策库"
-              },
-              {
-                "title": "新设内蒙古自贸试验区推出19项改革创新举措",
-                "url": "https://www.gov.cn/zhengce/202604/content_7065218.htm",
-                "date": "2026-04-10",
-                "org": "gov.cn",
-                "amountYi": null,
-                "src": "gov.cn 政策库"
-              },
-              {
-                "title": "国务院关于印发《中国（内蒙古）自由贸易试验区总体方案》的通知",
-                "url": "https://www.gov.cn/zhengce/zhengceku/202604/content_7065010.htm",
-                "date": "2026-04-09",
-                "org": "国务院",
-                "amountYi": null,
-                "src": "gov.cn 政策库"
-              },
-              {
-                "title": "大连等9个城市试点任务明确——服务业扩大开放“路线图”上新",
-                "url": "https://www.gov.cn/zhengce/202601/content_7054491.htm",
-                "date": "2026-01-12",
-                "org": "gov.cn",
-                "amountYi": null,
-                "src": "gov.cn 政策库"
-              },
-              {
-                "title": "商务部关于印发《大连等9城市服务业扩大开放综合试点任务》的通知",
-                "url": "https://www.gov.cn/zhengce/zhengceku/202601/content_7054387.htm",
-                "date": "2026-01-09",
-                "org": "商务部",
-                "amountYi": null,
-                "src": "gov.cn 政策库"
-              }
-            ],
-            "totalItems": 5
-          },
-          {
-            "name": "综合与其他",
-            "cur": 3,
-            "prev": 6,
-            "deltaPct": -50.0,
-            "items": [
-              {
-                "title": "国务院常务会听取自由贸易试验区建设情况汇报",
-                "url": "https://www.gov.cn/zhengce/202604/content_7066159.htm",
-                "date": "2026-04-17",
-                "org": "gov.cn",
-                "amountYi": null,
-                "src": "gov.cn 政策库"
-              },
-              {
-                "title": "50个城市开展有奖发票试点",
-                "url": "https://www.gov.cn/zhengce/202602/content_7057814.htm",
-                "date": "2026-02-12",
-                "org": "gov.cn",
-                "amountYi": null,
-                "src": "gov.cn 政策库"
-              },
-              {
-                "title": "今年29个省（区、市）将全面开展二轮土地延包试点",
-                "url": "https://www.gov.cn/zhengce/202602/content_7057114.htm",
-                "date": "2026-02-05",
-                "org": "gov.cn",
-                "amountYi": null,
-                "src": "gov.cn 政策库"
-              }
-            ],
-            "totalItems": 3
+            "deltaPct": -100.0,
+            "items": [],
+            "totalItems": 0
           },
           {
             "name": "农业农村",
-            "cur": 2,
-            "prev": 0,
-            "deltaPct": 100.0,
-            "items": [
-              {
-                "title": "农业农村部：稳妥有序推进第二轮土地承包到期后再延长30年整省试点工作",
-                "url": "https://www.gov.cn/zhengce/202604/content_7066757.htm",
-                "date": "2026-04-24",
-                "org": "gov.cn",
-                "amountYi": null,
-                "src": "gov.cn 政策库"
-              },
-              {
-                "title": "再延长30年！我国全面开展农村承包地二轮到期延包整省试点",
-                "url": "https://www.gov.cn/zhengce/202603/content_7063154.htm",
-                "date": "2026-03-18",
-                "org": "gov.cn",
-                "amountYi": null,
-                "src": "gov.cn 政策库"
-              }
-            ],
-            "totalItems": 2
-          },
-          {
-            "name": "消费与流通",
-            "cur": 2,
-            "prev": 1,
-            "deltaPct": 100.0,
-            "items": [
-              {
-                "title": "商务部等8部门办公厅关于公布汽车流通消费改革试点城市名单的通知",
-                "url": "https://www.gov.cn/zhengce/zhengceku/202606/content_7073062.htm",
-                "date": "2026-06-23",
-                "org": "发改委",
-                "amountYi": null,
-                "src": "gov.cn 政策库"
-              },
-              {
-                "title": "关于开展有奖发票试点工作的通知",
-                "url": "https://www.gov.cn/zhengce/zhengceku/202601/content_7053727.htm",
-                "date": "2026-01-03",
-                "org": "财政部",
-                "amountYi": null,
-                "src": "gov.cn 政策库"
-              }
-            ],
-            "totalItems": 2
-          },
-          {
-            "name": "交通基础设施",
-            "cur": 1,
-            "prev": 0,
-            "deltaPct": 100.0,
-            "items": [
-              {
-                "title": "关于组织开展“政府采购支持公路绿色低碳发展”试点工作的通知",
-                "url": "https://www.gov.cn/zhengce/zhengceku/202601/content_7054151.htm",
-                "date": "2026-01-07",
-                "org": "财政部",
-                "amountYi": null,
-                "src": "gov.cn 政策库"
-              }
-            ],
-            "totalItems": 1
-          },
-          {
-            "name": "教科文卫",
-            "cur": 1,
-            "prev": 3,
-            "deltaPct": -66.7,
-            "items": [
-              {
-                "title": "商务部：推动增值电信、生物技术、外商独资医院等领域开放试点",
-                "url": "https://www.gov.cn/zhengce/202603/content_7061359.htm",
-                "date": "2026-03-07",
-                "org": "gov.cn",
-                "amountYi": null,
-                "src": "gov.cn 政策库"
-              }
-            ],
-            "totalItems": 1
-          },
-          {
-            "name": "数据与信息",
-            "cur": 1,
-            "prev": 1,
-            "deltaPct": 0.0,
-            "items": [
-              {
-                "title": "市场监管总局关于印发《网络市场监管与服务示范区创建管理办法》的通知",
-                "url": "https://www.gov.cn/zhengce/zhengceku/202601/content_7054814.htm",
-                "date": "2026-01-15",
-                "org": "市场监管总局",
-                "amountYi": null,
-                "src": "gov.cn 政策库"
-              }
-            ],
-            "totalItems": 1
-          },
-          {
-            "name": "生态环保",
-            "cur": 1,
-            "prev": 0,
-            "deltaPct": 100.0,
-            "items": [
-              {
-                "title": "20亿元资金支持15个试点城市开展国际化消费环境建设",
-                "url": "https://www.gov.cn/zhengce/202605/content_7069344.htm",
-                "date": "2026-05-18",
-                "org": "gov.cn",
-                "amountYi": 20.0,
-                "src": "gov.cn 政策库"
-              }
-            ],
-            "totalItems": 1
-          },
-          {
-            "name": "能源电力",
-            "cur": 1,
-            "prev": 0,
-            "deltaPct": 100.0,
-            "items": [
-              {
-                "title": "工业和信息化部财政部国家发展改革委关于开展氢能综合应用试点工作的通知",
-                "url": "https://www.gov.cn/zhengce/zhengceku/202603/content_7063704.htm",
-                "date": "2026-03-25",
-                "org": "发改委",
-                "amountYi": null,
-                "src": "gov.cn 政策库"
-              }
-            ],
-            "totalItems": 1
-          },
-          {
-            "name": "制造业升级",
             "cur": 0,
             "prev": 2,
             "deltaPct": -100.0,
@@ -1229,7 +745,15 @@
             "totalItems": 0
           },
           {
-            "name": "城市更新与住房",
+            "name": "对外开放",
+            "cur": 0,
+            "prev": 5,
+            "deltaPct": -100.0,
+            "items": [],
+            "totalItems": 0
+          },
+          {
+            "name": "教科文卫",
             "cur": 0,
             "prev": 1,
             "deltaPct": -100.0,
@@ -1237,7 +761,47 @@
             "totalItems": 0
           },
           {
-            "name": "新兴产业",
+            "name": "数据与信息",
+            "cur": 0,
+            "prev": 1,
+            "deltaPct": -100.0,
+            "items": [],
+            "totalItems": 0
+          },
+          {
+            "name": "消费与流通",
+            "cur": 0,
+            "prev": 2,
+            "deltaPct": -100.0,
+            "items": [],
+            "totalItems": 0
+          },
+          {
+            "name": "生态环保",
+            "cur": 0,
+            "prev": 1,
+            "deltaPct": -100.0,
+            "items": [],
+            "totalItems": 0
+          },
+          {
+            "name": "综合与其他",
+            "cur": 0,
+            "prev": 3,
+            "deltaPct": -100.0,
+            "items": [],
+            "totalItems": 0
+          },
+          {
+            "name": "能源电力",
+            "cur": 0,
+            "prev": 1,
+            "deltaPct": -100.0,
+            "items": [],
+            "totalItems": 0
+          },
+          {
+            "name": "金融与资本",
             "cur": 0,
             "prev": 1,
             "deltaPct": -100.0,
@@ -1258,214 +822,196 @@
       "period": {
         "month": {
           "cur": {
-            "key": "2026-12",
-            "label": "2026年12月",
-            "n": 16,
+            "key": "2027-01",
+            "label": "2027年1月",
+            "n": 0,
             "amountYi": 0.0,
             "amountCount": 0,
-            "industries": {
-              "首发上市（IPO）": 4,
-              "再融资": 5,
-              "机构资格": 2,
-              "其他审核": 3,
-              "REITs 注册": 2
-            }
+            "industries": {}
           },
           "prev": {
-            "key": "2026-11",
-            "label": "2026年11月",
-            "n": 35,
+            "key": "2026-12",
+            "label": "2026年12月",
+            "n": 22,
             "amountYi": 0.0,
             "amountCount": 0,
             "industries": {
-              "机构资格": 14,
-              "其他审核": 8,
+              "首发上市（IPO）": 5,
+              "REITs 注册": 5,
+              "其他审核": 4,
               "再融资": 6,
-              "首发上市（IPO）": 2,
-              "REITs 注册": 5
+              "机构资格": 2
             }
           },
-          "deltaPct": -54.3,
+          "deltaPct": -100.0,
           "deltaAmountPct": null
         },
         "quarter": {
           "cur": {
-            "key": "2026Q4",
-            "label": "2026年第4季度",
-            "n": 86,
+            "key": "2027Q1",
+            "label": "2027年第1季度",
+            "n": 0,
             "amountYi": 0.0,
             "amountCount": 0,
-            "industries": {
-              "首发上市（IPO）": 9,
-              "再融资": 22,
-              "机构资格": 27,
-              "其他审核": 21,
-              "REITs 注册": 7
-            }
+            "industries": {}
           },
           "prev": {
-            "key": "2026Q3",
-            "label": "2026年第3季度",
-            "n": 93,
+            "key": "2026Q4",
+            "label": "2026年第4季度",
+            "n": 92,
             "amountYi": 0.0,
             "amountCount": 0,
             "industries": {
-              "REITs 注册": 14,
-              "机构资格": 31,
-              "再融资": 12,
+              "首发上市（IPO）": 10,
+              "REITs 注册": 10,
               "其他审核": 22,
-              "首发上市（IPO）": 12,
-              "并购重组": 2
+              "再融资": 23,
+              "机构资格": 27
             }
           },
-          "deltaPct": -7.5,
+          "deltaPct": -100.0,
           "deltaAmountPct": null
         },
         "year": {
           "cur": {
+            "key": "2027",
+            "label": "2027年",
+            "n": 0,
+            "amountYi": 0.0,
+            "amountCount": 0,
+            "industries": {}
+          },
+          "prev": {
             "key": "2026",
             "label": "2026年",
-            "n": 196,
+            "n": 202,
             "amountYi": 0.0,
             "amountCount": 0,
             "industries": {
-              "首发上市（IPO）": 21,
-              "再融资": 34,
+              "首发上市（IPO）": 22,
+              "REITs 注册": 24,
+              "其他审核": 58,
+              "再融资": 35,
               "机构资格": 58,
-              "其他审核": 57,
-              "REITs 注册": 21,
               "并购重组": 5
             }
           },
-          "prev": {
-            "key": "2025",
-            "label": "2025年",
-            "n": 31,
-            "amountYi": 0.0,
-            "amountCount": 0,
-            "industries": {
-              "机构资格": 1,
-              "其他审核": 23,
-              "REITs 注册": 4,
-              "并购重组": 3
-            }
-          },
-          "deltaPct": 532.3,
+          "deltaPct": -100.0,
           "deltaAmountPct": null
         }
       },
       "series": {
         "month": [
           {
-            "key": "2026-01",
-            "label": "2026年1月",
-            "n": 5,
+            "key": "2027-01",
+            "label": "2027年1月",
+            "n": 0,
             "amountYi": 0.0
           },
           {
-            "key": "2026-02",
-            "label": "2026年2月",
-            "n": 2,
+            "key": "2027-02",
+            "label": "2027年2月",
+            "n": 0,
             "amountYi": 0.0
           },
           {
-            "key": "2026-03",
-            "label": "2026年3月",
-            "n": 2,
+            "key": "2027-03",
+            "label": "2027年3月",
+            "n": 0,
             "amountYi": 0.0
           },
           {
-            "key": "2026-04",
-            "label": "2026年4月",
-            "n": 3,
+            "key": "2027-04",
+            "label": "2027年4月",
+            "n": 0,
             "amountYi": 0.0
           },
           {
-            "key": "2026-05",
-            "label": "2026年5月",
-            "n": 4,
+            "key": "2027-05",
+            "label": "2027年5月",
+            "n": 0,
             "amountYi": 0.0
           },
           {
-            "key": "2026-06",
-            "label": "2026年6月",
-            "n": 1,
+            "key": "2027-06",
+            "label": "2027年6月",
+            "n": 0,
             "amountYi": 0.0
           },
           {
-            "key": "2026-07",
-            "label": "2026年7月",
-            "n": 23,
+            "key": "2027-07",
+            "label": "2027年7月",
+            "n": 0,
             "amountYi": 0.0
           },
           {
-            "key": "2026-08",
-            "label": "2026年8月",
-            "n": 26,
+            "key": "2027-08",
+            "label": "2027年8月",
+            "n": 0,
             "amountYi": 0.0
           },
           {
-            "key": "2026-09",
-            "label": "2026年9月",
-            "n": 44,
+            "key": "2027-09",
+            "label": "2027年9月",
+            "n": 0,
             "amountYi": 0.0
           },
           {
-            "key": "2026-10",
-            "label": "2026年10月",
-            "n": 35,
+            "key": "2027-10",
+            "label": "2027年10月",
+            "n": 0,
             "amountYi": 0.0
           },
           {
-            "key": "2026-11",
-            "label": "2026年11月",
-            "n": 35,
+            "key": "2027-11",
+            "label": "2027年11月",
+            "n": 0,
             "amountYi": 0.0
           },
           {
-            "key": "2026-12",
-            "label": "2026年12月",
-            "n": 16,
+            "key": "2027-12",
+            "label": "2027年12月",
+            "n": 0,
             "amountYi": 0.0
           }
         ],
         "quarter": [
           {
-            "key": "2026Q1",
-            "label": "2026年第1季度",
-            "n": 9,
+            "key": "2027Q1",
+            "label": "2027年第1季度",
+            "n": 0,
             "amountYi": 0.0
           },
           {
-            "key": "2026Q2",
-            "label": "2026年第2季度",
-            "n": 8,
+            "key": "2027Q2",
+            "label": "2027年第2季度",
+            "n": 0,
             "amountYi": 0.0
           },
           {
-            "key": "2026Q3",
-            "label": "2026年第3季度",
-            "n": 93,
+            "key": "2027Q3",
+            "label": "2027年第3季度",
+            "n": 0,
             "amountYi": 0.0
           },
           {
-            "key": "2026Q4",
-            "label": "2026年第4季度",
-            "n": 86,
+            "key": "2027Q4",
+            "label": "2027年第4季度",
+            "n": 0,
             "amountYi": 0.0
           }
         ],
         "year": [
           {
-            "key": "2025",
-            "label": "2025年",
-            "n": 31,
+            "key": "2026",
+            "label": "2026年",
+            "n": 202,
             "amountYi": 0.0
           },
           {
-            "key": "2026",
-            "label": "2026年",
-            "n": 196,
+            "key": "2027",
+            "label": "2027年",
+            "n": 0,
             "amountYi": 0.0
           }
         ]
@@ -1473,469 +1019,83 @@
       "industries": {
         "month": [
           {
-            "name": "再融资",
-            "cur": 5,
-            "prev": 6,
-            "deltaPct": -16.7,
-            "items": [
-              {
-                "title": "关于同意广州瑞松智能科技股份有限公司向特定对象发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c105911/c7680929/content.shtml",
-                "date": "2026-12-18",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意浙江华正新材料股份有限公司向特定对象发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c106386/c7680948/content.shtml",
-                "date": "2026-12-08",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意萍乡农村商业银行股份有限公司向特定对象发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101830/c7675431/content.shtml",
-                "date": "2026-12-01",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意江西宜丰农村商业银行股份有限公司向特定对象发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101830/c7675427/content.shtml",
-                "date": "2026-12-01",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意黄山屯溪农村商业银行股份有限公司向特定对象发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101830/c7675423/content.shtml",
-                "date": "2026-12-01",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              }
-            ],
-            "totalItems": 5
-          },
-          {
-            "name": "首发上市（IPO）",
-            "cur": 4,
-            "prev": 2,
-            "deltaPct": 100.0,
-            "items": [
-              {
-                "title": "关于同意深圳市华普微电子股份有限公司首次公开发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c105917/c7680103/content.shtml",
-                "date": "2026-12-25",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意江苏神州半导体科技股份有限公司首次公开发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c105906/c7678545/content.shtml",
-                "date": "2026-12-18",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意广东龙行天下科技股份有限公司首次公开发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c106385/c7676867/content.shtml",
-                "date": "2026-12-11",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意广东微容电子科技股份有限公司首次公开发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c105917/c7675191/content.shtml",
-                "date": "2026-12-04",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              }
-            ],
-            "totalItems": 4
+            "name": "REITs 注册",
+            "cur": 0,
+            "prev": 5,
+            "deltaPct": -100.0,
+            "items": [],
+            "totalItems": 0
           },
           {
             "name": "其他审核",
-            "cur": 3,
-            "prev": 8,
-            "deltaPct": -62.5,
-            "items": [
-              {
-                "title": "国家外汇管理局关于进一步优化跨境投融资便利化政策有关事宜的通知",
-                "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7088945.htm",
-                "date": "2026-12-15",
-                "org": "国家外汇管理局",
-                "amountYi": null,
-                "src": "gov.cn 政策库"
-              },
-              {
-                "title": "关于同意汉盛（上海）海洋装备技术股份有限公司向不特定合格投资者公开发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101830/c7680204/content.shtml",
-                "date": "2026-12-15",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意芜湖三联锻造股份有限公司向不特定对象发行可转换公司债券注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c106386/c7676735/content.shtml",
-                "date": "2026-12-04",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              }
-            ],
-            "totalItems": 3
+            "cur": 0,
+            "prev": 4,
+            "deltaPct": -100.0,
+            "items": [],
+            "totalItems": 0
           },
           {
-            "name": "REITs 注册",
-            "cur": 2,
-            "prev": 5,
-            "deltaPct": -60.0,
-            "items": [
-              {
-                "title": "关于准予汇添富上海地产租赁住房封闭式基础设施证券投资基金变更注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101895/c7676849/content.shtml",
-                "date": "2026-12-11",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于准予嘉实京东仓储物流封闭式基础设施证券投资基金变更注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101895/c7676841/content.shtml",
-                "date": "2026-12-11",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              }
-            ],
-            "totalItems": 2
+            "name": "再融资",
+            "cur": 0,
+            "prev": 6,
+            "deltaPct": -100.0,
+            "items": [],
+            "totalItems": 0
           },
           {
             "name": "机构资格",
-            "cur": 2,
-            "prev": 14,
-            "deltaPct": -85.7,
-            "items": [
-              {
-                "title": "关于核准联博基金管理有限公司变更实际控制人的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101881/c7678622/content.shtml",
-                "date": "2026-12-16",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于核准长江证券股份有限公司上市证券做市交易业务资格的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101857/c7676855/content.shtml",
-                "date": "2026-12-08",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              }
-            ],
-            "totalItems": 2
+            "cur": 0,
+            "prev": 2,
+            "deltaPct": -100.0,
+            "items": [],
+            "totalItems": 0
+          },
+          {
+            "name": "首发上市（IPO）",
+            "cur": 0,
+            "prev": 5,
+            "deltaPct": -100.0,
+            "items": [],
+            "totalItems": 0
           }
         ],
         "quarter": [
           {
-            "name": "机构资格",
-            "cur": 27,
-            "prev": 31,
-            "deltaPct": -12.9,
-            "items": [
-              {
-                "title": "关于核准联博基金管理有限公司变更实际控制人的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101881/c7678622/content.shtml",
-                "date": "2026-12-16",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于核准长江证券股份有限公司上市证券做市交易业务资格的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101857/c7676855/content.shtml",
-                "date": "2026-12-08",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于核准申港证券股份有限公司变更主要股东的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101846/c7675189/content.shtml",
-                "date": "2026-11-30",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于核准贝福瑞斯特资本有限公司合格境外投资者资格的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101885/c7679895/content.shtml",
-                "date": "2026-11-30",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于核准方特资本有限公司合格境外投资者资格的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101885/c7679893/content.shtml",
-                "date": "2026-11-25",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于核准最初选择新加坡私人有限公司合格境外投资者资格的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101885/c7679891/content.shtml",
-                "date": "2026-11-24",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              }
-            ],
-            "totalItems": 27
-          },
-          {
-            "name": "再融资",
-            "cur": 22,
-            "prev": 12,
-            "deltaPct": 83.3,
-            "items": [
-              {
-                "title": "关于同意广州瑞松智能科技股份有限公司向特定对象发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c105911/c7680929/content.shtml",
-                "date": "2026-12-18",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意浙江华正新材料股份有限公司向特定对象发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c106386/c7680948/content.shtml",
-                "date": "2026-12-08",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意萍乡农村商业银行股份有限公司向特定对象发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101830/c7675431/content.shtml",
-                "date": "2026-12-01",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意江西宜丰农村商业银行股份有限公司向特定对象发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101830/c7675427/content.shtml",
-                "date": "2026-12-01",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意黄山屯溪农村商业银行股份有限公司向特定对象发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101830/c7675423/content.shtml",
-                "date": "2026-12-01",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意重庆美利信科技股份有限公司向特定对象发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c105922/c7672040/content.shtml",
-                "date": "2026-11-20",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              }
-            ],
-            "totalItems": 22
+            "name": "REITs 注册",
+            "cur": 0,
+            "prev": 10,
+            "deltaPct": -100.0,
+            "items": [],
+            "totalItems": 0
           },
           {
             "name": "其他审核",
-            "cur": 21,
+            "cur": 0,
             "prev": 22,
-            "deltaPct": -4.5,
-            "items": [
-              {
-                "title": "国家外汇管理局关于进一步优化跨境投融资便利化政策有关事宜的通知",
-                "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7088945.htm",
-                "date": "2026-12-15",
-                "org": "国家外汇管理局",
-                "amountYi": null,
-                "src": "gov.cn 政策库"
-              },
-              {
-                "title": "关于同意汉盛（上海）海洋装备技术股份有限公司向不特定合格投资者公开发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101830/c7680204/content.shtml",
-                "date": "2026-12-15",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意芜湖三联锻造股份有限公司向不特定对象发行可转换公司债券注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c106386/c7676735/content.shtml",
-                "date": "2026-12-04",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "中国证监会严肃查处两起编造传播证券市场误导性信息案件",
-                "url": "https://www.csrc.gov.cn/csrc/c100028/c7673660/content.shtml",
-                "date": "2026-11-27",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "L1 政策速览"
-              },
-              {
-                "title": "关于同意江苏原力数字科技股份有限公司向不特定合格投资者公开发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101830/c7678685/content.shtml",
-                "date": "2026-11-24",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "自然资源部国家发展改革委中国人民银行金融监管总局中国证监会关于印发《海洋产业投融资指导目录（2026版）》的通知",
-                "url": "https://www.gov.cn/zhengce/zhengceku/202611/content_7086964.htm",
-                "date": "2026-11-20",
-                "org": "发改委",
-                "amountYi": null,
-                "src": "gov.cn 政策库"
-              }
-            ],
-            "totalItems": 21
+            "deltaPct": -100.0,
+            "items": [],
+            "totalItems": 0
+          },
+          {
+            "name": "再融资",
+            "cur": 0,
+            "prev": 23,
+            "deltaPct": -100.0,
+            "items": [],
+            "totalItems": 0
+          },
+          {
+            "name": "机构资格",
+            "cur": 0,
+            "prev": 27,
+            "deltaPct": -100.0,
+            "items": [],
+            "totalItems": 0
           },
           {
             "name": "首发上市（IPO）",
-            "cur": 9,
-            "prev": 12,
-            "deltaPct": -25.0,
-            "items": [
-              {
-                "title": "关于同意深圳市华普微电子股份有限公司首次公开发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c105917/c7680103/content.shtml",
-                "date": "2026-12-25",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意江苏神州半导体科技股份有限公司首次公开发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c105906/c7678545/content.shtml",
-                "date": "2026-12-18",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意广东龙行天下科技股份有限公司首次公开发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c106385/c7676867/content.shtml",
-                "date": "2026-12-11",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意广东微容电子科技股份有限公司首次公开发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c105917/c7675191/content.shtml",
-                "date": "2026-12-04",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意江苏耀坤液压股份有限公司首次公开发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c106385/c7670733/content.shtml",
-                "date": "2026-11-13",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意广东保伦电子股份有限公司首次公开发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c106385/c7669312/content.shtml",
-                "date": "2026-11-06",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              }
-            ],
-            "totalItems": 9
-          },
-          {
-            "name": "REITs 注册",
-            "cur": 7,
-            "prev": 14,
-            "deltaPct": -50.0,
-            "items": [
-              {
-                "title": "关于准予汇添富上海地产租赁住房封闭式基础设施证券投资基金变更注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101895/c7676849/content.shtml",
-                "date": "2026-12-11",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于准予嘉实京东仓储物流封闭式基础设施证券投资基金变更注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101895/c7676841/content.shtml",
-                "date": "2026-12-11",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于准予红土创新星河集团封闭式商业不动产证券投资基金注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101895/c7668371/content.shtml",
-                "date": "2026-11-05",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于准予东方红申能股份新能源封闭式基础设施证券投资基金注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101895/c7668353/content.shtml",
-                "date": "2026-11-05",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于准予华夏大悦城封闭式商业不动产证券投资基金注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101895/c7668366/content.shtml",
-                "date": "2026-11-03",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于准予华夏华润置地封闭式商业不动产证券投资基金注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101895/c7668357/content.shtml",
-                "date": "2026-11-03",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              }
-            ],
-            "totalItems": 7
-          },
-          {
-            "name": "并购重组",
             "cur": 0,
-            "prev": 2,
+            "prev": 10,
             "deltaPct": -100.0,
             "items": [],
             "totalItems": 0
@@ -1943,338 +1103,52 @@
         ],
         "year": [
           {
-            "name": "机构资格",
-            "cur": 58,
-            "prev": 1,
-            "deltaPct": 5700.0,
-            "items": [
-              {
-                "title": "关于核准联博基金管理有限公司变更实际控制人的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101881/c7678622/content.shtml",
-                "date": "2026-12-16",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于核准长江证券股份有限公司上市证券做市交易业务资格的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101857/c7676855/content.shtml",
-                "date": "2026-12-08",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于核准申港证券股份有限公司变更主要股东的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101846/c7675189/content.shtml",
-                "date": "2026-11-30",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于核准贝福瑞斯特资本有限公司合格境外投资者资格的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101885/c7679895/content.shtml",
-                "date": "2026-11-30",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于核准方特资本有限公司合格境外投资者资格的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101885/c7679893/content.shtml",
-                "date": "2026-11-25",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于核准最初选择新加坡私人有限公司合格境外投资者资格的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101885/c7679891/content.shtml",
-                "date": "2026-11-24",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              }
-            ],
-            "totalItems": 58
+            "name": "REITs 注册",
+            "cur": 0,
+            "prev": 24,
+            "deltaPct": -100.0,
+            "items": [],
+            "totalItems": 0
           },
           {
             "name": "其他审核",
-            "cur": 57,
-            "prev": 23,
-            "deltaPct": 147.8,
-            "items": [
-              {
-                "title": "国家外汇管理局关于进一步优化跨境投融资便利化政策有关事宜的通知",
-                "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7088945.htm",
-                "date": "2026-12-15",
-                "org": "国家外汇管理局",
-                "amountYi": null,
-                "src": "gov.cn 政策库"
-              },
-              {
-                "title": "关于同意汉盛（上海）海洋装备技术股份有限公司向不特定合格投资者公开发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101830/c7680204/content.shtml",
-                "date": "2026-12-15",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意芜湖三联锻造股份有限公司向不特定对象发行可转换公司债券注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c106386/c7676735/content.shtml",
-                "date": "2026-12-04",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "中国证监会严肃查处两起编造传播证券市场误导性信息案件",
-                "url": "https://www.csrc.gov.cn/csrc/c100028/c7673660/content.shtml",
-                "date": "2026-11-27",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "L1 政策速览"
-              },
-              {
-                "title": "关于同意江苏原力数字科技股份有限公司向不特定合格投资者公开发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101830/c7678685/content.shtml",
-                "date": "2026-11-24",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "自然资源部国家发展改革委中国人民银行金融监管总局中国证监会关于印发《海洋产业投融资指导目录（2026版）》的通知",
-                "url": "https://www.gov.cn/zhengce/zhengceku/202611/content_7086964.htm",
-                "date": "2026-11-20",
-                "org": "发改委",
-                "amountYi": null,
-                "src": "gov.cn 政策库"
-              }
-            ],
-            "totalItems": 57
+            "cur": 0,
+            "prev": 58,
+            "deltaPct": -100.0,
+            "items": [],
+            "totalItems": 0
           },
           {
             "name": "再融资",
-            "cur": 34,
-            "prev": 0,
-            "deltaPct": 100.0,
-            "items": [
-              {
-                "title": "关于同意广州瑞松智能科技股份有限公司向特定对象发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c105911/c7680929/content.shtml",
-                "date": "2026-12-18",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意浙江华正新材料股份有限公司向特定对象发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c106386/c7680948/content.shtml",
-                "date": "2026-12-08",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意萍乡农村商业银行股份有限公司向特定对象发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101830/c7675431/content.shtml",
-                "date": "2026-12-01",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意江西宜丰农村商业银行股份有限公司向特定对象发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101830/c7675427/content.shtml",
-                "date": "2026-12-01",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意黄山屯溪农村商业银行股份有限公司向特定对象发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101830/c7675423/content.shtml",
-                "date": "2026-12-01",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意重庆美利信科技股份有限公司向特定对象发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c105922/c7672040/content.shtml",
-                "date": "2026-11-20",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              }
-            ],
-            "totalItems": 34
-          },
-          {
-            "name": "REITs 注册",
-            "cur": 21,
-            "prev": 4,
-            "deltaPct": 425.0,
-            "items": [
-              {
-                "title": "关于准予汇添富上海地产租赁住房封闭式基础设施证券投资基金变更注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101895/c7676849/content.shtml",
-                "date": "2026-12-11",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于准予嘉实京东仓储物流封闭式基础设施证券投资基金变更注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101895/c7676841/content.shtml",
-                "date": "2026-12-11",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于准予红土创新星河集团封闭式商业不动产证券投资基金注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101895/c7668371/content.shtml",
-                "date": "2026-11-05",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于准予东方红申能股份新能源封闭式基础设施证券投资基金注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101895/c7668353/content.shtml",
-                "date": "2026-11-05",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于准予华夏大悦城封闭式商业不动产证券投资基金注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101895/c7668366/content.shtml",
-                "date": "2026-11-03",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于准予华夏华润置地封闭式商业不动产证券投资基金注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c101895/c7668357/content.shtml",
-                "date": "2026-11-03",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              }
-            ],
-            "totalItems": 21
-          },
-          {
-            "name": "首发上市（IPO）",
-            "cur": 21,
-            "prev": 0,
-            "deltaPct": 100.0,
-            "items": [
-              {
-                "title": "关于同意深圳市华普微电子股份有限公司首次公开发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c105917/c7680103/content.shtml",
-                "date": "2026-12-25",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意江苏神州半导体科技股份有限公司首次公开发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c105906/c7678545/content.shtml",
-                "date": "2026-12-18",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意广东龙行天下科技股份有限公司首次公开发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c106385/c7676867/content.shtml",
-                "date": "2026-12-11",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意广东微容电子科技股份有限公司首次公开发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c105917/c7675191/content.shtml",
-                "date": "2026-12-04",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意江苏耀坤液压股份有限公司首次公开发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c106385/c7670733/content.shtml",
-                "date": "2026-11-13",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "关于同意广东保伦电子股份有限公司首次公开发行股票注册的批复",
-                "url": "https://www.csrc.gov.cn/csrc/c106385/c7669312/content.shtml",
-                "date": "2026-11-06",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              }
-            ],
-            "totalItems": 21
+            "cur": 0,
+            "prev": 35,
+            "deltaPct": -100.0,
+            "items": [],
+            "totalItems": 0
           },
           {
             "name": "并购重组",
-            "cur": 5,
-            "prev": 3,
-            "deltaPct": 66.7,
-            "items": [
-              {
-                "title": "【行政许可事项】2026年创业板并购重组申请注册企业基本情况公示",
-                "url": "https://www.csrc.gov.cn/csrc/c106194/c7644682/content.shtml",
-                "date": "2026-09-18",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "【行政许可事项】2026年主板并购重组申请注册企业基本情况公示",
-                "url": "https://www.csrc.gov.cn/csrc/c106392/c7608152/content.shtml",
-                "date": "2026-09-18",
-                "org": "证监会",
-                "amountYi": null,
-                "src": "证监会审核台账"
-              },
-              {
-                "title": "国务院办公厅关于加强监管防范风险促进私募投资基金高质量发展的指导意见",
-                "url": "https://www.gov.cn/zhengce/zhengceku/202606/content_7071205.htm",
-                "date": "2026-06-05",
-                "org": "国务院办公厅",
-                "amountYi": null,
-                "src": "gov.cn 政策库"
-              },
-              {
-                "title": "政府投资基金进入规范发展新阶段",
-                "url": "https://www.gov.cn/zhengce/202601/content_7054584.htm",
-                "date": "2026-01-13",
-                "org": "gov.cn",
-                "amountYi": null,
-                "src": "gov.cn 政策库"
-              },
-              {
-                "title": "国家金融监督管理总局关于印发《商业银行并购贷款管理办法》的通知",
-                "url": "https://www.gov.cn/zhengce/zhengceku/202601/content_7053613.htm",
-                "date": "2026-01-01",
-                "org": "金融监管总局",
-                "amountYi": null,
-                "src": "gov.cn 政策库"
-              }
-            ],
-            "totalItems": 5
+            "cur": 0,
+            "prev": 5,
+            "deltaPct": -100.0,
+            "items": [],
+            "totalItems": 0
+          },
+          {
+            "name": "机构资格",
+            "cur": 0,
+            "prev": 58,
+            "deltaPct": -100.0,
+            "items": [],
+            "totalItems": 0
+          },
+          {
+            "name": "首发上市（IPO）",
+            "cur": 0,
+            "prev": 22,
+            "deltaPct": -100.0,
+            "items": [],
+            "totalItems": 0
           }
         ]
       }
@@ -2283,26 +1157,34 @@
   "movers": {
     "month": {
       "up": [],
-      "down": [],
-      "flat": [
+      "down": [
+        {
+          "name": "金融与资本",
+          "cur": 0,
+          "prev": 1,
+          "delta": -1,
+          "deltaPct": -100.0,
+          "url": ""
+        },
         {
           "name": "综合与其他",
-          "cur": 1,
+          "cur": 0,
           "prev": 1,
-          "delta": 0,
-          "deltaPct": 0.0,
-          "url": "https://nys.mof.gov.cn/czpjZhengCeFaBu_2_2/202612/t20261222_4007136.htm"
+          "delta": -1,
+          "deltaPct": -100.0,
+          "url": ""
         }
-      ]
+      ],
+      "flat": []
     },
     "quarter": {
       "up": [],
       "down": [
         {
-          "name": "教科文卫",
+          "name": "综合与其他",
           "cur": 0,
-          "prev": 1,
-          "delta": -1,
+          "prev": 2,
+          "delta": -2,
           "deltaPct": -100.0,
           "url": ""
         },
@@ -2315,131 +1197,124 @@
           "url": ""
         }
       ],
-      "flat": [
-        {
-          "name": "综合与其他",
-          "cur": 2,
-          "prev": 2,
-          "delta": 0,
-          "deltaPct": 0.0,
-          "url": "https://nys.mof.gov.cn/czpjZhengCeFaBu_2_2/202612/t20261222_4007136.htm"
-        }
-      ]
+      "flat": []
     },
     "year": {
-      "up": [
+      "up": [],
+      "down": [
         {
           "name": "综合与其他",
-          "cur": 16,
-          "prev": 8,
-          "delta": 8,
-          "deltaPct": 100.0,
-          "url": "https://nys.mof.gov.cn/czpjZhengCeFaBu_2_2/202612/t20261222_4007136.htm"
+          "cur": 0,
+          "prev": 16,
+          "delta": -16,
+          "deltaPct": -100.0,
+          "url": ""
+        },
+        {
+          "name": "消费与流通",
+          "cur": 0,
+          "prev": 5,
+          "delta": -5,
+          "deltaPct": -100.0,
+          "url": ""
         },
         {
           "name": "对外开放",
-          "cur": 5,
-          "prev": 1,
-          "delta": 4,
-          "deltaPct": 400.0,
-          "url": "https://www.gov.cn/zhengce/202604/content_7065258.htm"
+          "cur": 0,
+          "prev": 5,
+          "delta": -5,
+          "deltaPct": -100.0,
+          "url": ""
+        },
+        {
+          "name": "制造业升级",
+          "cur": 0,
+          "prev": 4,
+          "delta": -4,
+          "deltaPct": -100.0,
+          "url": ""
         },
         {
           "name": "农业农村",
-          "cur": 4,
-          "prev": 1,
-          "delta": 3,
-          "deltaPct": 300.0,
-          "url": "https://www.gov.cn/zhengce/zhengceku/202604/content_7064421.htm"
+          "cur": 0,
+          "prev": 4,
+          "delta": -4,
+          "deltaPct": -100.0,
+          "url": ""
         },
         {
           "name": "生态环保",
-          "cur": 3,
-          "prev": 1,
-          "delta": 2,
-          "deltaPct": 200.0,
-          "url": "https://www.gov.cn/zhengce/zhengceku/202601/content_7055022.htm"
-        },
-        {
-          "name": "数据与信息",
-          "cur": 2,
-          "prev": 1,
-          "delta": 1,
-          "deltaPct": 100.0,
-          "url": "https://www.gov.cn/zhengce/zhengceku/202601/content_7055562.htm"
-        },
-        {
-          "name": "能源电力",
-          "cur": 1,
-          "prev": 0,
-          "delta": 1,
-          "deltaPct": 100.0,
-          "url": "https://www.gov.cn/zhengce/zhengceku/202603/content_7063704.htm"
-        }
-      ],
-      "down": [
-        {
-          "name": "消费与流通",
-          "cur": 5,
-          "prev": 12,
-          "delta": -7,
-          "deltaPct": -58.3,
-          "url": "https://www.gov.cn/zhengce/zhengceku/202601/content_7055545.htm"
-        },
-        {
-          "name": "教科文卫",
-          "cur": 2,
-          "prev": 7,
-          "delta": -5,
-          "deltaPct": -71.4,
-          "url": "https://jkw.mof.gov.cn/zhengcefabu/202609/t20260901_3996425.htm"
-        },
-        {
-          "name": "城市更新与住房",
           "cur": 0,
-          "prev": 2,
-          "delta": -2,
-          "deltaPct": -100.0,
-          "url": ""
-        },
-        {
-          "name": "新兴产业",
-          "cur": 0,
-          "prev": 2,
-          "delta": -2,
+          "prev": 3,
+          "delta": -3,
           "deltaPct": -100.0,
           "url": ""
         }
       ],
-      "flat": [
-        {
-          "name": "制造业升级",
-          "cur": 4,
-          "prev": 4,
-          "delta": 0,
-          "deltaPct": 0.0,
-          "url": "https://www.gov.cn/zhengce/zhengceku/202601/content_7055567.htm"
-        },
-        {
-          "name": "交通基础设施",
-          "cur": 1,
-          "prev": 1,
-          "delta": 0,
-          "deltaPct": 0.0,
-          "url": "https://www.gov.cn/zhengce/zhengceku/202601/content_7054151.htm"
-        },
-        {
-          "name": "金融与资本",
-          "cur": 1,
-          "prev": 1,
-          "delta": 0,
-          "deltaPct": 0.0,
-          "url": "https://jrs.mof.gov.cn/zhengcefabu/phjr/202609/t20260929_3998312.htm"
-        }
-      ]
+      "flat": []
     }
   },
   "recent": [
+    {
+      "url": "https://www.csrc.gov.cn/csrc/c100028/c7681676/content.shtml",
+      "title": "中国证监会发布《证券市场先行赔付指导意见》",
+      "date": "2026-12-31",
+      "org": "证监会",
+      "channel": "pilot",
+      "industry": "金融与资本",
+      "amountYi": null,
+      "src": "L1 政策速览"
+    },
+    {
+      "url": "https://www.csrc.gov.cn/csrc/c106385/c7681974/content.shtml",
+      "title": "关于同意浙江胜华波电器股份有限公司首次公开发行股票注册的批复",
+      "date": "2026-12-31",
+      "org": "证监会",
+      "channel": "capital",
+      "industry": "首发上市（IPO）",
+      "amountYi": null,
+      "src": "证监会审核台账"
+    },
+    {
+      "url": "https://www.csrc.gov.cn/csrc/c101895/c7681775/content.shtml",
+      "title": "关于准予中金温州公用水利封闭式基础设施证券投资基金注册的批复",
+      "date": "2026-12-31",
+      "org": "证监会",
+      "channel": "capital",
+      "industry": "REITs 注册",
+      "amountYi": null,
+      "src": "证监会审核台账"
+    },
+    {
+      "url": "https://www.csrc.gov.cn/csrc/c101895/c7681766/content.shtml",
+      "title": "关于准予国联安复星封闭式商业不动产证券投资基金注册的批复",
+      "date": "2026-12-31",
+      "org": "证监会",
+      "channel": "capital",
+      "industry": "REITs 注册",
+      "amountYi": null,
+      "src": "证监会审核台账"
+    },
+    {
+      "url": "https://www.csrc.gov.cn/csrc/c101895/c7681763/content.shtml",
+      "title": "关于准予中金中国绿发封闭式商业不动产证券投资基金注册的批复",
+      "date": "2026-12-31",
+      "org": "证监会",
+      "channel": "capital",
+      "industry": "REITs 注册",
+      "amountYi": null,
+      "src": "证监会审核台账"
+    },
+    {
+      "url": "https://www.csrc.gov.cn/csrc/c101830/c7681943/content.shtml",
+      "title": "关于同意襄阳正大种业股份有限公司向不特定合格投资者公开发行股票注册的批复",
+      "date": "2026-12-26",
+      "org": "证监会",
+      "channel": "capital",
+      "industry": "其他审核",
+      "amountYi": null,
+      "src": "证监会审核台账"
+    },
     {
       "url": "https://www.csrc.gov.cn/csrc/c105917/c7680103/content.shtml",
       "title": "关于同意深圳市华普微电子股份有限公司首次公开发行股票注册的批复",
@@ -2507,6 +1382,16 @@
       "org": "证监会",
       "channel": "capital",
       "industry": "其他审核",
+      "amountYi": null,
+      "src": "证监会审核台账"
+    },
+    {
+      "url": "https://www.csrc.gov.cn/csrc/c106386/c7681497/content.shtml",
+      "title": "关于同意浙江新澳纺织股份有限公司向特定对象发行股票注册的批复",
+      "date": "2026-12-15",
+      "org": "证监会",
+      "channel": "capital",
+      "industry": "再融资",
       "amountYi": null,
       "src": "证监会审核台账"
     },
@@ -3564,76 +2449,6 @@
       "url": "https://www.csrc.gov.cn/csrc/c101888/c7659624/content.shtml",
       "title": "关于核准贝莱德基金管理有限公司合格境内机构投资者资格的批复",
       "date": "2026-09-16",
-      "org": "证监会",
-      "channel": "capital",
-      "industry": "机构资格",
-      "amountYi": null,
-      "src": "证监会审核台账"
-    },
-    {
-      "url": "https://www.csrc.gov.cn/csrc/c101895/c7658491/content.shtml",
-      "title": "关于准予国金嘉泽新能源封闭式基础设施证券投资基金注册的批复",
-      "date": "2026-09-14",
-      "org": "证监会",
-      "channel": "capital",
-      "industry": "REITs 注册",
-      "amountYi": null,
-      "src": "证监会审核台账"
-    },
-    {
-      "url": "https://www.csrc.gov.cn/csrc/c101885/c7665287/content.shtml",
-      "title": "关于核准迪普芬研究有限公司合格境外投资者资格的批复",
-      "date": "2026-09-14",
-      "org": "证监会",
-      "channel": "capital",
-      "industry": "机构资格",
-      "amountYi": null,
-      "src": "证监会审核台账"
-    },
-    {
-      "url": "https://www.csrc.gov.cn/csrc/c105917/c7658158/content.shtml",
-      "title": "关于同意东莞优邦材料科技股份有限公司首次公开发行股票注册的批复",
-      "date": "2026-09-11",
-      "org": "证监会",
-      "channel": "capital",
-      "industry": "首发上市（IPO）",
-      "amountYi": null,
-      "src": "证监会审核台账"
-    },
-    {
-      "url": "https://www.csrc.gov.cn/csrc/c100028/c7658236/content.shtml",
-      "title": "中国证监会发布《期货公司监督管理办法》及配套实施公告",
-      "date": "2026-09-11",
-      "org": "证监会",
-      "channel": "capital",
-      "industry": "其他审核",
-      "amountYi": null,
-      "src": "证监会审核台账"
-    },
-    {
-      "url": "https://www.csrc.gov.cn/csrc/c101830/c7661132/content.shtml",
-      "title": "关于同意济南森峰激光科技股份有限公司向不特定合格投资者公开发行股票注册的批复",
-      "date": "2026-09-10",
-      "org": "证监会",
-      "channel": "capital",
-      "industry": "其他审核",
-      "amountYi": null,
-      "src": "证监会审核台账"
-    },
-    {
-      "url": "https://www.csrc.gov.cn/csrc/c101830/c7661119/content.shtml",
-      "title": "关于同意四川菊乐食品股份有限公司向不特定合格投资者公开发行股票注册的批复",
-      "date": "2026-09-10",
-      "org": "证监会",
-      "channel": "capital",
-      "industry": "其他审核",
-      "amountYi": null,
-      "src": "证监会审核台账"
-    },
-    {
-      "url": "https://www.csrc.gov.cn/csrc/c101885/c7665276/content.shtml",
-      "title": "关于核准中国工商银行（亚洲）有限公司合格境外投资者资格的批复",
-      "date": "2026-09-10",
       "org": "证监会",
       "channel": "capital",
       "industry": "机构资格",

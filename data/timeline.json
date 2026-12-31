@@ -1,332 +1,38 @@
 {
- "generatedAt": "2026-12-31 15:06",
- "month": 12,
- "hotPeriod": "12月",
- "candidateCount": 380,
+ "generatedAt": "2027-01-01 01:32",
+ "month": 1,
+ "hotPeriod": "1-2月",
+ "candidateCount": 379,
  "nodes": {
   "1-2月": {
-   "status": "pass",
-   "docs": [
-    {
-     "label": "2026-02-28 · 进一步增强宏观政策取向一致性（求是网）",
-     "title": "进一步增强宏观政策取向一致性",
-     "url": "https://www.qstheory.cn/20260228/59487a407900464d918db8b7f1c29c96/c.html",
-     "date": "2026-02-28",
-     "source": "求是网",
-     "noise": false
-    },
-    {
-     "label": "2026-02-28 · 以正确政绩观开创中国式现代化新局面（求是网）",
-     "title": "以正确政绩观开创中国式现代化新局面",
-     "url": "https://www.qstheory.cn/20260228/aaa5c4439e54499883e90f3c4cc1aa01/c.html",
-     "date": "2026-02-28",
-     "source": "求是网",
-     "noise": false
-    },
-    {
-     "label": "2026-02-14 · 促进城乡居民收入稳步增长（求是网）",
-     "title": "促进城乡居民收入稳步增长",
-     "url": "https://www.qstheory.cn/20260214/5f6eae815da849aa94050101184fbfcd/c.html",
-     "date": "2026-02-14",
-     "source": "求是网",
-     "noise": false
-    },
-    {
-     "label": "2026-02-13 · 国务院关于同意河北雄安高新技术产业开发区升级为国家高新技术产业开发区的批复（国务院最新政策文件）",
-     "title": "国务院关于同意河北雄安高新技术产业开发区升级为国家高新技术产业开发区的批复",
-     "url": "https://www.gov.cn/zhengce/zhengceku/202602/content_7057926.htm",
-     "date": "2026-02-13",
-     "source": "国务院最新政策文件",
-     "noise": false
-    },
-    {
-     "label": "2026-02-12 · 金轩：以有效投资为高质量发展提供坚实支撑（人民日报）",
-     "title": "金轩：以有效投资为高质量发展提供坚实支撑",
-     "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202602/t20260212_2769406.shtml",
-     "date": "2026-02-12",
-     "source": "人民日报",
-     "noise": false
-    },
-    {
-     "label": "2026-02-11 · 国务院办公厅关于完善全国统一电力市场体系的实施意见（国务院最新政策文件）",
-     "title": "国务院办公厅关于完善全国统一电力市场体系的实施意见",
-     "url": "https://www.gov.cn/zhengce/zhengceku/202602/content_7057745.htm",
-     "date": "2026-02-11",
-     "source": "国务院最新政策文件",
-     "noise": false
-    }
-   ],
-   "window": "2026年1-2月"
+   "status": "hot",
+   "docs": [],
+   "window": "2027年1-2月"
   },
   "3月": {
-   "status": "pass",
-   "docs": [
-    {
-     "label": "2026-03-31 · 积极推动进出口平衡发展（求是网）",
-     "title": "积极推动进出口平衡发展",
-     "url": "https://www.qstheory.cn/20260331/2224116a00f940c09f8d34b1d388eda1/c.html",
-     "date": "2026-03-31",
-     "source": "求是网",
-     "noise": false
-    },
-    {
-     "label": "2026-03-30 · 任仲平：从中国式现代化理论领悟为什么中国一定能成功（人民日报）",
-     "title": "任仲平：从中国式现代化理论领悟为什么中国一定能成功",
-     "url": "http://opinion.people.com.cn/n1/2026/0330/c461529-40691063.html",
-     "date": "2026-03-30",
-     "source": "人民日报",
-     "noise": false
-    },
-    {
-     "label": "2026-03-26 · 全国农业普查条例（国务院最新政策文件）",
-     "title": "全国农业普查条例",
-     "url": "https://www.gov.cn/zhengce/zhengceku/202603/content_7063864.htm",
-     "date": "2026-03-26",
-     "source": "国务院最新政策文件",
-     "noise": false
-    },
-    {
-     "label": "2026-03-19 · 国务院关于同意将四川省眉山市列为国家历史文化名城的批复（国务院最新政策文件）",
-     "title": "国务院关于同意将四川省眉山市列为国家历史文化名城的批复",
-     "url": "https://www.gov.cn/zhengce/zhengceku/202603/content_7063205.htm",
-     "date": "2026-03-19",
-     "source": "国务院最新政策文件",
-     "noise": false
-    },
-    {
-     "label": "2026-03-17 · 国务院关于修改《社会团体登记管理条例》的决定（国务院最新政策文件）",
-     "title": "国务院关于修改《社会团体登记管理条例》的决定",
-     "url": "https://www.gov.cn/zhengce/zhengceku/202603/content_7063045.htm",
-     "date": "2026-03-17",
-     "source": "国务院最新政策文件",
-     "noise": false
-    },
-    {
-     "label": "2026-03-15 · 求是杂志评论员：凝心聚力奋进中国式现代化（求是网）",
-     "title": "求是杂志评论员：凝心聚力奋进中国式现代化",
-     "url": "http://www.qstheory.cn/20260314/70a1bcaa409e4cb3bfb7c6f72c73694c/c.html",
-     "date": "2026-03-15",
-     "source": "求是网",
-     "noise": false
-    }
-   ],
-   "window": "2026年3月"
+   "status": "future",
+   "docs": [],
+   "window": "2027年3月"
   },
   "4月": {
-   "status": "pass",
-   "docs": [
-    {
-     "label": "2026-04-30 · 以更大力度促进区域协调发展（求是网）",
-     "title": "以更大力度促进区域协调发展",
-     "url": "https://www.qstheory.cn/20260430/4a7f7e91a94c40a7b26ce0e915697a58/c.html",
-     "date": "2026-04-30",
-     "source": "求是网",
-     "noise": false
-    },
-    {
-     "label": "2026-04-21 · 国务院关于推进服务业扩能提质的意见（国务院最新政策文件）",
-     "title": "国务院关于推进服务业扩能提质的意见",
-     "url": "https://www.gov.cn/zhengce/zhengceku/202604/content_7066484.htm",
-     "date": "2026-04-21",
-     "source": "国务院最新政策文件",
-     "noise": false
-    },
-    {
-     "label": "2026-04-18 · 金观平：刺破\"开票经济\"的数字泡沫（经济日报）",
-     "title": "金观平：刺破\"开票经济\"的数字泡沫",
-     "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202604/t20260418_2912361.shtml",
-     "date": "2026-04-18",
-     "source": "经济日报",
-     "noise": false
-    },
-    {
-     "label": "2026-04-17 · 国务院办公厅转发海关总署《关于促进综合保税区扩能提质的若干措施》的通知（国务院最新政策文件）",
-     "title": "国务院办公厅转发海关总署《关于促进综合保税区扩能提质的若干措施》的通知",
-     "url": "https://www.gov.cn/zhengce/zhengceku/202604/content_7066114.htm",
-     "date": "2026-04-17",
-     "source": "国务院最新政策文件",
-     "noise": false
-    },
-    {
-     "label": "2026-04-15 · 国务院办公厅关于深化投资审批制度改革的意见（国务院最新政策文件）",
-     "title": "国务院办公厅关于深化投资审批制度改革的意见",
-     "url": "https://www.gov.cn/zhengce/zhengceku/202604/content_7065688.htm",
-     "date": "2026-04-15",
-     "source": "国务院最新政策文件",
-     "noise": false
-    },
-    {
-     "label": "2026-04-15 · 把服务业发展摆在更加突出位置（求是网）",
-     "title": "把服务业发展摆在更加突出位置",
-     "url": "https://www.qstheory.cn/20260415/cee158437daf4457a7a268a3d8898090/c.html",
-     "date": "2026-04-15",
-     "source": "求是网",
-     "noise": false
-    }
-   ],
-   "window": "2026年4月"
+   "status": "future",
+   "docs": [],
+   "window": "2027年4月"
   },
   "5-6月": {
-   "status": "pass",
-   "docs": [
-    {
-     "label": "2026-06-30 · 退役军人就业创业促进条例（国务院最新政策文件）",
-     "title": "退役军人就业创业促进条例",
-     "url": "https://www.gov.cn/zhengce/zhengceku/202606/content_7073789.htm",
-     "date": "2026-06-30",
-     "source": "国务院最新政策文件",
-     "noise": false
-    },
-    {
-     "label": "2026-06-29 · 国务院关于印发《教育发展“十五五”规划》的通知（国务院最新政策文件）",
-     "title": "国务院关于印发《教育发展“十五五”规划》的通知",
-     "url": "https://www.gov.cn/zhengce/zhengceku/202606/content_7073641.htm",
-     "date": "2026-06-29",
-     "source": "国务院最新政策文件",
-     "noise": false
-    },
-    {
-     "label": "2026-06-25 · 国务院办公厅关于进一步完善大中型水库移民后期扶持政策的通知（国务院最新政策文件）",
-     "title": "国务院办公厅关于进一步完善大中型水库移民后期扶持政策的通知",
-     "url": "https://www.gov.cn/zhengce/zhengceku/202606/content_7073260.htm",
-     "date": "2026-06-25",
-     "source": "国务院最新政策文件",
-     "noise": false
-    },
-    {
-     "label": "2026-06-17 · 国务院关于浙江、福建、山东等3省国家级自然保护区和国家级风景名胜区整合优化方案的批复（国务院最新政策文件）",
-     "title": "国务院关于浙江、福建、山东等3省国家级自然保护区和国家级风景名胜区整合优化方案的批复",
-     "url": "https://www.gov.cn/zhengce/zhengceku/202606/content_7072484.htm",
-     "date": "2026-06-17",
-     "source": "国务院最新政策文件",
-     "noise": false
-    },
-    {
-     "label": "2026-06-17 · 国务院关于印发《实施就业优先战略“十五五”规划》的通知（国务院最新政策文件）",
-     "title": "国务院关于印发《实施就业优先战略“十五五”规划》的通知",
-     "url": "https://www.gov.cn/zhengce/zhengceku/202606/content_7072482.htm",
-     "date": "2026-06-17",
-     "source": "国务院最新政策文件",
-     "noise": false
-    },
-    {
-     "label": "2026-06-16 · 深入学习宣传贯彻习近平党建思想不断开创管党治党、兴党强党新局面（求是网）",
-     "title": "深入学习宣传贯彻习近平党建思想不断开创管党治党、兴党强党新局面",
-     "url": "https://www.qstheory.cn/20260616/f9957621388a4f68ae60dd32abb69c65/c.html",
-     "date": "2026-06-16",
-     "source": "求是网",
-     "noise": false
-    }
-   ],
-   "window": "2026年5-6月"
+   "status": "future",
+   "docs": [],
+   "window": "2027年5-6月"
   },
   "7月": {
-   "status": "pass",
-   "docs": [
-    {
-     "label": "2026-08-31 · 用好规划这台“导航仪”（经济日报）",
-     "title": "用好规划这台“导航仪”",
-     "url": "http://paper.ce.cn/pc/content/202608/31/content_338080.html",
-     "date": "2026-08-31",
-     "source": "经济日报",
-     "noise": false
-    },
-    {
-     "label": "2026-08-31 · 在激发社会活力中增强高质量发展动力（求是网）",
-     "title": "在激发社会活力中增强高质量发展动力",
-     "url": "https://www.qstheory.cn/20260831/55155cd732b545f89e406bd344f2c539/c.html",
-     "date": "2026-08-31",
-     "source": "求是网",
-     "noise": false
-    },
-    {
-     "label": "2026-08-31 · 把正确政绩观熔铸于魂、力践于行（求是网）",
-     "title": "把正确政绩观熔铸于魂、力践于行",
-     "url": "https://www.qstheory.cn/20260831/2145ab98774b4c6d8597330fbc88c8e2/c.html",
-     "date": "2026-08-31",
-     "source": "求是网",
-     "noise": false
-    },
-    {
-     "label": "2026-08-30 · 高标准农田建好更要管好用好（经济日报）",
-     "title": "高标准农田建好更要管好用好",
-     "url": "http://paper.ce.cn/pc/content/202608/30/content_338039.html",
-     "date": "2026-08-30",
-     "source": "经济日报",
-     "noise": false
-    },
-    {
-     "label": "2026-08-27 · 跳出只看贷款增速的思维惯性（经济日报）",
-     "title": "跳出只看贷款增速的思维惯性",
-     "url": "http://paper.ce.cn/pc/content/202608/27/content_337890.html",
-     "date": "2026-08-27",
-     "source": "经济日报",
-     "noise": false
-    },
-    {
-     "label": "2026-08-26 · 系统布局扩内需促消费（经济日报）",
-     "title": "系统布局扩内需促消费",
-     "url": "http://paper.ce.cn/pc/content/202608/26/content_337839.html",
-     "date": "2026-08-26",
-     "source": "经济日报",
-     "noise": false
-    }
-   ],
-   "window": "2026年7月"
+   "status": "future",
+   "docs": [],
+   "window": "2027年7月"
   },
   "9-10月": {
-   "status": "pass",
-   "docs": [
-    {
-     "label": "2026-10-29 · 坚定践行“抓民生也是抓发展”（经济日报）",
-     "title": "坚定践行“抓民生也是抓发展”",
-     "url": "http://paper.ce.cn/pc/content/202610/29/content_341037.html",
-     "date": "2026-10-29",
-     "source": "经济日报",
-     "noise": false
-    },
-    {
-     "label": "2026-10-28 · 有的放矢提高基础研究实力（经济日报）",
-     "title": "有的放矢提高基础研究实力",
-     "url": "http://paper.ce.cn/pc/content/202610/28/content_340985.html",
-     "date": "2026-10-28",
-     "source": "经济日报",
-     "noise": false
-    },
-    {
-     "label": "2026-10-27 · 红梢林与红苹果（人民日报）",
-     "title": "红梢林与红苹果",
-     "url": "http://paper.people.com.cn/rmrb/pc/content/202610/27/content_30187763.html",
-     "date": "2026-10-27",
-     "source": "人民日报",
-     "noise": false
-    },
-    {
-     "label": "2026-10-27 · 政策接续发力激发经济动能（经济日报）",
-     "title": "政策接续发力激发经济动能",
-     "url": "http://paper.ce.cn/pc/content/202610/27/content_340937.html",
-     "date": "2026-10-27",
-     "source": "经济日报",
-     "noise": false
-    },
-    {
-     "label": "2026-10-26 · 事业单位登记管理条例（国务院最新政策文件）",
-     "title": "事业单位登记管理条例",
-     "url": "https://www.gov.cn/zhengce/zhengceku/202610/content_7084280.htm",
-     "date": "2026-10-26",
-     "source": "国务院最新政策文件",
-     "noise": false
-    },
-    {
-     "label": "2026-10-26 · 在新征程上持之以恒推进全面从严治党（人民日报）",
-     "title": "在新征程上持之以恒推进全面从严治党",
-     "url": "http://paper.people.com.cn/rmrb/pc/content/202610/26/content_30187527.html",
-     "date": "2026-10-26",
-     "source": "人民日报",
-     "noise": false
-    }
-   ],
-   "window": "2026年9-10月"
+   "status": "future",
+   "docs": [],
+   "window": "2027年9-10月"
   },
   "11月": {
    "status": "pass",
@@ -383,8 +89,24 @@
    "window": "2026年11月"
   },
   "12月": {
-   "status": "hot",
+   "status": "pass",
    "docs": [
+    {
+     "label": "2026-12-31 · 国务院关于修改和废止部分行政法规的决定（国务院最新政策文件）",
+     "title": "国务院关于修改和废止部分行政法规的决定",
+     "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7090198.htm",
+     "date": "2026-12-31",
+     "source": "国务院最新政策文件",
+     "noise": false
+    },
+    {
+     "label": "2026-12-31 · 国务院办公厅关于开展第三次全国污染源普查的通知（国务院最新政策文件）",
+     "title": "国务院办公厅关于开展第三次全国污染源普查的通知",
+     "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7090196.htm",
+     "date": "2026-12-31",
+     "source": "国务院最新政策文件",
+     "noise": false
+    },
     {
      "label": "2026-12-31 · 关于印发《节水型社会建设行动方案》的通知（发改委最新政策文件）",
      "title": "关于印发《节水型社会建设行动方案》的通知",
@@ -394,43 +116,27 @@
      "noise": false
     },
     {
-     "label": "2026-12-31 · 2025年全国专利密集型产业增加值数据公告（国家统计局最新数据发布）",
-     "title": "2025年全国专利密集型产业增加值数据公告",
-     "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966222.html",
+     "label": "2026-12-31 · 中国证监会有关部门负责人答记者问（证监会最新动态）",
+     "title": "中国证监会有关部门负责人答记者问",
+     "url": "https://www.csrc.gov.cn/csrc/c100028/c7682030/content.shtml",
      "date": "2026-12-31",
-     "source": "国家统计局最新数据发布",
+     "source": "证监会最新动态",
      "noise": false
     },
     {
-     "label": "2026-12-31 · 2025年全国体育产业总规模与增加值数据公告（国家统计局最新数据发布）",
-     "title": "2025年全国体育产业总规模与增加值数据公告",
-     "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966221.html",
+     "label": "2026-12-31 · 中国证监会发布《证券市场先行赔付指导意见》（证监会最新动态）",
+     "title": "中国证监会发布《证券市场先行赔付指导意见》",
+     "url": "https://www.csrc.gov.cn/csrc/c100028/c7681676/content.shtml",
      "date": "2026-12-31",
-     "source": "国家统计局最新数据发布",
+     "source": "证监会最新动态",
      "noise": false
     },
     {
-     "label": "2026-12-31 · 2026年12月中国采购经理指数运行情况（国家统计局最新数据发布）",
-     "title": "2026年12月中国采购经理指数运行情况",
-     "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966220.html",
+     "label": "2026-12-31 · 中国证监会就《证券公司衍生品交易业务管理规定（征求意见稿）》公开征求意见（证监会最新动态）",
+     "title": "中国证监会就《证券公司衍生品交易业务管理规定（征求意见稿）》公开征求意见",
+     "url": "https://www.csrc.gov.cn/csrc/c100028/c7681474/content.shtml",
      "date": "2026-12-31",
-     "source": "国家统计局最新数据发布",
-     "noise": false
-    },
-    {
-     "label": "2026-12-31 · 发展新质生产力关键在因地制宜（经济日报）",
-     "title": "发展新质生产力关键在因地制宜",
-     "url": "http://paper.ce.cn/pc/content/202612/31/content_344272.html",
-     "date": "2026-12-31",
-     "source": "经济日报",
-     "noise": false
-    },
-    {
-     "label": "2026-12-31 · 以历史主动精神谱写强党强国新篇章（求是网）",
-     "title": "以历史主动精神谱写强党强国新篇章",
-     "url": "https://www.qstheory.cn/20261231/ca5d6528ea434d4cb2dc7db0695199fd/c.html",
-     "date": "2026-12-31",
-     "source": "求是网",
+     "source": "证监会最新动态",
      "noise": false
     }
    ],
