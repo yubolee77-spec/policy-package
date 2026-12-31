@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2027-01-01 01:32",
+  "generatedAt": "2027-01-01 02:35",
   "asOf": "2027-01",
   "asOfLabel": "2027年1月",
   "archiveTotal": 319,
-  "archiveAdded": 7,
+  "archiveAdded": 0,
   "channels": [
     {
       "key": "special_fund",
@@ -1159,7 +1159,7 @@
       "up": [],
       "down": [
         {
-          "name": "金融与资本",
+          "name": "综合与其他",
           "cur": 0,
           "prev": 1,
           "delta": -1,
@@ -1167,7 +1167,7 @@
           "url": ""
         },
         {
-          "name": "综合与其他",
+          "name": "金融与资本",
           "cur": 0,
           "prev": 1,
           "delta": -1,
@@ -1211,7 +1211,7 @@
           "url": ""
         },
         {
-          "name": "消费与流通",
+          "name": "对外开放",
           "cur": 0,
           "prev": 5,
           "delta": -5,
@@ -1219,7 +1219,7 @@
           "url": ""
         },
         {
-          "name": "对外开放",
+          "name": "消费与流通",
           "cur": 0,
           "prev": 5,
           "delta": -5,
