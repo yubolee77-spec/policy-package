@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31 09:49",
+ "generatedAt": "2026-12-31 15:06",
  "month": 12,
  "hotPeriod": "12月",
  "candidateCount": 380,
@@ -386,6 +386,14 @@
    "status": "hot",
    "docs": [
     {
+     "label": "2026-12-31 · 关于印发《节水型社会建设行动方案》的通知（发改委最新政策文件）",
+     "title": "关于印发《节水型社会建设行动方案》的通知",
+     "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7090166.htm",
+     "date": "2026-12-31",
+     "source": "发改委最新政策文件",
+     "noise": false
+    },
+    {
      "label": "2026-12-31 · 2025年全国专利密集型产业增加值数据公告（国家统计局最新数据发布）",
      "title": "2025年全国专利密集型产业增加值数据公告",
      "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966222.html",
@@ -423,14 +431,6 @@
      "url": "https://www.qstheory.cn/20261231/ca5d6528ea434d4cb2dc7db0695199fd/c.html",
      "date": "2026-12-31",
      "source": "求是网",
-     "noise": false
-    },
-    {
-     "label": "2026-12-30 · 中华人民共和国反间谍法实施条例（国务院最新政策文件）",
-     "title": "中华人民共和国反间谍法实施条例",
-     "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7090051.htm",
-     "date": "2026-12-30",
-     "source": "国务院最新政策文件",
      "noise": false
     }
    ],

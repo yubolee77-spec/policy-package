@@ -1,20 +1,20 @@
 {
- "generatedAt": "2026-12-31 09:45",
- "mediaFetchedAt": "2026-12-31 09:45",
+ "generatedAt": "2026-12-31 15:04",
+ "mediaFetchedAt": "2026-12-31 15:04",
  "mediaStale": false,
  "mediaChannels": {
   "eastmoney": 16,
   "papers": 0
  },
  "kpi": {
-  "penaltyTotal": 234,
-  "penaltyMonth": 115,
+  "penaltyTotal": 235,
+  "penaltyMonth": 116,
   "approvalTotal": 174,
   "approvalMonth": 24,
   "reitsApproved30d": 2,
   "ipoApproved30d": 5,
   "mediaTotal": 120,
-  "mediaStrong": 67,
+  "mediaStrong": 64,
   "activeTotal": 313,
   "successTotal": 145,
   "cycleRecentAvg": 176,
@@ -22,6 +22,56 @@
   "cycleVerdict": "加快 35%"
  },
  "penalty": [
+  {
+   "date": "2026-12-31",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "警示函",
+   "title": "关于对湖南中技华软知识产权基金管理有限公司采取出具警示函监督管理措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/hunan/c104484/c7681436/content.shtml"
+  },
+  {
+   "date": "2026-12-31",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "警示函",
+   "title": "关于对王广宇采取出具警示函监督管理措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/hunan/c104484/c7681434/content.shtml"
+  },
+  {
+   "date": "2026-12-31",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "监管措施",
+   "title": "行政监管措施决定书〔2026〕61号",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/hebei/c103648/c7681416/content.shtml"
+  },
+  {
+   "date": "2026-12-31",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "监管措施",
+   "title": "行政监管措施决定书〔2026〕58号",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/hebei/c103648/c7681415/content.shtml"
+  },
+  {
+   "date": "2026-12-31",
+   "channel": "行政监管措施",
+   "column": "监管措施",
+   "tag": "警示函",
+   "title": "关于对张沁冰采取出具警示函措施的决定",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/tianjin/c103610/c7681391/content.shtml"
+  },
   {
    "date": "2026-12-31",
    "channel": "行政监管措施",
@@ -231,6 +281,16 @@
    "docNo": "",
    "party": "总第36期",
    "url": "https://www.csrc.gov.cn/ningxia/c101455/c7680783/content.shtml"
+  },
+  {
+   "date": "2026-12-29",
+   "channel": "通知公告",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "贵州证监局行政许可申请、受理及审核情况公示表（截至2026年12月25日）",
+   "docNo": "",
+   "party": "截至2026年12月25日",
+   "url": "https://www.csrc.gov.cn/guizhou/c104856/c7681425/content.shtml"
   },
   {
    "date": "2026-12-28",
@@ -614,26 +674,6 @@
   },
   {
    "date": "2026-12-25",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "警示函",
-   "title": "关于对石河子市汇智平天股权投资管理有限公司采取出具警示函措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/xinjiang/c104370/c7679902/content.shtml"
-  },
-  {
-   "date": "2026-12-25",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "警示函",
-   "title": "关于对长安银行股份有限公司采取出具警示函措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/shaanxi/c104628/c7681356/content.shtml"
-  },
-  {
-   "date": "2026-12-25",
    "channel": "监管工作",
    "column": "辖区监管动态",
    "tag": "监管措施",
@@ -723,34 +763,14 @@
    "url": "https://www.csrc.gov.cn/xizang/c104704/c7679845/content.shtml"
   },
   {
-   "date": "2026-12-24",
-   "channel": "行政监管措施",
-   "column": "监管措施",
+   "date": "2026-12-25",
+   "channel": "通知公告",
+   "column": "辖区监管动态",
    "tag": "警示函",
-   "title": "关于对中瑞诚会计师事务所（特殊普通合伙）及相关人员采取出具警示函措施的决定",
+   "title": "关于对长安银行股份有限公司采取出具警示函措施的决定",
    "docNo": "",
    "party": "",
-   "url": "https://www.csrc.gov.cn/beijing/c105547/c7679793/content.shtml"
-  },
-  {
-   "date": "2026-12-24",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "责令改正",
-   "title": "厦门证监局关于对中国农业银行股份有限公司厦门市分行采取责令改正措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/xiamen/c104104/c7679755/content.shtml"
-  },
-  {
-   "date": "2026-12-24",
-   "channel": "行政监管措施",
-   "column": "监管措施",
-   "tag": "责令改正",
-   "title": "厦门证监局关于对渤海银行股份有限公司厦门自由贸易试验区分行采取责令改正措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/xiamen/c104104/c7679753/content.shtml"
+   "url": "https://www.csrc.gov.cn/shaanxi/c104628/c7681356/content.shtml"
   },
   {
    "date": "2026-12-24",
@@ -761,6 +781,16 @@
    "docNo": "",
    "party": "2026年11月",
    "url": "https://www.csrc.gov.cn/guizhou/c104861/c7679725/content.shtml"
+  },
+  {
+   "date": "2026-12-24",
+   "channel": "通知公告",
+   "column": "辖区监管动态",
+   "tag": "监管措施",
+   "title": "福建证监局 福建省委金融办 福建省发改委 福建省公安厅 福建省财政厅 福建省国资委 福建省市场监管局 人民银行福建省分行 外汇管理局福建省分局关于印发《福建省关于落实加强监管防范风险促进私募投资基金高质量发展的若干措施》的通知",
+   "docNo": "",
+   "party": "",
+   "url": "https://www.csrc.gov.cn/fujian/c104058/c7681428/content.shtml"
   },
   {
    "date": "2026-12-24",
@@ -1141,26 +1171,6 @@
    "docNo": "",
    "party": "吉林瑞科汉斯电气股份有限公司",
    "url": "https://www.csrc.gov.cn/jilin/c103788/c7676719/content.shtml"
-  },
-  {
-   "date": "2026-12-11",
-   "channel": "监管工作",
-   "column": "辖区监管动态",
-   "tag": "警示函",
-   "title": "关于对白城市创新能源创业投资基金管理有限公司采取出具警示函措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/jilin/c103788/c7676711/content.shtml"
-  },
-  {
-   "date": "2026-12-11",
-   "channel": "监管工作",
-   "column": "辖区监管动态",
-   "tag": "警示函",
-   "title": "关于对尉迟子靖采取出具警示函措施的决定",
-   "docNo": "",
-   "party": "",
-   "url": "https://www.csrc.gov.cn/jilin/c103788/c7676705/content.shtml"
   },
   {
    "date": "2026-12-03",
@@ -4128,6 +4138,28 @@
   },
   {
    "date": "2026-12-31",
+   "media": "上海证券报·中国证券网",
+   "title": "拓日新能首个独立储能项目实现并网",
+   "url": "https://finance.eastmoney.com/a/202612313969084212.html",
+   "keyword": "首个",
+   "topics": [
+    "新能源"
+   ],
+   "strong": true
+  },
+  {
+   "date": "2026-12-31",
+   "media": "财联社",
+   "title": "家用人形机器人落地“+1”：OpenAI投资的1X交付首批产品 可靠自身算力完成任务",
+   "url": "https://finance.eastmoney.com/a/202612313969011327.html",
+   "keyword": "首批",
+   "topics": [
+    "算力/AI"
+   ],
+   "strong": true
+  },
+  {
+   "date": "2026-12-31",
    "media": "新华社",
    "title": "几内亚比绍首批野生水产品启运中国",
    "url": "https://finance.eastmoney.com/a/202612313968492534.html",
@@ -4150,6 +4182,33 @@
    "title": "吉视传媒：打造本土精品视听IP “AI尚吉林”首批三部作品启动漫剧转化",
    "url": "https://finance.eastmoney.com/a/202612313968905928.html",
    "keyword": "首批",
+   "topics": [],
+   "strong": false
+  },
+  {
+   "date": "2026-12-31",
+   "media": "财联社",
+   "title": "1X启动家用人形机器人NEO的首批交付",
+   "url": "https://finance.eastmoney.com/a/202612313969077235.html",
+   "keyword": "首批",
+   "topics": [],
+   "strong": false
+  },
+  {
+   "date": "2026-12-31",
+   "media": "中国新闻网",
+   "title": "三亚开通首条连接吉尔吉斯斯坦客运航线",
+   "url": "https://finance.eastmoney.com/a/202612313969124370.html",
+   "keyword": "首条",
+   "topics": [],
+   "strong": false
+  },
+  {
+   "date": "2026-12-31",
+   "media": "中国新闻网",
+   "title": "湖北首条零碳公路运输通道建成",
+   "url": "https://finance.eastmoney.com/a/202612313969124163.html",
+   "keyword": "首条",
    "topics": [],
    "strong": false
   },
@@ -5188,51 +5247,6 @@
    "title": "亮度超太阳万亿倍，亚洲首个第四代同步辐射光源面向全球开放",
    "url": "https://finance.eastmoney.com/a/202612233962257777.html",
    "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-23",
-   "media": "界面新闻",
-   "title": "港股通科技ETF鹏华(159751)标的指数涨近2%，腾讯首个金融Personal Agent将于12月底推出",
-   "url": "https://stock.eastmoney.com/a/202612233962232447.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-23",
-   "media": "上海证券报·中国证券网",
-   "title": "粤港澳大湾区首个全产业链榴莲深加工集聚区在广州南沙启动",
-   "url": "https://finance.eastmoney.com/a/202612233962177366.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-23",
-   "media": "界面新闻",
-   "title": "腾讯首个AI金融投顾应用将于月底推出，港股今日迎情绪修复窗口，港股通指数涨幅持续扩大",
-   "url": "https://stock.eastmoney.com/a/202612233962224146.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-23",
-   "media": "界面新闻",
-   "title": "恒生科技指数涨幅扩大至超2%！腾讯大涨3%，首个金融Personal Agent将于12月底推出！恒生科技ETF汇添富(513260)近60日吸金超4亿元",
-   "url": "https://stock.eastmoney.com/a/202612233962152411.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-23",
-   "media": "界面新闻",
-   "title": "渣打参与投资认购拉美首单主权熊猫债",
-   "url": "https://bond.eastmoney.com/a/202612233962268184.html",
-   "keyword": "首单",
    "topics": [],
    "strong": true
   }
