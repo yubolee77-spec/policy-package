@@ -1,12 +1,21 @@
 {
- "generatedAt": "2027-01-01 21:14",
+ "generatedAt": "2027-01-02 01:52",
  "month": 1,
  "hotPeriod": "1-2月",
- "candidateCount": 379,
+ "candidateCount": 380,
  "nodes": {
   "1-2月": {
    "status": "hot",
-   "docs": [],
+   "docs": [
+    {
+     "label": "2027-01-01 · 新华社评论员：奋发向上，走好新的长征路（经济日报）",
+     "title": "新华社评论员：奋发向上，走好新的长征路",
+     "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202701/t20270101_3350817.shtml",
+     "date": "2027-01-01",
+     "source": "经济日报",
+     "noise": false
+    }
+   ],
    "window": "2027年1-2月"
   },
   "3月": {
@@ -116,27 +125,27 @@
      "noise": false
     },
     {
-     "label": "2026-12-31 · 中国证监会有关部门负责人答记者问（证监会最新动态）",
-     "title": "中国证监会有关部门负责人答记者问",
-     "url": "https://www.csrc.gov.cn/csrc/c100028/c7682030/content.shtml",
+     "label": "2026-12-31 · 2025年全国专利密集型产业增加值数据公告（国家统计局最新数据发布）",
+     "title": "2025年全国专利密集型产业增加值数据公告",
+     "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966222.html",
      "date": "2026-12-31",
-     "source": "证监会最新动态",
+     "source": "国家统计局最新数据发布",
      "noise": false
     },
     {
-     "label": "2026-12-31 · 中国证监会发布《证券市场先行赔付指导意见》（证监会最新动态）",
-     "title": "中国证监会发布《证券市场先行赔付指导意见》",
-     "url": "https://www.csrc.gov.cn/csrc/c100028/c7681676/content.shtml",
+     "label": "2026-12-31 · 2025年全国体育产业总规模与增加值数据公告（国家统计局最新数据发布）",
+     "title": "2025年全国体育产业总规模与增加值数据公告",
+     "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966221.html",
      "date": "2026-12-31",
-     "source": "证监会最新动态",
+     "source": "国家统计局最新数据发布",
      "noise": false
     },
     {
-     "label": "2026-12-31 · 中国证监会就《证券公司衍生品交易业务管理规定（征求意见稿）》公开征求意见（证监会最新动态）",
-     "title": "中国证监会就《证券公司衍生品交易业务管理规定（征求意见稿）》公开征求意见",
-     "url": "https://www.csrc.gov.cn/csrc/c100028/c7681474/content.shtml",
+     "label": "2026-12-31 · 2026年12月中国采购经理指数运行情况（国家统计局最新数据发布）",
+     "title": "2026年12月中国采购经理指数运行情况",
+     "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966220.html",
      "date": "2026-12-31",
-     "source": "证监会最新动态",
+     "source": "国家统计局最新数据发布",
      "noise": false
     }
    ],

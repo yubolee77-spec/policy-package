@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01 21:14",
+ "generatedAt": "2027-01-02 01:52",
  "cards": [
   {
    "key": "policy",
@@ -16,8 +16,8 @@
    },
    "stale": false,
    "total": 93,
-   "fetchedAt": "2027-01-01 21:14",
-   "ageDays": 1
+   "fetchedAt": "2027-01-02 01:52",
+   "ageDays": 2
   },
   {
    "key": "bond",
@@ -35,8 +35,8 @@
    },
    "stale": false,
    "total": 14,
-   "fetchedAt": "2027-01-01 21:14",
-   "ageDays": 1
+   "fetchedAt": "2027-01-02 01:52",
+   "ageDays": 2
   },
   {
    "key": "localbond",
@@ -54,8 +54,8 @@
    },
    "stale": false,
    "total": 21,
-   "fetchedAt": "2027-01-01 21:14",
-   "ageDays": 427
+   "fetchedAt": "2027-01-02 01:52",
+   "ageDays": 428
   },
   {
    "key": "media",
@@ -63,16 +63,16 @@
    "indexUrl": "https://www.people.com.cn",
    "indexLabel": "people.com.cn",
    "from": "commentary",
-   "href": "http://paper.ce.cn/pc/content/202612/31/content_344272.html",
+   "href": "http://www.ce.cn/xwzx/gnsz/gdxw/202701/t20270101_3350817.shtml",
    "latest": {
-    "title": "发展新质生产力关键在因地制宜",
-    "url": "http://paper.ce.cn/pc/content/202612/31/content_344272.html",
-    "date": "2026-12-31",
+    "title": "新华社评论员：奋发向上，走好新的长征路",
+    "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202701/t20270101_3350817.shtml",
+    "date": "2027-01-01",
     "source": "经济日报"
    },
    "stale": false,
-   "total": 253,
-   "fetchedAt": "2027-01-01 21:14",
+   "total": 254,
+   "fetchedAt": "2027-01-02 01:52",
    "ageDays": 1
   }
  ],
