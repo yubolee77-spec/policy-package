@@ -1,9 +1,9 @@
 {
- "generatedAt": "2027-01-02 10:01",
- "mediaFetchedAt": "2027-01-02 10:01",
+ "generatedAt": "2027-01-02 19:46",
+ "mediaFetchedAt": "2027-01-02 19:46",
  "mediaStale": false,
  "mediaChannels": {
-  "eastmoney": 17,
+  "eastmoney": 16,
   "papers": 0
  },
  "kpi": {
@@ -14,7 +14,7 @@
   "reitsApproved30d": 5,
   "ipoApproved30d": 7,
   "mediaTotal": 120,
-  "mediaStrong": 69,
+  "mediaStrong": 68,
   "activeTotal": 321,
   "successTotal": 145,
   "cycleRecentAvg": 176,
@@ -4157,6 +4157,15 @@
  ],
  "media": [
   {
+   "date": "2027-01-02",
+   "media": "澎湃新闻",
+   "title": "锂电行业首张年度成绩单成色如何？规模猛进、利润承压、市值回撤",
+   "url": "https://finance.eastmoney.com/a/202701023969971245.html",
+   "keyword": "首张",
+   "topics": [],
+   "strong": false
+  },
+  {
    "date": "2027-01-01",
    "media": "中国新闻网",
    "title": "中国首个藏语大模型DeepZang完成升级",
@@ -5285,15 +5294,6 @@
    "media": "每日经济新闻",
    "title": "全国首个“Token自由岛”落地浙江！上海发放词元补贴，地方竞逐AI创业新生态",
    "url": "https://finance.eastmoney.com/a/202612243963680889.html",
-   "keyword": "首个",
-   "topics": [],
-   "strong": true
-  },
-  {
-   "date": "2026-12-24",
-   "media": "中国新闻网",
-   "title": "第二艘国产大型邮轮首个无目的地海上游航次发布",
-   "url": "https://finance.eastmoney.com/a/202612243963645285.html",
    "keyword": "首个",
    "topics": [],
    "strong": true
