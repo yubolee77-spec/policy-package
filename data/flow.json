@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02 02:47",
+  "generatedAt": "2027-01-02 10:05",
   "asOf": "2027-01",
   "asOfLabel": "2027年1月",
   "archiveTotal": 319,
@@ -1211,14 +1211,6 @@
           "url": ""
         },
         {
-          "name": "对外开放",
-          "cur": 0,
-          "prev": 5,
-          "delta": -5,
-          "deltaPct": -100.0,
-          "url": ""
-        },
-        {
           "name": "消费与流通",
           "cur": 0,
           "prev": 5,
@@ -1227,7 +1219,15 @@
           "url": ""
         },
         {
-          "name": "制造业升级",
+          "name": "对外开放",
+          "cur": 0,
+          "prev": 5,
+          "delta": -5,
+          "deltaPct": -100.0,
+          "url": ""
+        },
+        {
+          "name": "农业农村",
           "cur": 0,
           "prev": 4,
           "delta": -4,
@@ -1235,7 +1235,7 @@
           "url": ""
         },
         {
-          "name": "农业农村",
+          "name": "制造业升级",
           "cur": 0,
           "prev": 4,
           "delta": -4,

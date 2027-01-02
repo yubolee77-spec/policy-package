@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02 02:47",
+ "generatedAt": "2027-01-02 10:05",
  "cards": [
   {
    "key": "policy",
@@ -16,7 +16,7 @@
    },
    "stale": false,
    "total": 93,
-   "fetchedAt": "2027-01-02 02:47",
+   "fetchedAt": "2027-01-02 10:05",
    "ageDays": 2
   },
   {
@@ -35,7 +35,7 @@
    },
    "stale": false,
    "total": 14,
-   "fetchedAt": "2027-01-02 02:47",
+   "fetchedAt": "2027-01-02 10:05",
    "ageDays": 2
   },
   {
@@ -54,7 +54,7 @@
    },
    "stale": false,
    "total": 21,
-   "fetchedAt": "2027-01-02 02:47",
+   "fetchedAt": "2027-01-02 10:05",
    "ageDays": 428
   },
   {
@@ -63,17 +63,17 @@
    "indexUrl": "https://www.people.com.cn",
    "indexLabel": "people.com.cn",
    "from": "commentary",
-   "href": "http://www.ce.cn/xwzx/gnsz/gdxw/202701/t20270101_3350817.shtml",
+   "href": "http://www.ce.cn/xwzx/gnsz/gdxw/202701/t20270102_3350824.shtml",
    "latest": {
-    "title": "新华社评论员：奋发向上，走好新的长征路",
-    "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202701/t20270101_3350817.shtml",
-    "date": "2027-01-01",
+    "title": "经济日报评论员：积聚奋发向上的时代力量——学习习近平主席二〇二七年新年贺词",
+    "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202701/t20270102_3350824.shtml",
+    "date": "2027-01-02",
     "source": "经济日报"
    },
    "stale": false,
-   "total": 254,
-   "fetchedAt": "2027-01-02 02:47",
-   "ageDays": 1
+   "total": 255,
+   "fetchedAt": "2027-01-02 10:05",
+   "ageDays": 0
   }
  ],
  "stale": false,
